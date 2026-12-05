@@ -23,10 +23,10 @@ function TierCard({ tier, active, onClick }) {
         <span className="text-xs font-semibold uppercase tracking-wide text-ink-3">Tier {tier.tier}</span>
       </div>
       <p className="mt-1.5 text-[15px] font-semibold text-ink">{tier.name}</p>
-      <p className="mt-2 text-[12px] text-ink-3">
+      <p className="mt-2 text-xs text-ink-3">
         {tier.members.length} States/UTs · score {num(tier.scoreRange[0], 0)}–{num(tier.scoreRange[1], 0)}
       </p>
-      <dl className="mt-3 grid grid-cols-2 gap-2 text-[12px]">
+      <dl className="mt-3 grid grid-cols-2 gap-2 text-xs">
         <div>
           <dt className="text-ink-3">Avg rural MPCE</dt>
           <dd className="tabular font-semibold text-ink">{inr(tier.avgRuralMpce)}</dd>
@@ -70,10 +70,10 @@ export default function TiersView({ data, selected, onSelect, onOpenGovernance }
       >
         <div className="mb-4 rounded-lg border border-line px-4 py-3">
           <p className="text-xs font-semibold uppercase tracking-wide text-ink-3">Go-to-market strategy</p>
-          <p className="mt-1 text-[13px] leading-relaxed text-ink">{tier.gtm}</p>
+          <p className="mt-1 text-sm leading-relaxed text-ink">{tier.gtm}</p>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[640px] border-collapse text-left text-[13px]">
+          <table className="w-full min-w-[640px] border-collapse text-left text-sm">
             <thead className="text-xs text-ink-3">
               <tr className="border-b border-line">
                 <th scope="col" className="py-2 pr-3 font-medium">State/UT</th>
@@ -182,7 +182,7 @@ export default function TiersView({ data, selected, onSelect, onOpenGovernance }
           <ShieldCheck size={22} className="mt-0.5 shrink-0 text-good" aria-hidden="true" />
           <div>
             <h2 className="text-[15px] font-semibold text-ink">Data quality &amp; governance</h2>
-            <p className="mt-0.5 text-[13px] text-ink-2">
+            <p className="mt-0.5 text-sm text-ink-2">
               {governance.inspection.passed} reconciliation and contract checks passed, {governance.inspection.waived} waived for a
               documented ₹0.10 typo in the source, {governance.inspection.failed} failed ·{" "}
               {governance.database.constraints.checks} PostgreSQL CHECK constraints · {num(governance.completeness.pct, 2)}% of cells
@@ -193,7 +193,7 @@ export default function TiersView({ data, selected, onSelect, onOpenGovernance }
         <button
           type="button"
           onClick={onOpenGovernance}
-          className="rounded-lg border border-line bg-card px-3.5 py-2 text-[13px] font-medium text-ink hover:bg-canvas focus-visible:outline-2 focus-visible:outline-urban"
+          className="rounded-lg border border-line bg-card px-3.5 py-2 text-sm font-medium text-ink hover:bg-canvas focus-visible:outline-2 focus-visible:outline-urban"
         >
           View checks &amp; cleaning log
         </button>

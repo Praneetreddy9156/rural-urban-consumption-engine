@@ -65,7 +65,7 @@ export default function HeadroomRanking({ states, mode, n = 5, onSelect }) {
                     aria-label={`${s.name}, headroom score ${num(v, 1)}, tier ${s.tier}`}
                   >
                     <span className="tabular text-right text-xs text-ink-3">{g.offset + i + 1}</span>
-                    <span className="truncate text-[13px] text-ink">{s.name}</span>
+                    <span className="truncate text-sm text-ink">{s.name}</span>
                     <span className="flex items-center gap-2">
                       <span className="h-3 flex-1 rounded-r-[4px]">
                         <span

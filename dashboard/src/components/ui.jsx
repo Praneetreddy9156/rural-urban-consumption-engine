@@ -40,7 +40,7 @@ export function Segmented({ value, onChange, options, label }) {
             role="radio"
             aria-checked={active}
             onClick={() => onChange(opt.value)}
-            className={`rounded-md px-2.5 py-1 text-xs font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-urban ${
+            className={`min-h-8 rounded-md px-3 py-1 text-xs font-medium transition-colors max-sm:min-h-9 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-urban ${
               active ? "bg-card text-ink shadow-sm" : "text-ink-3 hover:text-ink"
             }`}
           >
@@ -65,7 +65,7 @@ export function StatusChip({ status }) {
   const s = STATUS[status] ?? STATUS.WAIVED;
   const Icon = s.icon;
   return (
-    <span className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold ${s.cls}`}>
+    <span className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold ${s.cls}`}>
       <Icon size={12} aria-hidden="true" />
       {s.label}
     </span>
@@ -84,7 +84,7 @@ export function ReliabilityBadge({ level, rse, compact = false }) {
   const Icon = r.icon;
   return (
     <span
-      className={`inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-1.5 py-0.5 text-[11px] font-medium ${r.cls}`}
+      className={`inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-1.5 py-0.5 text-xs font-medium ${r.cls}`}
       title={rse != null ? `Relative standard error ${rse}%` : undefined}
     >
       <Icon size={11} aria-hidden="true" />

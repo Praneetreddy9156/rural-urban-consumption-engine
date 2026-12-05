@@ -116,6 +116,10 @@ MoSPI publishes relative standard errors; I carry them through to the dashboard.
 | Table view on every chart | Accessibility and exact numbers | Tooltip-only values |
 | Takeaways generated from data | The text can't drift from the numbers after a refresh | Hand-written captions |
 | Precision badges beside numbers | Weak estimates are visible where decisions are made | A footnote nobody reads |
+| Style checked against the ui-ux-pro-max design add-on | It recommends "Minimalism & Swiss" for analytics dashboards (light neutral surfaces, 1px borders, amber accents), which the design already followed, so no restyle | Restyling just to use a template |
+| IBM Plex Sans, self-hosted | The add-on's "Financial Trust" pairing: professional, clear figures, includes the ₹ sign; bundled with the site, so no call to Google Fonts | Its "Dashboard Data" pairing (Fira Code headings): a coding font reads as technical, not executive |
+| Interaction polish from the add-on's checklist | Pointer cursor on everything clickable, 200 ms hover transitions, controls at least 32–36 px tall, no text below 12 px | Instant hover changes; 11 px captions |
+| Header shows "Data quality & sources" without counts | The checks live in the drawer and the governance card, with full context | A pass-count badge that reads like a sales claim |
 
 ### Phase 5: Deployment
 

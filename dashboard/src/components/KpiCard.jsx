@@ -20,9 +20,9 @@ export default function KpiCard({ kpi }) {
   const Arrow = delta?.direction === "down" ? ArrowDownRight : ArrowUpRight;
   return (
     <Card className="p-5">
-      <p className="text-[13px] font-medium text-ink-3">{label}</p>
+      <p className="text-sm font-medium text-ink-3">{label}</p>
       <p className="mt-1.5 text-3xl font-semibold tracking-tight text-ink">{VALUE_FORMAT[format](value)}</p>
-      <p className="mt-1 text-[13px] leading-snug text-ink-2">{subtitle}</p>
+      <p className="mt-1 text-sm leading-snug text-ink-2">{subtitle}</p>
       {delta ? (
         <p className="mt-3 flex items-center gap-1 border-t border-line pt-3 text-xs text-ink-3">
           <span className="inline-flex items-center gap-0.5 font-semibold text-ink">

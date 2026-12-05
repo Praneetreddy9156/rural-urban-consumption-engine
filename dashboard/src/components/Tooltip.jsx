@@ -16,7 +16,7 @@ export function TooltipBody({ title, rows, note }) {
           </div>
         ))}
       </dl>
-      {note ? <p className="mt-1.5 max-w-56 text-[11px] leading-snug text-ink-3">{note}</p> : null}
+      {note ? <p className="mt-1.5 max-w-56 text-xs leading-snug text-ink-3">{note}</p> : null}
     </div>
   );
 }

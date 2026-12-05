@@ -67,7 +67,7 @@ export default function DumbbellChart({ rows, india, onSelect }) {
           {ticks.map((t) => (
             <g key={t}>
               <line x1={x(t)} x2={x(t)} y1={TOP - 4} y2={height - 4} stroke={COLORS.grid} />
-              <text x={x(t)} y={12} textAnchor="middle" fontSize={11} fill={COLORS.ink3} className="tabular">
+              <text x={x(t)} y={12} textAnchor="middle" fontSize={12} fill={COLORS.ink3} className="tabular">
                 {inrTick(t)}
               </text>
             </g>
@@ -101,7 +101,7 @@ export default function DumbbellChart({ rows, india, onSelect }) {
         <div style={{ height }} />
       )}
       <FloatingTooltip tip={tip} containerWidth={width} />
-      <p className="mt-2 text-[11px] text-ink-3">
+      <p className="mt-2 text-xs text-ink-3">
         Faint vertical lines mark the All-India averages (rural {inr(india.rural.mpce)}, urban {inr(india.urban.mpce)}).
         * = an estimate with low precision (RSE above 10%).
       </p>

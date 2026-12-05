@@ -19,7 +19,7 @@ function Stat({ label, value }) {
   return (
     <div className="rounded-lg bg-canvas px-3 py-2">
       <div className="tabular text-lg font-semibold text-ink">{value}</div>
-      <div className="text-[11px] text-ink-3">{label}</div>
+      <div className="text-xs text-ink-3">{label}</div>
     </div>
   );
 }
@@ -67,7 +67,7 @@ export default function GovernanceDrawer({ open, onClose, governance }) {
         </header>
 
         <Section icon={FileCheck2} title="Source">
-          <p className="text-[13px] leading-relaxed text-ink-2">
+          <p className="text-sm leading-relaxed text-ink-2">
             <span className="font-medium text-ink">{source.title}</span> ({source.report}), {source.publisher}.
             Fieldwork {source.fieldwork}; {num(source.sampleHouseholds)} households surveyed.
           </p>
@@ -75,7 +75,7 @@ export default function GovernanceDrawer({ open, onClose, governance }) {
             href={source.url}
             target="_blank"
             rel="noreferrer"
-            className="mt-2 inline-flex items-center gap-1 text-[13px] font-medium text-urban hover:underline"
+            className="mt-2 inline-flex items-center gap-1 text-sm font-medium text-urban hover:underline"
           >
             Open the report (PDF) <ExternalLink size={13} aria-hidden="true" />
           </a>
@@ -85,7 +85,7 @@ export default function GovernanceDrawer({ open, onClose, governance }) {
               {Object.entries(source.pages).map(([s, p]) => `${s.startsWith("T") || s.startsWith("C") ? s : `Statement ${s}`} (p. ${p})`).join(", ")}
             </dd>
             <dt className="text-ink-3">PDF SHA-256</dt>
-            <dd className="break-all font-mono text-[11px] text-ink-2">{source.sha256}</dd>
+            <dd className="break-all font-mono text-xs text-ink-2">{source.sha256}</dd>
           </dl>
         </Section>
 
@@ -97,14 +97,14 @@ export default function GovernanceDrawer({ open, onClose, governance }) {
           </div>
           <ul className="space-y-1.5">
             {inspection.checks.map((ch) => (
-              <li key={ch.check} className="flex items-start gap-2 text-[12px] text-ink-2">
+              <li key={ch.check} className="flex items-start gap-2 text-xs text-ink-2">
                 <StatusChip status={ch.status} />
                 <span className="pt-0.5">{ch.check}</span>
               </li>
             ))}
           </ul>
           {inspection.sourceIssues.map((s) => (
-            <p key={s.area} className="mt-3 rounded-lg bg-warn-bg px-3 py-2 text-[12px] leading-relaxed text-warn">
+            <p key={s.area} className="mt-3 rounded-lg bg-warn-bg px-3 py-2 text-xs leading-relaxed text-warn">
               <span className="font-semibold">Documented source issue ({s.area}).</span> {s.evidence}
             </p>
           ))}
@@ -119,7 +119,7 @@ export default function GovernanceDrawer({ open, onClose, governance }) {
             <Stat label="tables / views" value={`${database.tables} / ${database.views}`} />
             <Stat label="completeness" value={`${num(completeness.pct, 2)}%`} />
           </div>
-          <p className="mt-3 text-[12px] leading-relaxed text-ink-3">
+          <p className="mt-3 text-xs leading-relaxed text-ink-3">
             {database.engine}, schemas <code>raw</code> (as printed) and <code>analytics</code> (clean). Rows that break a
             rule are rejected on load. {completeness.note}
           </p>
@@ -131,25 +131,25 @@ export default function GovernanceDrawer({ open, onClose, governance }) {
               <li key={e.check} className="py-2.5">
                 <div className="flex flex-wrap items-center gap-2">
                   <StatusChip status={e.status} />
-                  <span className="text-[13px] font-medium text-ink">{e.check}</span>
-                  <span className="tabular text-[11px] text-ink-3">
+                  <span className="text-sm font-medium text-ink">{e.check}</span>
+                  <span className="tabular text-xs text-ink-3">
                     {num(e.before, e.before % 1 ? 2 : 0)} → {num(e.after, e.after % 1 ? 2 : 0)}
                   </span>
                 </div>
-                <p className="mt-1 text-[12px] leading-relaxed text-ink-3">{e.action}</p>
+                <p className="mt-1 text-xs leading-relaxed text-ink-3">{e.action}</p>
               </li>
             ))}
           </ul>
         </Section>
 
         <Section icon={ShieldCheck} title="Statistical precision of each estimate">
-          <p className="mb-2 text-[12px] text-ink-3">
+          <p className="mb-2 text-xs text-ink-3">
             Relative standard error (RSE) from the report's Appendix C. High ≤ 5%, Moderate 5–10%, Low above 10%.
             {` ${reliability.length - weak.length} of ${reliability.length} estimates are High.`}
           </p>
           <ul className="space-y-1">
             {weak.map((r) => (
-              <li key={`${r.code}-${r.sector}`} className="flex items-center justify-between gap-2 text-[12px]">
+              <li key={`${r.code}-${r.sector}`} className="flex items-center justify-between gap-2 text-xs">
                 <span className="text-ink-2">
                   {r.name} · {r.sector} <span className="text-ink-3">({num(r.households)} households)</span>
                 </span>

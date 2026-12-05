@@ -48,7 +48,7 @@ export default function ModelComparison({ diagnostics }) {
           <ReferenceLine
             y={0.5}
             stroke={COLORS.ink2}
-            label={{ value: "0.50 = clear natural groups", position: "insideTopRight", fill: COLORS.ink2, fontSize: 11 }}
+            label={{ value: "0.50 = clear natural groups", position: "insideTopRight", fill: COLORS.ink2, fontSize: 12 }}
           />
           <Tooltip content={<SilhouetteTooltip />} cursor={{ fill: "#f1f5f9" }} />
           <Bar dataKey="silhouette" fill={BAR} barSize={24} radius={[4, 4, 0, 0]} isAnimationActive={false} />

@@ -56,7 +56,6 @@ export default function App() {
 
   const { data } = state;
   const { governance, meta } = data;
-  const checks = governance.inspection;
 
   return (
     <div className="min-h-screen">
@@ -73,12 +72,11 @@ export default function App() {
           <button
             type="button"
             onClick={() => setGovOpen(true)}
-            title={`${checks.waived} checks fail only on a documented ₹0.10 typo in MoSPI's own table. Click for every check.`}
-            className="inline-flex items-center gap-2 rounded-full border border-line bg-canvas px-3 py-1.5 text-xs font-medium text-ink-2 hover:bg-card focus-visible:outline-2 focus-visible:outline-urban"
+            aria-haspopup="dialog"
+            className="inline-flex min-h-9 items-center gap-2 rounded-lg border border-line bg-card px-3 py-1.5 text-sm font-medium text-ink-2 hover:border-ink-3 hover:text-ink focus-visible:outline-2 focus-visible:outline-urban"
           >
-            <ShieldCheck size={15} className="text-good" aria-hidden="true" />
-            {checks.passed} passed · {checks.waived} waived · {checks.failed} failed
-            <span className="text-ink-3">· data checks</span>
+            <ShieldCheck size={16} className="text-good" aria-hidden="true" />
+            Data quality &amp; sources
           </button>
         </div>
         <nav aria-label="Dashboard sections" className="mx-auto max-w-[1400px] px-3 sm:px-6">
@@ -95,7 +93,7 @@ export default function App() {
                       go(t.id);
                     }}
                     aria-current={active ? "page" : undefined}
-                    className={`flex items-center gap-2 border-b-2 px-3 py-2.5 text-[13px] font-medium whitespace-nowrap focus-visible:outline-2 focus-visible:outline-urban ${
+                    className={`flex items-center gap-2 border-b-2 px-3 py-2.5 text-sm font-medium whitespace-nowrap focus-visible:outline-2 focus-visible:outline-urban ${
                       active ? "border-ink text-ink" : "border-transparent text-ink-3 hover:text-ink"
                     }`}
                   >
@@ -117,7 +115,7 @@ export default function App() {
         ) : null}
       </main>
 
-      <footer className="mx-auto max-w-[1400px] px-5 pb-8 text-[12px] leading-relaxed text-ink-3 sm:px-8">
+      <footer className="mx-auto max-w-[1400px] px-5 pb-8 text-xs leading-relaxed text-ink-3 sm:px-8">
         Source: National Statistics Office, MoSPI,{" "}
         <a className="underline hover:text-ink" href={governance.source.url} target="_blank" rel="noreferrer">
           Survey on Household Consumption Expenditure 2023-24 (NSS Report No. 592)

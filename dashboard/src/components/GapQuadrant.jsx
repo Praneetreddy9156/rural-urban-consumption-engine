@@ -129,7 +129,7 @@ export default function GapQuadrant({ states, selected, onSelect }) {
           </ScatterChart>
         </ResponsiveContainer>
       </div>
-      <dl className="mt-2 grid grid-cols-2 gap-2 text-[12px] leading-snug">
+      <dl className="mt-2 grid grid-cols-2 gap-2 text-xs leading-snug">
         <div className="rounded-md bg-canvas px-2.5 py-2">
           <dt className="font-semibold text-ink">↖ Urban-first</dt>
           <dd className="text-ink-3">Lower rural spend, wide gap: launch in cities, follow with rural packs.</dd>
@@ -147,7 +147,7 @@ export default function GapQuadrant({ states, selected, onSelect }) {
           <dd className="text-ink-3">High rural spend, narrow gap: one national premium range.</dd>
         </div>
       </dl>
-      <p className="mt-2 text-[11px] text-ink-3">
+      <p className="mt-2 text-xs text-ink-3">
         Grey lines are the medians across 36 States/UTs: rural MPCE {inr(mx)}, gap {ratio(my)}.
       </p>
     </div>

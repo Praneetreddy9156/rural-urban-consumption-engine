@@ -9,7 +9,7 @@ function SplitBar({ label, food, sector }) {
   const nonFood = 100 - food;
   return (
     <div>
-      <div className="mb-1 flex items-baseline justify-between text-[13px]">
+      <div className="mb-1 flex items-baseline justify-between text-sm">
         <span className="text-ink-2">{label}</span>
       </div>
       <div

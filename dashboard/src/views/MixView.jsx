@@ -69,14 +69,14 @@ export default function MixView({ data, selected, onSelect }) {
       <Card className="flex flex-wrap items-center gap-x-5 gap-y-3 px-5 py-3.5">
         <StateSelect states={states.states} value={selected} onChange={onSelect} />
         <TierChip tier={st.tier} name={st.segment} />
-        <span className="text-[13px] text-ink-3">
+        <span className="text-sm text-ink-3">
           Headroom <span className="tabular font-semibold text-ink">{num(st.headroom, 1)}</span>/100
         </span>
-        <span className="flex items-center gap-1.5 text-[12px] text-ink-3">
+        <span className="flex items-center gap-1.5 text-xs text-ink-3">
           Rural <ReliabilityBadge level={st.rural.reliability} compact />
           Urban <ReliabilityBadge level={st.urban.reliability} compact />
         </span>
-        {st.reliabilityNote ? <span className="text-[12px] text-bad">{st.reliabilityNote}</span> : null}
+        {st.reliabilityNote ? <span className="text-xs text-bad">{st.reliabilityNote}</span> : null}
       </Card>
 
       <div className="grid grid-cols-1 gap-5 xl:grid-cols-5">

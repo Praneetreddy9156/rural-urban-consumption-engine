@@ -32,7 +32,7 @@ This project answers that from **MoSPI's Household Consumption Expenditure Surve
 | Analytics SQL | `sql/02_analytics_queries.sql` | 11 views; six FMCG business questions with CTEs, `RANK`, `DENSE_RANK`, `PERCENT_RANK`, `FILTER`, `NULLIF` |
 | KPIs & segmentation | `scripts/02_kpi_and_segmentation.py` | Engel ratio, gap index, headroom score; quartile tiers vs K-means (silhouette), weight sensitivity |
 | Export | `scripts/03_export_dashboard_json.py` | Validated static JSON (~88 KB) with data-generated takeaways |
-| Dashboard | `dashboard/` | React 19 + Vite 8 + Tailwind 4 + Recharts + Lucide; 3 tabs, table view on every chart, governance drawer |
+| Dashboard | `dashboard/` | React 19 + Vite 8 + Tailwind 4 + Recharts + Lucide, IBM Plex Sans; 3 tabs, table view on every chart, governance drawer. Colours checked for colour-blind safety; layout checked against the ui-ux-pro-max design checklist |
 
 ## The six business questions
 
