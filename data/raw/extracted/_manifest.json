@@ -1,0 +1,29 @@
+{
+  "source": "MoSPI, NSS Report No. 592: Survey on Household Consumption Expenditure 2023-24",
+  "source_url": "https://mospi.gov.in/sites/default/files/publication_reports/Final_Report_HCES_2023-24L.pdf",
+  "pdf_file": "mospi_hces_2023_24_final_report_nss592.pdf",
+  "pdf_sha256": "368deb9c858dcc71c3bf0e6cad096a31b5b337a724cf92a113637f3302ea268e",
+  "pdf_pages_used": {
+    "1": "80",
+    "2R": "81",
+    "2U": "82",
+    "3R": "83-88",
+    "3U": "89-94",
+    "4R": "95-100",
+    "4U": "101-106",
+    "T1.1": "30",
+    "C1": "169",
+    "T3.2": "42"
+  },
+  "row_counts": {
+    "hces_s1_mpce_state_sector.csv": 74,
+    "hces_s2_mpce_fractile.csv": 962,
+    "hces_s3_item_value.csv": 2368,
+    "hces_s4_item_share.csv": 2368,
+    "hces_t11_sample_size.csv": 74,
+    "hces_c1_mpce_rse_ci.csv": 74,
+    "hces_t32_mpce_trend_major_states.csv": 19
+  },
+  "extracted_at_utc": "2026-12-05T12:41:50+00:00",
+  "extractor": "pymupdf 2.2"
+}

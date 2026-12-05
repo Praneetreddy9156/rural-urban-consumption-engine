@@ -1,0 +1,2369 @@
+state_ut,sector,item_no,item_category,share_pct,source_statement,source_page
+Andhra Pradesh,Rural,1,cereal,4.70,4R,95
+Arunachal Pradesh,Rural,1,cereal,4.36,4R,95
+Assam,Rural,1,cereal,5.39,4R,95
+Bihar,Rural,1,cereal,6.59,4R,95
+Chhattisgarh,Rural,1,cereal,3.87,4R,95
+Delhi,Rural,1,cereal,3.05,4R,95
+Andhra Pradesh,Rural,2,cereal substitutes,0.00,4R,95
+Arunachal Pradesh,Rural,2,cereal substitutes,0.00,4R,95
+Assam,Rural,2,cereal substitutes,,4R,95
+Bihar,Rural,2,cereal substitutes,0.00,4R,95
+Chhattisgarh,Rural,2,cereal substitutes,0.00,4R,95
+Delhi,Rural,2,cereal substitutes,,4R,95
+Andhra Pradesh,Rural,3,gram,0.13,4R,95
+Arunachal Pradesh,Rural,3,gram,0.13,4R,95
+Assam,Rural,3,gram,0.14,4R,95
+Bihar,Rural,3,gram,0.33,4R,95
+Chhattisgarh,Rural,3,gram,0.38,4R,95
+Delhi,Rural,3,gram,0.25,4R,95
+Andhra Pradesh,Rural,4,pulses and pulse products*,2.03,4R,95
+Arunachal Pradesh,Rural,4,pulses and pulse products*,0.83,4R,95
+Assam,Rural,4,pulses and pulse products*,1.51,4R,95
+Bihar,Rural,4,pulses and pulse products*,1.87,4R,95
+Chhattisgarh,Rural,4,pulses and pulse products*,3.22,4R,95
+Delhi,Rural,4,pulses and pulse products*,1.14,4R,95
+Andhra Pradesh,Rural,5,sugar,0.46,4R,95
+Arunachal Pradesh,Rural,5,sugar,0.27,4R,95
+Assam,Rural,5,sugar,0.51,4R,95
+Bihar,Rural,5,sugar,0.69,4R,95
+Chhattisgarh,Rural,5,sugar,0.80,4R,95
+Delhi,Rural,5,sugar,0.58,4R,95
+Andhra Pradesh,Rural,6,salt,0.10,4R,95
+Arunachal Pradesh,Rural,6,salt,0.08,4R,95
+Assam,Rural,6,salt,0.11,4R,95
+Bihar,Rural,6,salt,0.13,4R,95
+Chhattisgarh,Rural,6,salt,0.05,4R,95
+Delhi,Rural,6,salt,0.07,4R,95
+Andhra Pradesh,Rural,7,milk and milk products,6.80,4R,95
+Arunachal Pradesh,Rural,7,milk and milk products,3.41,4R,95
+Assam,Rural,7,milk and milk products,4.53,4R,95
+Bihar,Rural,7,milk and milk products,9.08,4R,95
+Chhattisgarh,Rural,7,milk and milk products,3.37,4R,95
+Delhi,Rural,7,milk and milk products,10.93,4R,95
+Andhra Pradesh,Rural,8,vegetables,5.32,4R,95
+Arunachal Pradesh,Rural,8,vegetables,7.50,4R,95
+Assam,Rural,8,vegetables,7.90,4R,95
+Bihar,Rural,8,vegetables,6.91,4R,95
+Chhattisgarh,Rural,8,vegetables,10.43,4R,95
+Delhi,Rural,8,vegetables,4.31,4R,95
+Andhra Pradesh,Rural,9,fruits (fresh),3.41,4R,95
+Arunachal Pradesh,Rural,9,fruits (fresh),2.86,4R,95
+Assam,Rural,9,fruits (fresh),3.29,4R,95
+Bihar,Rural,9,fruits (fresh),2.92,4R,95
+Chhattisgarh,Rural,9,fruits (fresh),2.65,4R,95
+Delhi,Rural,9,fruits (fresh),2.35,4R,95
+Andhra Pradesh,Rural,10,fruits (dry),1.62,4R,95
+Arunachal Pradesh,Rural,10,fruits (dry),1.36,4R,95
+Assam,Rural,10,fruits (dry),1.04,4R,95
+Bihar,Rural,10,fruits (dry),1.27,4R,95
+Chhattisgarh,Rural,10,fruits (dry),0.82,4R,95
+Delhi,Rural,10,fruits (dry),1.56,4R,95
+Andhra Pradesh,Rural,11,"egg, fish & meat",6.71,4R,95
+Arunachal Pradesh,Rural,11,"egg, fish & meat",9.72,4R,95
+Assam,Rural,11,"egg, fish & meat",10.09,4R,95
+Bihar,Rural,11,"egg, fish & meat",5.62,4R,95
+Chhattisgarh,Rural,11,"egg, fish & meat",4.39,4R,95
+Delhi,Rural,11,"egg, fish & meat",1.69,4R,95
+Andhra Pradesh,Rural,12,edible oil,2.31,4R,95
+Arunachal Pradesh,Rural,12,edible oil,1.92,4R,95
+Assam,Rural,12,edible oil,3.08,4R,95
+Bihar,Rural,12,edible oil,3.46,4R,95
+Chhattisgarh,Rural,12,edible oil,4.03,4R,95
+Delhi,Rural,12,edible oil,1.70,4R,95
+Andhra Pradesh,Rural,13,spices,3.08,4R,95
+Arunachal Pradesh,Rural,13,spices,1.97,4R,95
+Assam,Rural,13,spices,2.82,4R,95
+Bihar,Rural,13,spices,3.20,4R,95
+Chhattisgarh,Rural,13,spices,3.98,4R,95
+Delhi,Rural,13,spices,2.14,4R,95
+Andhra Pradesh,Rural,14,"beverages, processed food#, etc.",9.20,4R,95
+Arunachal Pradesh,Rural,14,"beverages, processed food#, etc.",15.82,4R,95
+Assam,Rural,14,"beverages, processed food#, etc.",12.79,4R,95
+Bihar,Rural,14,"beverages, processed food#, etc.",10.46,4R,95
+Chhattisgarh,Rural,14,"beverages, processed food#, etc.",8.65,4R,95
+Delhi,Rural,14,"beverages, processed food#, etc.",10.55,4R,95
+Andhra Pradesh,Rural,15,food: total (1-14),45.85,4R,95
+Arunachal Pradesh,Rural,15,food: total (1-14),50.24,4R,95
+Assam,Rural,15,food: total (1-14),53.22,4R,95
+Bihar,Rural,15,food: total (1-14),52.53,4R,95
+Chhattisgarh,Rural,15,food: total (1-14),46.63,4R,95
+Delhi,Rural,15,food: total (1-14),40.32,4R,95
+Andhra Pradesh,Rural,16,"pan, tobacco & intoxicants",3.75,4R,95
+Arunachal Pradesh,Rural,16,"pan, tobacco & intoxicants",7.74,4R,95
+Assam,Rural,16,"pan, tobacco & intoxicants",6.19,4R,95
+Bihar,Rural,16,"pan, tobacco & intoxicants",3.02,4R,95
+Chhattisgarh,Rural,16,"pan, tobacco & intoxicants",7.08,4R,95
+Delhi,Rural,16,"pan, tobacco & intoxicants",5.23,4R,95
+Andhra Pradesh,Rural,17,fuel and light,5.27,4R,95
+Arunachal Pradesh,Rural,17,fuel and light,4.40,4R,95
+Assam,Rural,17,fuel and light,6.42,4R,95
+Bihar,Rural,17,fuel and light,5.69,4R,95
+Chhattisgarh,Rural,17,fuel and light,7.23,4R,95
+Delhi,Rural,17,fuel and light,5.64,4R,95
+Andhra Pradesh,Rural,18,toilet articles,2.71,4R,95
+Arunachal Pradesh,Rural,18,toilet articles,3.06,4R,95
+Assam,Rural,18,toilet articles,3.16,4R,95
+Bihar,Rural,18,toilet articles,2.98,4R,95
+Chhattisgarh,Rural,18,toilet articles,3.73,4R,95
+Delhi,Rural,18,toilet articles,3.57,4R,95
+Andhra Pradesh,Rural,19,other household consumables,2.48,4R,95
+Arunachal Pradesh,Rural,19,other household consumables,2.39,4R,95
+Assam,Rural,19,other household consumables,2.00,4R,95
+Bihar,Rural,19,other household consumables,2.38,4R,95
+Chhattisgarh,Rural,19,other household consumables,2.13,4R,95
+Delhi,Rural,19,other household consumables,2.38,4R,95
+Andhra Pradesh,Rural,20,education,3.00,4R,95
+Arunachal Pradesh,Rural,20,education,1.90,4R,95
+Assam,Rural,20,education,1.84,4R,95
+Bihar,Rural,20,education,3.21,4R,95
+Chhattisgarh,Rural,20,education,1.02,4R,95
+Delhi,Rural,20,education,3.93,4R,95
+Andhra Pradesh,Rural,21,medical (hospitalization),2.44,4R,95
+Arunachal Pradesh,Rural,21,medical (hospitalization),0.33,4R,95
+Assam,Rural,21,medical (hospitalization),0.83,4R,95
+Bihar,Rural,21,medical (hospitalization),1.81,4R,95
+Chhattisgarh,Rural,21,medical (hospitalization),1.09,4R,95
+Delhi,Rural,21,medical (hospitalization),0.49,4R,95
+Andhra Pradesh,Rural,22,medical (non- hospitalization),5.78,4R,95
+Arunachal Pradesh,Rural,22,medical (non- hospitalization),1.70,4R,95
+Assam,Rural,22,medical (non- hospitalization),2.71,4R,95
+Bihar,Rural,22,medical (non- hospitalization),4.90,4R,95
+Chhattisgarh,Rural,22,medical (non- hospitalization),4.10,4R,95
+Delhi,Rural,22,medical (non- hospitalization),3.75,4R,95
+Andhra Pradesh,Rural,23,conveyance,8.94,4R,95
+Arunachal Pradesh,Rural,23,conveyance,7.46,4R,95
+Assam,Rural,23,conveyance,5.95,4R,95
+Bihar,Rural,23,conveyance,4.86,4R,95
+Chhattisgarh,Rural,23,conveyance,8.05,4R,95
+Delhi,Rural,23,conveyance,9.54,4R,95
+Andhra Pradesh,Rural,24,consumer services excluding conveyance&,4.77,4R,95
+Arunachal Pradesh,Rural,24,consumer services excluding conveyance&,4.54,4R,95
+Assam,Rural,24,consumer services excluding conveyance&,4.46,4R,95
+Bihar,Rural,24,consumer services excluding conveyance&,5.01,4R,95
+Chhattisgarh,Rural,24,consumer services excluding conveyance&,4.69,4R,95
+Delhi,Rural,24,consumer services excluding conveyance&,5.01,4R,95
+Andhra Pradesh,Rural,25,entertainment,1.83,4R,95
+Arunachal Pradesh,Rural,25,entertainment,1.46,4R,95
+Assam,Rural,25,entertainment,1.00,4R,95
+Bihar,Rural,25,entertainment,0.89,4R,95
+Chhattisgarh,Rural,25,entertainment,0.73,4R,95
+Delhi,Rural,25,entertainment,2.14,4R,95
+Andhra Pradesh,Rural,26,rent,0.74,4R,95
+Arunachal Pradesh,Rural,26,rent,0.87,4R,95
+Assam,Rural,26,rent,0.23,4R,95
+Bihar,Rural,26,rent,0.38,4R,95
+Chhattisgarh,Rural,26,rent,0.27,4R,95
+Delhi,Rural,26,rent,3.98,4R,95
+Andhra Pradesh,Rural,27,other taxes & cesses,0.28,4R,95
+Arunachal Pradesh,Rural,27,other taxes & cesses,0.24,4R,95
+Assam,Rural,27,other taxes & cesses,0.18,4R,95
+Bihar,Rural,27,other taxes & cesses,0.21,4R,95
+Chhattisgarh,Rural,27,other taxes & cesses,0.40,4R,95
+Delhi,Rural,27,other taxes & cesses,0.11,4R,95
+Andhra Pradesh,Rural,28,clothing & bedding$,4.73,4R,95
+Arunachal Pradesh,Rural,28,clothing & bedding$,5.89,4R,95
+Assam,Rural,28,clothing & bedding$,6.20,4R,95
+Bihar,Rural,28,clothing & bedding$,5.65,4R,95
+Chhattisgarh,Rural,28,clothing & bedding$,6.74,4R,95
+Delhi,Rural,28,clothing & bedding$,4.95,4R,95
+Andhra Pradesh,Rural,29,footwear,0.68,4R,95
+Arunachal Pradesh,Rural,29,footwear,1.04,4R,95
+Assam,Rural,29,footwear,0.85,4R,95
+Bihar,Rural,29,footwear,0.75,4R,95
+Chhattisgarh,Rural,29,footwear,1.05,4R,95
+Delhi,Rural,29,footwear,0.73,4R,95
+Andhra Pradesh,Rural,30,durable goods,6.74,4R,95
+Arunachal Pradesh,Rural,30,durable goods,6.74,4R,95
+Assam,Rural,30,durable goods,4.74,4R,95
+Bihar,Rural,30,durable goods,5.71,4R,95
+Chhattisgarh,Rural,30,durable goods,5.04,4R,95
+Delhi,Rural,30,durable goods,8.24,4R,95
+Andhra Pradesh,Rural,31,non-food: total (16-30),54.15,4R,95
+Arunachal Pradesh,Rural,31,non-food: total (16-30),49.76,4R,95
+Assam,Rural,31,non-food: total (16-30),46.78,4R,95
+Bihar,Rural,31,non-food: total (16-30),47.47,4R,95
+Chhattisgarh,Rural,31,non-food: total (16-30),53.37,4R,95
+Delhi,Rural,31,non-food: total (16-30),59.68,4R,95
+Andhra Pradesh,Rural,32,total expenditure (15+31),100.00,4R,95
+Arunachal Pradesh,Rural,32,total expenditure (15+31),100.00,4R,95
+Assam,Rural,32,total expenditure (15+31),100.00,4R,95
+Bihar,Rural,32,total expenditure (15+31),100.00,4R,95
+Chhattisgarh,Rural,32,total expenditure (15+31),100.00,4R,95
+Delhi,Rural,32,total expenditure (15+31),100.00,4R,95
+Goa,Rural,1,cereal,3.75,4R,96
+Gujarat,Rural,1,cereal,4.50,4R,96
+Haryana,Rural,1,cereal,2.92,4R,96
+Himachal Pradesh,Rural,1,cereal,4.02,4R,96
+Jharkhand,Rural,1,cereal,7.90,4R,96
+Karnataka,Rural,1,cereal,4.78,4R,96
+Goa,Rural,2,cereal substitutes,,4R,96
+Gujarat,Rural,2,cereal substitutes,0.01,4R,96
+Haryana,Rural,2,cereal substitutes,0.01,4R,96
+Himachal Pradesh,Rural,2,cereal substitutes,0.02,4R,96
+Jharkhand,Rural,2,cereal substitutes,,4R,96
+Karnataka,Rural,2,cereal substitutes,0.00,4R,96
+Goa,Rural,3,gram,0.38,4R,96
+Gujarat,Rural,3,gram,0.41,4R,96
+Haryana,Rural,3,gram,0.32,4R,96
+Himachal Pradesh,Rural,3,gram,0.35,4R,96
+Jharkhand,Rural,3,gram,0.34,4R,96
+Karnataka,Rural,3,gram,0.24,4R,96
+Goa,Rural,4,pulses and pulse products*,1.21,4R,96
+Gujarat,Rural,4,pulses and pulse products*,1.76,4R,96
+Haryana,Rural,4,pulses and pulse products*,0.98,4R,96
+Himachal Pradesh,Rural,4,pulses and pulse products*,1.80,4R,96
+Jharkhand,Rural,4,pulses and pulse products*,1.88,4R,96
+Karnataka,Rural,4,pulses and pulse products*,2.03,4R,96
+Goa,Rural,5,sugar,0.46,4R,96
+Gujarat,Rural,5,sugar,0.86,4R,96
+Haryana,Rural,5,sugar,0.99,4R,96
+Himachal Pradesh,Rural,5,sugar,0.76,4R,96
+Jharkhand,Rural,5,sugar,0.58,4R,96
+Karnataka,Rural,5,sugar,0.74,4R,96
+Goa,Rural,6,salt,0.07,4R,96
+Gujarat,Rural,6,salt,0.07,4R,96
+Haryana,Rural,6,salt,0.11,4R,96
+Himachal Pradesh,Rural,6,salt,0.07,4R,96
+Jharkhand,Rural,6,salt,0.13,4R,96
+Karnataka,Rural,6,salt,0.08,4R,96
+Goa,Rural,7,milk and milk products,5.80,4R,96
+Gujarat,Rural,7,milk and milk products,11.99,4R,96
+Haryana,Rural,7,milk and milk products,20.64,4R,96
+Himachal Pradesh,Rural,7,milk and milk products,11.03,4R,96
+Jharkhand,Rural,7,milk and milk products,5.45,4R,96
+Karnataka,Rural,7,milk and milk products,5.48,4R,96
+Goa,Rural,8,vegetables,4.64,4R,96
+Gujarat,Rural,8,vegetables,6.59,4R,96
+Haryana,Rural,8,vegetables,5.63,4R,96
+Himachal Pradesh,Rural,8,vegetables,5.44,4R,96
+Jharkhand,Rural,8,vegetables,7.16,4R,96
+Karnataka,Rural,8,vegetables,4.88,4R,96
+Goa,Rural,9,fruits (fresh),4.16,4R,96
+Gujarat,Rural,9,fruits (fresh),2.50,4R,96
+Haryana,Rural,9,fruits (fresh),2.32,4R,96
+Himachal Pradesh,Rural,9,fruits (fresh),2.37,4R,96
+Jharkhand,Rural,9,fruits (fresh),2.12,4R,96
+Karnataka,Rural,9,fruits (fresh),3.25,4R,96
+Goa,Rural,10,fruits (dry),1.21,4R,96
+Gujarat,Rural,10,fruits (dry),0.90,4R,96
+Haryana,Rural,10,fruits (dry),0.92,4R,96
+Himachal Pradesh,Rural,10,fruits (dry),1.56,4R,96
+Jharkhand,Rural,10,fruits (dry),0.79,4R,96
+Karnataka,Rural,10,fruits (dry),1.51,4R,96
+Goa,Rural,11,"egg, fish & meat",9.79,4R,96
+Gujarat,Rural,11,"egg, fish & meat",1.19,4R,96
+Haryana,Rural,11,"egg, fish & meat",0.92,4R,96
+Himachal Pradesh,Rural,11,"egg, fish & meat",2.34,4R,96
+Jharkhand,Rural,11,"egg, fish & meat",6.23,4R,96
+Karnataka,Rural,11,"egg, fish & meat",5.40,4R,96
+Goa,Rural,12,edible oil,1.46,4R,96
+Gujarat,Rural,12,edible oil,4.08,4R,96
+Haryana,Rural,12,edible oil,1.13,4R,96
+Himachal Pradesh,Rural,12,edible oil,2.01,4R,96
+Jharkhand,Rural,12,edible oil,3.62,4R,96
+Karnataka,Rural,12,edible oil,2.31,4R,96
+Goa,Rural,13,spices,2.63,4R,96
+Gujarat,Rural,13,spices,3.82,4R,96
+Haryana,Rural,13,spices,3.73,4R,96
+Himachal Pradesh,Rural,13,spices,2.02,4R,96
+Jharkhand,Rural,13,spices,3.52,4R,96
+Karnataka,Rural,13,spices,3.21,4R,96
+Goa,Rural,14,"beverages, processed food#, etc.",13.32,4R,96
+Gujarat,Rural,14,"beverages, processed food#, etc.",10.33,4R,96
+Haryana,Rural,14,"beverages, processed food#, etc.",7.35,4R,96
+Himachal Pradesh,Rural,14,"beverages, processed food#, etc.",10.95,4R,96
+Jharkhand,Rural,14,"beverages, processed food#, etc.",9.04,4R,96
+Karnataka,Rural,14,"beverages, processed food#, etc.",11.16,4R,96
+Goa,Rural,15,food: total (1-14),48.87,4R,96
+Gujarat,Rural,15,food: total (1-14),49.01,4R,96
+Haryana,Rural,15,food: total (1-14),47.98,4R,96
+Himachal Pradesh,Rural,15,food: total (1-14),44.73,4R,96
+Jharkhand,Rural,15,food: total (1-14),48.77,4R,96
+Karnataka,Rural,15,food: total (1-14),45.08,4R,96
+Goa,Rural,16,"pan, tobacco & intoxicants",2.49,4R,96
+Gujarat,Rural,16,"pan, tobacco & intoxicants",3.04,4R,96
+Haryana,Rural,16,"pan, tobacco & intoxicants",3.16,4R,96
+Himachal Pradesh,Rural,16,"pan, tobacco & intoxicants",2.68,4R,96
+Jharkhand,Rural,16,"pan, tobacco & intoxicants",3.52,4R,96
+Karnataka,Rural,16,"pan, tobacco & intoxicants",4.21,4R,96
+Goa,Rural,17,fuel and light,4.49,4R,96
+Gujarat,Rural,17,fuel and light,6.82,4R,96
+Haryana,Rural,17,fuel and light,6.08,4R,96
+Himachal Pradesh,Rural,17,fuel and light,5.68,4R,96
+Jharkhand,Rural,17,fuel and light,7.60,4R,96
+Karnataka,Rural,17,fuel and light,5.45,4R,96
+Goa,Rural,18,toilet articles,2.87,4R,96
+Gujarat,Rural,18,toilet articles,2.68,4R,96
+Haryana,Rural,18,toilet articles,2.63,4R,96
+Himachal Pradesh,Rural,18,toilet articles,3.47,4R,96
+Jharkhand,Rural,18,toilet articles,2.95,4R,96
+Karnataka,Rural,18,toilet articles,2.85,4R,96
+Goa,Rural,19,other household consumables,2.97,4R,96
+Gujarat,Rural,19,other household consumables,2.25,4R,96
+Haryana,Rural,19,other household consumables,2.13,4R,96
+Himachal Pradesh,Rural,19,other household consumables,2.76,4R,96
+Jharkhand,Rural,19,other household consumables,2.15,4R,96
+Karnataka,Rural,19,other household consumables,2.85,4R,96
+Goa,Rural,20,education,1.66,4R,96
+Gujarat,Rural,20,education,1.95,4R,96
+Haryana,Rural,20,education,4.79,4R,96
+Himachal Pradesh,Rural,20,education,4.02,4R,96
+Jharkhand,Rural,20,education,2.88,4R,96
+Karnataka,Rural,20,education,2.96,4R,96
+Goa,Rural,21,medical (hospitalization),0.99,4R,96
+Gujarat,Rural,21,medical (hospitalization),2.99,4R,96
+Haryana,Rural,21,medical (hospitalization),1.69,4R,96
+Himachal Pradesh,Rural,21,medical (hospitalization),2.16,4R,96
+Jharkhand,Rural,21,medical (hospitalization),2.00,4R,96
+Karnataka,Rural,21,medical (hospitalization),2.73,4R,96
+Goa,Rural,22,medical (non- hospitalization),4.48,4R,96
+Gujarat,Rural,22,medical (non- hospitalization),3.32,4R,96
+Haryana,Rural,22,medical (non- hospitalization),4.31,4R,96
+Himachal Pradesh,Rural,22,medical (non- hospitalization),4.76,4R,96
+Jharkhand,Rural,22,medical (non- hospitalization),4.17,4R,96
+Karnataka,Rural,22,medical (non- hospitalization),3.34,4R,96
+Goa,Rural,23,conveyance,11.14,4R,96
+Gujarat,Rural,23,conveyance,8.34,4R,96
+Haryana,Rural,23,conveyance,7.58,4R,96
+Himachal Pradesh,Rural,23,conveyance,7.24,4R,96
+Jharkhand,Rural,23,conveyance,6.43,4R,96
+Karnataka,Rural,23,conveyance,8.55,4R,96
+Goa,Rural,24,consumer services excluding conveyance&,5.61,4R,96
+Gujarat,Rural,24,consumer services excluding conveyance&,5.08,4R,96
+Haryana,Rural,24,consumer services excluding conveyance&,5.40,4R,96
+Himachal Pradesh,Rural,24,consumer services excluding conveyance&,6.14,4R,96
+Jharkhand,Rural,24,consumer services excluding conveyance&,5.23,4R,96
+Karnataka,Rural,24,consumer services excluding conveyance&,5.45,4R,96
+Goa,Rural,25,entertainment,1.57,4R,96
+Gujarat,Rural,25,entertainment,0.91,4R,96
+Haryana,Rural,25,entertainment,0.79,4R,96
+Himachal Pradesh,Rural,25,entertainment,0.68,4R,96
+Jharkhand,Rural,25,entertainment,0.48,4R,96
+Karnataka,Rural,25,entertainment,1.69,4R,96
+Goa,Rural,26,rent,0.53,4R,96
+Gujarat,Rural,26,rent,0.46,4R,96
+Haryana,Rural,26,rent,0.07,4R,96
+Himachal Pradesh,Rural,26,rent,1.52,4R,96
+Jharkhand,Rural,26,rent,0.26,4R,96
+Karnataka,Rural,26,rent,1.05,4R,96
+Goa,Rural,27,other taxes & cesses,0.16,4R,96
+Gujarat,Rural,27,other taxes & cesses,0.31,4R,96
+Haryana,Rural,27,other taxes & cesses,0.16,4R,96
+Himachal Pradesh,Rural,27,other taxes & cesses,0.08,4R,96
+Jharkhand,Rural,27,other taxes & cesses,0.23,4R,96
+Karnataka,Rural,27,other taxes & cesses,0.40,4R,96
+Goa,Rural,28,clothing & bedding$,4.27,4R,96
+Gujarat,Rural,28,clothing & bedding$,5.91,4R,96
+Haryana,Rural,28,clothing & bedding$,5.42,4R,96
+Himachal Pradesh,Rural,28,clothing & bedding$,5.85,4R,96
+Jharkhand,Rural,28,clothing & bedding$,5.95,4R,96
+Karnataka,Rural,28,clothing & bedding$,4.72,4R,96
+Goa,Rural,29,footwear,0.73,4R,96
+Gujarat,Rural,29,footwear,0.98,4R,96
+Haryana,Rural,29,footwear,1.32,4R,96
+Himachal Pradesh,Rural,29,footwear,1.60,4R,96
+Jharkhand,Rural,29,footwear,0.94,4R,96
+Karnataka,Rural,29,footwear,0.86,4R,96
+Goa,Rural,30,durable goods,7.16,4R,96
+Gujarat,Rural,30,durable goods,5.94,4R,96
+Haryana,Rural,30,durable goods,6.49,4R,96
+Himachal Pradesh,Rural,30,durable goods,6.63,4R,96
+Jharkhand,Rural,30,durable goods,6.43,4R,96
+Karnataka,Rural,30,durable goods,7.83,4R,96
+Goa,Rural,31,non-food: total (16-30),51.13,4R,96
+Gujarat,Rural,31,non-food: total (16-30),50.99,4R,96
+Haryana,Rural,31,non-food: total (16-30),52.02,4R,96
+Himachal Pradesh,Rural,31,non-food: total (16-30),55.27,4R,96
+Jharkhand,Rural,31,non-food: total (16-30),51.23,4R,96
+Karnataka,Rural,31,non-food: total (16-30),54.92,4R,96
+Goa,Rural,32,total expenditure (15+31),100.00,4R,96
+Gujarat,Rural,32,total expenditure (15+31),100.00,4R,96
+Haryana,Rural,32,total expenditure (15+31),100.00,4R,96
+Himachal Pradesh,Rural,32,total expenditure (15+31),100.00,4R,96
+Jharkhand,Rural,32,total expenditure (15+31),100.00,4R,96
+Karnataka,Rural,32,total expenditure (15+31),100.00,4R,96
+Kerala,Rural,1,cereal,3.17,4R,97
+Madhya Pradesh,Rural,1,cereal,4.64,4R,97
+Maharashtra,Rural,1,cereal,4.76,4R,97
+Manipur,Rural,1,cereal,7.28,4R,97
+Meghalaya,Rural,1,cereal,4.68,4R,97
+Mizoram,Rural,1,cereal,2.14,4R,97
+Kerala,Rural,2,cereal substitutes,0.19,4R,97
+Madhya Pradesh,Rural,2,cereal substitutes,0.06,4R,97
+Maharashtra,Rural,2,cereal substitutes,0.14,4R,97
+Manipur,Rural,2,cereal substitutes,,4R,97
+Meghalaya,Rural,2,cereal substitutes,,4R,97
+Mizoram,Rural,2,cereal substitutes,,4R,97
+Kerala,Rural,3,gram,0.23,4R,97
+Madhya Pradesh,Rural,3,gram,0.28,4R,97
+Maharashtra,Rural,3,gram,0.24,4R,97
+Manipur,Rural,3,gram,0.17,4R,97
+Meghalaya,Rural,3,gram,0.07,4R,97
+Mizoram,Rural,3,gram,0.01,4R,97
+Kerala,Rural,4,pulses and pulse products*,1.36,4R,97
+Madhya Pradesh,Rural,4,pulses and pulse products*,2.56,4R,97
+Maharashtra,Rural,4,pulses and pulse products*,2.02,4R,97
+Manipur,Rural,4,pulses and pulse products*,0.81,4R,97
+Meghalaya,Rural,4,pulses and pulse products*,1.01,4R,97
+Mizoram,Rural,4,pulses and pulse products*,0.70,4R,97
+Kerala,Rural,5,sugar,0.54,4R,97
+Madhya Pradesh,Rural,5,sugar,1.11,4R,97
+Maharashtra,Rural,5,sugar,1.06,4R,97
+Manipur,Rural,5,sugar,0.38,4R,97
+Meghalaya,Rural,5,sugar,0.69,4R,97
+Mizoram,Rural,5,sugar,0.30,4R,97
+Kerala,Rural,6,salt,0.05,4R,97
+Madhya Pradesh,Rural,6,salt,0.05,4R,97
+Maharashtra,Rural,6,salt,0.11,4R,97
+Manipur,Rural,6,salt,0.10,4R,97
+Meghalaya,Rural,6,salt,0.13,4R,97
+Mizoram,Rural,6,salt,0.11,4R,97
+Kerala,Rural,7,milk and milk products,3.92,4R,97
+Madhya Pradesh,Rural,7,milk and milk products,9.73,4R,97
+Maharashtra,Rural,7,milk and milk products,6.28,4R,97
+Manipur,Rural,7,milk and milk products,3.11,4R,97
+Meghalaya,Rural,7,milk and milk products,3.31,4R,97
+Mizoram,Rural,7,milk and milk products,3.26,4R,97
+Kerala,Rural,8,vegetables,3.83,4R,97
+Madhya Pradesh,Rural,8,vegetables,5.92,4R,97
+Maharashtra,Rural,8,vegetables,5.33,4R,97
+Manipur,Rural,8,vegetables,6.32,4R,97
+Meghalaya,Rural,8,vegetables,9.47,4R,97
+Mizoram,Rural,8,vegetables,7.38,4R,97
+Kerala,Rural,9,fruits (fresh),3.64,4R,97
+Madhya Pradesh,Rural,9,fruits (fresh),2.49,4R,97
+Maharashtra,Rural,9,fruits (fresh),2.25,4R,97
+Manipur,Rural,9,fruits (fresh),2.72,4R,97
+Meghalaya,Rural,9,fruits (fresh),2.68,4R,97
+Mizoram,Rural,9,fruits (fresh),2.59,4R,97
+Kerala,Rural,10,fruits (dry),0.77,4R,97
+Madhya Pradesh,Rural,10,fruits (dry),1.18,4R,97
+Maharashtra,Rural,10,fruits (dry),1.72,4R,97
+Manipur,Rural,10,fruits (dry),0.79,4R,97
+Meghalaya,Rural,10,fruits (dry),0.45,4R,97
+Mizoram,Rural,10,fruits (dry),1.00,4R,97
+Kerala,Rural,11,"egg, fish & meat",9.41,4R,97
+Madhya Pradesh,Rural,11,"egg, fish & meat",2.10,4R,97
+Maharashtra,Rural,11,"egg, fish & meat",3.92,4R,97
+Manipur,Rural,11,"egg, fish & meat",11.32,4R,97
+Meghalaya,Rural,11,"egg, fish & meat",12.92,4R,97
+Mizoram,Rural,11,"egg, fish & meat",10.99,4R,97
+Kerala,Rural,12,edible oil,1.81,4R,97
+Madhya Pradesh,Rural,12,edible oil,3.09,4R,97
+Maharashtra,Rural,12,edible oil,2.79,4R,97
+Manipur,Rural,12,edible oil,2.47,4R,97
+Meghalaya,Rural,12,edible oil,3.00,4R,97
+Mizoram,Rural,12,edible oil,2.31,4R,97
+Kerala,Rural,13,spices,2.89,4R,97
+Madhya Pradesh,Rural,13,spices,3.43,4R,97
+Maharashtra,Rural,13,spices,3.30,4R,97
+Manipur,Rural,13,spices,3.05,4R,97
+Meghalaya,Rural,13,spices,1.91,4R,97
+Mizoram,Rural,13,spices,2.46,4R,97
+Kerala,Rural,14,"beverages, processed food#, etc.",8.52,4R,97
+Madhya Pradesh,Rural,14,"beverages, processed food#, etc.",7.89,4R,97
+Maharashtra,Rural,14,"beverages, processed food#, etc.",8.84,4R,97
+Manipur,Rural,14,"beverages, processed food#, etc.",10.05,4R,97
+Meghalaya,Rural,14,"beverages, processed food#, etc.",9.98,4R,97
+Mizoram,Rural,14,"beverages, processed food#, etc.",13.69,4R,97
+Kerala,Rural,15,food: total (1-14),40.32,4R,97
+Madhya Pradesh,Rural,15,food: total (1-14),44.52,4R,97
+Maharashtra,Rural,15,food: total (1-14),42.74,4R,97
+Manipur,Rural,15,food: total (1-14),48.59,4R,97
+Meghalaya,Rural,15,food: total (1-14),50.31,4R,97
+Mizoram,Rural,15,food: total (1-14),46.97,4R,97
+Kerala,Rural,16,"pan, tobacco & intoxicants",1.49,4R,97
+Madhya Pradesh,Rural,16,"pan, tobacco & intoxicants",6.34,4R,97
+Maharashtra,Rural,16,"pan, tobacco & intoxicants",2.30,4R,97
+Manipur,Rural,16,"pan, tobacco & intoxicants",5.91,4R,97
+Meghalaya,Rural,16,"pan, tobacco & intoxicants",9.04,4R,97
+Mizoram,Rural,16,"pan, tobacco & intoxicants",6.81,4R,97
+Kerala,Rural,17,fuel and light,5.79,4R,97
+Madhya Pradesh,Rural,17,fuel and light,4.81,4R,97
+Maharashtra,Rural,17,fuel and light,6.79,4R,97
+Manipur,Rural,17,fuel and light,6.26,4R,97
+Meghalaya,Rural,17,fuel and light,5.71,4R,97
+Mizoram,Rural,17,fuel and light,5.87,4R,97
+Kerala,Rural,18,toilet articles,1.97,4R,97
+Madhya Pradesh,Rural,18,toilet articles,3.02,4R,97
+Maharashtra,Rural,18,toilet articles,2.76,4R,97
+Manipur,Rural,18,toilet articles,3.36,4R,97
+Meghalaya,Rural,18,toilet articles,3.01,4R,97
+Mizoram,Rural,18,toilet articles,3.53,4R,97
+Kerala,Rural,19,other household consumables,1.71,4R,97
+Madhya Pradesh,Rural,19,other household consumables,2.49,4R,97
+Maharashtra,Rural,19,other household consumables,2.35,4R,97
+Manipur,Rural,19,other household consumables,1.93,4R,97
+Meghalaya,Rural,19,other household consumables,2.43,4R,97
+Mizoram,Rural,19,other household consumables,2.73,4R,97
+Kerala,Rural,20,education,2.20,4R,97
+Madhya Pradesh,Rural,20,education,3.24,4R,97
+Maharashtra,Rural,20,education,3.41,4R,97
+Manipur,Rural,20,education,4.28,4R,97
+Meghalaya,Rural,20,education,3.02,4R,97
+Mizoram,Rural,20,education,1.58,4R,97
+Kerala,Rural,21,medical (hospitalization),3.68,4R,97
+Madhya Pradesh,Rural,21,medical (hospitalization),1.74,4R,97
+Maharashtra,Rural,21,medical (hospitalization),3.83,4R,97
+Manipur,Rural,21,medical (hospitalization),0.69,4R,97
+Meghalaya,Rural,21,medical (hospitalization),0.39,4R,97
+Mizoram,Rural,21,medical (hospitalization),0.53,4R,97
+Kerala,Rural,22,medical (non- hospitalization),6.66,4R,97
+Madhya Pradesh,Rural,22,medical (non- hospitalization),4.73,4R,97
+Maharashtra,Rural,22,medical (non- hospitalization),4.20,4R,97
+Manipur,Rural,22,medical (non- hospitalization),2.86,4R,97
+Meghalaya,Rural,22,medical (non- hospitalization),1.37,4R,97
+Mizoram,Rural,22,medical (non- hospitalization),2.59,4R,97
+Kerala,Rural,23,conveyance,11.38,4R,97
+Madhya Pradesh,Rural,23,conveyance,8.69,4R,97
+Maharashtra,Rural,23,conveyance,9.29,4R,97
+Manipur,Rural,23,conveyance,8.68,4R,97
+Meghalaya,Rural,23,conveyance,6.30,4R,97
+Mizoram,Rural,23,conveyance,6.13,4R,97
+Kerala,Rural,24,consumer services excluding conveyance&,5.79,4R,97
+Madhya Pradesh,Rural,24,consumer services excluding conveyance&,5.37,4R,97
+Maharashtra,Rural,24,consumer services excluding conveyance&,5.99,4R,97
+Manipur,Rural,24,consumer services excluding conveyance&,4.25,4R,97
+Meghalaya,Rural,24,consumer services excluding conveyance&,4.57,4R,97
+Mizoram,Rural,24,consumer services excluding conveyance&,6.01,4R,97
+Kerala,Rural,25,entertainment,1.79,4R,97
+Madhya Pradesh,Rural,25,entertainment,0.67,4R,97
+Maharashtra,Rural,25,entertainment,1.03,4R,97
+Manipur,Rural,25,entertainment,1.21,4R,97
+Meghalaya,Rural,25,entertainment,0.99,4R,97
+Mizoram,Rural,25,entertainment,1.35,4R,97
+Kerala,Rural,26,rent,1.27,4R,97
+Madhya Pradesh,Rural,26,rent,0.23,4R,97
+Maharashtra,Rural,26,rent,1.35,4R,97
+Manipur,Rural,26,rent,0.26,4R,97
+Meghalaya,Rural,26,rent,0.37,4R,97
+Mizoram,Rural,26,rent,1.89,4R,97
+Kerala,Rural,27,other taxes & cesses,0.22,4R,97
+Madhya Pradesh,Rural,27,other taxes & cesses,0.16,4R,97
+Maharashtra,Rural,27,other taxes & cesses,0.65,4R,97
+Manipur,Rural,27,other taxes & cesses,0.23,4R,97
+Meghalaya,Rural,27,other taxes & cesses,0.21,4R,97
+Mizoram,Rural,27,other taxes & cesses,0.19,4R,97
+Kerala,Rural,28,clothing & bedding$,4.41,4R,97
+Madhya Pradesh,Rural,28,clothing & bedding$,6.37,4R,97
+Maharashtra,Rural,28,clothing & bedding$,5.55,4R,97
+Manipur,Rural,28,clothing & bedding$,4.55,4R,97
+Meghalaya,Rural,28,clothing & bedding$,6.25,4R,97
+Mizoram,Rural,28,clothing & bedding$,4.96,4R,97
+Kerala,Rural,29,footwear,0.79,4R,97
+Madhya Pradesh,Rural,29,footwear,1.21,4R,97
+Maharashtra,Rural,29,footwear,1.02,4R,97
+Manipur,Rural,29,footwear,1.26,4R,97
+Meghalaya,Rural,29,footwear,1.64,4R,97
+Mizoram,Rural,29,footwear,2.07,4R,97
+Kerala,Rural,30,durable goods,10.54,4R,97
+Madhya Pradesh,Rural,30,durable goods,6.40,4R,97
+Maharashtra,Rural,30,durable goods,6.73,4R,97
+Manipur,Rural,30,durable goods,5.68,4R,97
+Meghalaya,Rural,30,durable goods,4.39,4R,97
+Mizoram,Rural,30,durable goods,6.77,4R,97
+Kerala,Rural,31,non-food: total (16-30),59.68,4R,97
+Madhya Pradesh,Rural,31,non-food: total (16-30),55.48,4R,97
+Maharashtra,Rural,31,non-food: total (16-30),57.26,4R,97
+Manipur,Rural,31,non-food: total (16-30),51.41,4R,97
+Meghalaya,Rural,31,non-food: total (16-30),49.69,4R,97
+Mizoram,Rural,31,non-food: total (16-30),53.03,4R,97
+Kerala,Rural,32,total expenditure (15+31),100.00,4R,97
+Madhya Pradesh,Rural,32,total expenditure (15+31),100.00,4R,97
+Maharashtra,Rural,32,total expenditure (15+31),100.00,4R,97
+Manipur,Rural,32,total expenditure (15+31),100.00,4R,97
+Meghalaya,Rural,32,total expenditure (15+31),100.00,4R,97
+Mizoram,Rural,32,total expenditure (15+31),100.00,4R,97
+Nagaland,Rural,1,cereal,5.02,4R,98
+Odisha,Rural,1,cereal,7.49,4R,98
+Punjab,Rural,1,cereal,2.56,4R,98
+Rajasthan,Rural,1,cereal,4.41,4R,98
+Sikkim,Rural,1,cereal,3.01,4R,98
+Tamil Nadu,Rural,1,cereal,4.35,4R,98
+Nagaland,Rural,2,cereal substitutes,0.04,4R,98
+Odisha,Rural,2,cereal substitutes,0.00,4R,98
+Punjab,Rural,2,cereal substitutes,,4R,98
+Rajasthan,Rural,2,cereal substitutes,0.01,4R,98
+Sikkim,Rural,2,cereal substitutes,0.03,4R,98
+Tamil Nadu,Rural,2,cereal substitutes,0.01,4R,98
+Nagaland,Rural,3,gram,0.04,4R,98
+Odisha,Rural,3,gram,0.19,4R,98
+Punjab,Rural,3,gram,0.36,4R,98
+Rajasthan,Rural,3,gram,0.20,4R,98
+Sikkim,Rural,3,gram,0.10,4R,98
+Tamil Nadu,Rural,3,gram,0.17,4R,98
+Nagaland,Rural,4,pulses and pulse products*,0.77,4R,98
+Odisha,Rural,4,pulses and pulse products*,2.58,4R,98
+Punjab,Rural,4,pulses and pulse products*,1.24,4R,98
+Rajasthan,Rural,4,pulses and pulse products*,0.82,4R,98
+Sikkim,Rural,4,pulses and pulse products*,1.02,4R,98
+Tamil Nadu,Rural,4,pulses and pulse products*,1.57,4R,98
+Nagaland,Rural,5,sugar,0.34,4R,98
+Odisha,Rural,5,sugar,0.67,4R,98
+Punjab,Rural,5,sugar,1.01,4R,98
+Rajasthan,Rural,5,sugar,1.06,4R,98
+Sikkim,Rural,5,sugar,0.43,4R,98
+Tamil Nadu,Rural,5,sugar,0.37,4R,98
+Nagaland,Rural,6,salt,0.08,4R,98
+Odisha,Rural,6,salt,0.14,4R,98
+Punjab,Rural,6,salt,0.08,4R,98
+Rajasthan,Rural,6,salt,0.08,4R,98
+Sikkim,Rural,6,salt,0.05,4R,98
+Tamil Nadu,Rural,6,salt,0.07,4R,98
+Nagaland,Rural,7,milk and milk products,3.33,4R,98
+Odisha,Rural,7,milk and milk products,3.02,4R,98
+Punjab,Rural,7,milk and milk products,14.02,4R,98
+Rajasthan,Rural,7,milk and milk products,15.10,4R,98
+Sikkim,Rural,7,milk and milk products,7.65,4R,98
+Tamil Nadu,Rural,7,milk and milk products,4.99,4R,98
+Nagaland,Rural,8,vegetables,6.74,4R,98
+Odisha,Rural,8,vegetables,8.24,4R,98
+Punjab,Rural,8,vegetables,4.97,4R,98
+Rajasthan,Rural,8,vegetables,4.65,4R,98
+Sikkim,Rural,8,vegetables,6.49,4R,98
+Tamil Nadu,Rural,8,vegetables,4.71,4R,98
+Nagaland,Rural,9,fruits (fresh),2.76,4R,98
+Odisha,Rural,9,fruits (fresh),2.76,4R,98
+Punjab,Rural,9,fruits (fresh),1.99,4R,98
+Rajasthan,Rural,9,fruits (fresh),1.90,4R,98
+Sikkim,Rural,9,fruits (fresh),1.97,4R,98
+Tamil Nadu,Rural,9,fruits (fresh),2.94,4R,98
+Nagaland,Rural,10,fruits (dry),0.50,4R,98
+Odisha,Rural,10,fruits (dry),0.48,4R,98
+Punjab,Rural,10,fruits (dry),0.92,4R,98
+Rajasthan,Rural,10,fruits (dry),1.09,4R,98
+Sikkim,Rural,10,fruits (dry),1.25,4R,98
+Tamil Nadu,Rural,10,fruits (dry),1.04,4R,98
+Nagaland,Rural,11,"egg, fish & meat",13.72,4R,98
+Odisha,Rural,11,"egg, fish & meat",6.18,4R,98
+Punjab,Rural,11,"egg, fish & meat",1.14,4R,98
+Rajasthan,Rural,11,"egg, fish & meat",1.25,4R,98
+Sikkim,Rural,11,"egg, fish & meat",6.48,4R,98
+Tamil Nadu,Rural,11,"egg, fish & meat",6.37,4R,98
+Nagaland,Rural,12,edible oil,1.29,4R,98
+Odisha,Rural,12,edible oil,2.87,4R,98
+Punjab,Rural,12,edible oil,1.81,4R,98
+Rajasthan,Rural,12,edible oil,2.08,4R,98
+Sikkim,Rural,12,edible oil,2.01,4R,98
+Tamil Nadu,Rural,12,edible oil,1.46,4R,98
+Nagaland,Rural,13,spices,1.99,4R,98
+Odisha,Rural,13,spices,3.64,4R,98
+Punjab,Rural,13,spices,2.02,4R,98
+Rajasthan,Rural,13,spices,3.16,4R,98
+Sikkim,Rural,13,spices,2.28,4R,98
+Tamil Nadu,Rural,13,spices,2.99,4R,98
+Nagaland,Rural,14,"beverages, processed food#, etc.",9.71,4R,98
+Odisha,Rural,14,"beverages, processed food#, etc.",10.29,4R,98
+Punjab,Rural,14,"beverages, processed food#, etc.",10.32,4R,98
+Rajasthan,Rural,14,"beverages, processed food#, etc.",10.34,4R,98
+Sikkim,Rural,14,"beverages, processed food#, etc.",17.41,4R,98
+Tamil Nadu,Rural,14,"beverages, processed food#, etc.",13.23,4R,98
+Nagaland,Rural,15,food: total (1-14),46.32,4R,98
+Odisha,Rural,15,food: total (1-14),48.54,4R,98
+Punjab,Rural,15,food: total (1-14),42.43,4R,98
+Rajasthan,Rural,15,food: total (1-14),46.15,4R,98
+Sikkim,Rural,15,food: total (1-14),50.18,4R,98
+Tamil Nadu,Rural,15,food: total (1-14),44.27,4R,98
+Nagaland,Rural,16,"pan, tobacco & intoxicants",5.29,4R,98
+Odisha,Rural,16,"pan, tobacco & intoxicants",3.96,4R,98
+Punjab,Rural,16,"pan, tobacco & intoxicants",1.78,4R,98
+Rajasthan,Rural,16,"pan, tobacco & intoxicants",3.65,4R,98
+Sikkim,Rural,16,"pan, tobacco & intoxicants",8.79,4R,98
+Tamil Nadu,Rural,16,"pan, tobacco & intoxicants",4.18,4R,98
+Nagaland,Rural,17,fuel and light,5.51,4R,98
+Odisha,Rural,17,fuel and light,7.70,4R,98
+Punjab,Rural,17,fuel and light,8.18,4R,98
+Rajasthan,Rural,17,fuel and light,6.79,4R,98
+Sikkim,Rural,17,fuel and light,2.94,4R,98
+Tamil Nadu,Rural,17,fuel and light,4.60,4R,98
+Nagaland,Rural,18,toilet articles,3.91,4R,98
+Odisha,Rural,18,toilet articles,3.17,4R,98
+Punjab,Rural,18,toilet articles,3.14,4R,98
+Rajasthan,Rural,18,toilet articles,2.51,4R,98
+Sikkim,Rural,18,toilet articles,2.42,4R,98
+Tamil Nadu,Rural,18,toilet articles,2.71,4R,98
+Nagaland,Rural,19,other household consumables,2.74,4R,98
+Odisha,Rural,19,other household consumables,2.68,4R,98
+Punjab,Rural,19,other household consumables,2.34,4R,98
+Rajasthan,Rural,19,other household consumables,2.34,4R,98
+Sikkim,Rural,19,other household consumables,2.70,4R,98
+Tamil Nadu,Rural,19,other household consumables,2.67,4R,98
+Nagaland,Rural,20,education,2.74,4R,98
+Odisha,Rural,20,education,2.63,4R,98
+Punjab,Rural,20,education,4.22,4R,98
+Rajasthan,Rural,20,education,3.41,4R,98
+Sikkim,Rural,20,education,1.81,4R,98
+Tamil Nadu,Rural,20,education,3.29,4R,98
+Nagaland,Rural,21,medical (hospitalization),0.19,4R,98
+Odisha,Rural,21,medical (hospitalization),1.79,4R,98
+Punjab,Rural,21,medical (hospitalization),3.24,4R,98
+Rajasthan,Rural,21,medical (hospitalization),1.67,4R,98
+Sikkim,Rural,21,medical (hospitalization),0.36,4R,98
+Tamil Nadu,Rural,21,medical (hospitalization),2.59,4R,98
+Nagaland,Rural,22,medical (non- hospitalization),2.40,4R,98
+Odisha,Rural,22,medical (non- hospitalization),4.95,4R,98
+Punjab,Rural,22,medical (non- hospitalization),5.32,4R,98
+Rajasthan,Rural,22,medical (non- hospitalization),3.90,4R,98
+Sikkim,Rural,22,medical (non- hospitalization),1.96,4R,98
+Tamil Nadu,Rural,22,medical (non- hospitalization),4.07,4R,98
+Nagaland,Rural,23,conveyance,6.04,4R,98
+Odisha,Rural,23,conveyance,6.57,4R,98
+Punjab,Rural,23,conveyance,9.47,4R,98
+Rajasthan,Rural,23,conveyance,8.22,4R,98
+Sikkim,Rural,23,conveyance,4.86,4R,98
+Tamil Nadu,Rural,23,conveyance,10.57,4R,98
+Nagaland,Rural,24,consumer services excluding conveyance&,5.21,4R,98
+Odisha,Rural,24,consumer services excluding conveyance&,4.09,4R,98
+Punjab,Rural,24,consumer services excluding conveyance&,5.58,4R,98
+Rajasthan,Rural,24,consumer services excluding conveyance&,5.63,4R,98
+Sikkim,Rural,24,consumer services excluding conveyance&,5.32,4R,98
+Tamil Nadu,Rural,24,consumer services excluding conveyance&,5.41,4R,98
+Nagaland,Rural,25,entertainment,1.00,4R,98
+Odisha,Rural,25,entertainment,1.16,4R,98
+Punjab,Rural,25,entertainment,0.91,4R,98
+Rajasthan,Rural,25,entertainment,0.44,4R,98
+Sikkim,Rural,25,entertainment,1.76,4R,98
+Tamil Nadu,Rural,25,entertainment,1.42,4R,98
+Nagaland,Rural,26,rent,0.61,4R,98
+Odisha,Rural,26,rent,0.46,4R,98
+Punjab,Rural,26,rent,0.70,4R,98
+Rajasthan,Rural,26,rent,0.21,4R,98
+Sikkim,Rural,26,rent,1.30,4R,98
+Tamil Nadu,Rural,26,rent,1.63,4R,98
+Nagaland,Rural,27,other taxes & cesses,0.11,4R,98
+Odisha,Rural,27,other taxes & cesses,0.18,4R,98
+Punjab,Rural,27,other taxes & cesses,0.07,4R,98
+Rajasthan,Rural,27,other taxes & cesses,0.07,4R,98
+Sikkim,Rural,27,other taxes & cesses,0.16,4R,98
+Tamil Nadu,Rural,27,other taxes & cesses,0.20,4R,98
+Nagaland,Rural,28,clothing & bedding$,8.18,4R,98
+Odisha,Rural,28,clothing & bedding$,6.54,4R,98
+Punjab,Rural,28,clothing & bedding$,5.48,4R,98
+Rajasthan,Rural,28,clothing & bedding$,5.39,4R,98
+Sikkim,Rural,28,clothing & bedding$,5.59,4R,98
+Tamil Nadu,Rural,28,clothing & bedding$,4.72,4R,98
+Nagaland,Rural,29,footwear,3.08,4R,98
+Odisha,Rural,29,footwear,0.88,4R,98
+Punjab,Rural,29,footwear,1.59,4R,98
+Rajasthan,Rural,29,footwear,1.12,4R,98
+Sikkim,Rural,29,footwear,1.63,4R,98
+Tamil Nadu,Rural,29,footwear,0.64,4R,98
+Nagaland,Rural,30,durable goods,6.67,4R,98
+Odisha,Rural,30,durable goods,4.70,4R,98
+Punjab,Rural,30,durable goods,5.54,4R,98
+Rajasthan,Rural,30,durable goods,8.49,4R,98
+Sikkim,Rural,30,durable goods,8.22,4R,98
+Tamil Nadu,Rural,30,durable goods,7.03,4R,98
+Nagaland,Rural,31,non-food: total (16-30),53.68,4R,98
+Odisha,Rural,31,non-food: total (16-30),51.46,4R,98
+Punjab,Rural,31,non-food: total (16-30),57.57,4R,98
+Rajasthan,Rural,31,non-food: total (16-30),53.85,4R,98
+Sikkim,Rural,31,non-food: total (16-30),49.82,4R,98
+Tamil Nadu,Rural,31,non-food: total (16-30),55.73,4R,98
+Nagaland,Rural,32,total expenditure (15+31),100.00,4R,98
+Odisha,Rural,32,total expenditure (15+31),100.00,4R,98
+Punjab,Rural,32,total expenditure (15+31),100.00,4R,98
+Rajasthan,Rural,32,total expenditure (15+31),100.00,4R,98
+Sikkim,Rural,32,total expenditure (15+31),100.00,4R,98
+Tamil Nadu,Rural,32,total expenditure (15+31),100.00,4R,98
+Telangana,Rural,1,cereal,5.15,4R,99
+Tripura,Rural,1,cereal,4.00,4R,99
+Uttar Pradesh,Rural,1,cereal,4.52,4R,99
+Uttarakhand,Rural,1,cereal,4.38,4R,99
+West Bengal,Rural,1,cereal,6.46,4R,99
+A & N Island,Rural,1,cereal,3.03,4R,99
+Telangana,Rural,2,cereal substitutes,0.00,4R,99
+Tripura,Rural,2,cereal substitutes,0.00,4R,99
+Uttar Pradesh,Rural,2,cereal substitutes,0.00,4R,99
+Uttarakhand,Rural,2,cereal substitutes,,4R,99
+West Bengal,Rural,2,cereal substitutes,0.00,4R,99
+A & N Island,Rural,2,cereal substitutes,,4R,99
+Telangana,Rural,3,gram,0.09,4R,99
+Tripura,Rural,3,gram,0.03,4R,99
+Uttar Pradesh,Rural,3,gram,0.36,4R,99
+Uttarakhand,Rural,3,gram,0.30,4R,99
+West Bengal,Rural,3,gram,0.19,4R,99
+A & N Island,Rural,3,gram,0.15,4R,99
+Telangana,Rural,4,pulses and pulse products*,1.71,4R,99
+Tripura,Rural,4,pulses and pulse products*,0.83,4R,99
+Uttar Pradesh,Rural,4,pulses and pulse products*,2.06,4R,99
+Uttarakhand,Rural,4,pulses and pulse products*,1.99,4R,99
+West Bengal,Rural,4,pulses and pulse products*,1.37,4R,99
+A & N Island,Rural,4,pulses and pulse products*,1.84,4R,99
+Telangana,Rural,5,sugar,0.46,4R,99
+Tripura,Rural,5,sugar,0.26,4R,99
+Uttar Pradesh,Rural,5,sugar,1.00,4R,99
+Uttarakhand,Rural,5,sugar,0.89,4R,99
+West Bengal,Rural,5,sugar,0.63,4R,99
+A & N Island,Rural,5,sugar,0.65,4R,99
+Telangana,Rural,6,salt,0.11,4R,99
+Tripura,Rural,6,salt,0.06,4R,99
+Uttar Pradesh,Rural,6,salt,0.13,4R,99
+Uttarakhand,Rural,6,salt,0.09,4R,99
+West Bengal,Rural,6,salt,0.15,4R,99
+A & N Island,Rural,6,salt,0.05,4R,99
+Telangana,Rural,7,milk and milk products,5.55,4R,99
+Tripura,Rural,7,milk and milk products,4.28,4R,99
+Uttar Pradesh,Rural,7,milk and milk products,11.06,4R,99
+Uttarakhand,Rural,7,milk and milk products,9.32,4R,99
+West Bengal,Rural,7,milk and milk products,3.81,4R,99
+A & N Island,Rural,7,milk and milk products,3.83,4R,99
+Telangana,Rural,8,vegetables,4.83,4R,99
+Tripura,Rural,8,vegetables,6.67,4R,99
+Uttar Pradesh,Rural,8,vegetables,6.26,4R,99
+Uttarakhand,Rural,8,vegetables,5.17,4R,99
+West Bengal,Rural,8,vegetables,7.50,4R,99
+A & N Island,Rural,8,vegetables,6.78,4R,99
+Telangana,Rural,9,fruits (fresh),3.14,4R,99
+Tripura,Rural,9,fruits (fresh),3.32,4R,99
+Uttar Pradesh,Rural,9,fruits (fresh),2.39,4R,99
+Uttarakhand,Rural,9,fruits (fresh),1.99,4R,99
+West Bengal,Rural,9,fruits (fresh),2.80,4R,99
+A & N Island,Rural,9,fruits (fresh),2.91,4R,99
+Telangana,Rural,10,fruits (dry),1.21,4R,99
+Tripura,Rural,10,fruits (dry),0.96,4R,99
+Uttar Pradesh,Rural,10,fruits (dry),1.36,4R,99
+Uttarakhand,Rural,10,fruits (dry),1.38,4R,99
+West Bengal,Rural,10,fruits (dry),0.78,4R,99
+A & N Island,Rural,10,fruits (dry),0.82,4R,99
+Telangana,Rural,11,"egg, fish & meat",6.66,4R,99
+Tripura,Rural,11,"egg, fish & meat",11.91,4R,99
+Uttar Pradesh,Rural,11,"egg, fish & meat",3.04,4R,99
+Uttarakhand,Rural,11,"egg, fish & meat",2.51,4R,99
+West Bengal,Rural,11,"egg, fish & meat",10.16,4R,99
+A & N Island,Rural,11,"egg, fish & meat",9.19,4R,99
+Telangana,Rural,12,edible oil,2.35,4R,99
+Tripura,Rural,12,edible oil,2.16,4R,99
+Uttar Pradesh,Rural,12,edible oil,3.26,4R,99
+Uttarakhand,Rural,12,edible oil,2.33,4R,99
+West Bengal,Rural,12,edible oil,3.36,4R,99
+A & N Island,Rural,12,edible oil,2.35,4R,99
+Telangana,Rural,13,spices,3.09,4R,99
+Tripura,Rural,13,spices,3.41,4R,99
+Uttar Pradesh,Rural,13,spices,3.39,4R,99
+Uttarakhand,Rural,13,spices,3.23,4R,99
+West Bengal,Rural,13,spices,3.99,4R,99
+A & N Island,Rural,13,spices,2.75,4R,99
+Telangana,Rural,14,"beverages, processed food#, etc.",9.05,4R,99
+Tripura,Rural,14,"beverages, processed food#, etc.",8.76,4R,99
+Uttar Pradesh,Rural,14,"beverages, processed food#, etc.",8.42,4R,99
+Uttarakhand,Rural,14,"beverages, processed food#, etc.",10.24,4R,99
+West Bengal,Rural,14,"beverages, processed food#, etc.",10.33,4R,99
+A & N Island,Rural,14,"beverages, processed food#, etc.",11.46,4R,99
+Telangana,Rural,15,food: total (1-14),43.40,4R,99
+Tripura,Rural,15,food: total (1-14),46.66,4R,99
+Uttar Pradesh,Rural,15,food: total (1-14),47.25,4R,99
+Uttarakhand,Rural,15,food: total (1-14),43.83,4R,99
+West Bengal,Rural,15,food: total (1-14),51.54,4R,99
+A & N Island,Rural,15,food: total (1-14),45.80,4R,99
+Telangana,Rural,16,"pan, tobacco & intoxicants",7.29,4R,99
+Tripura,Rural,16,"pan, tobacco & intoxicants",5.60,4R,99
+Uttar Pradesh,Rural,16,"pan, tobacco & intoxicants",3.77,4R,99
+Uttarakhand,Rural,16,"pan, tobacco & intoxicants",4.80,4R,99
+West Bengal,Rural,16,"pan, tobacco & intoxicants",3.48,4R,99
+A & N Island,Rural,16,"pan, tobacco & intoxicants",6.91,4R,99
+Telangana,Rural,17,fuel and light,4.22,4R,99
+Tripura,Rural,17,fuel and light,5.32,4R,99
+Uttar Pradesh,Rural,17,fuel and light,6.22,4R,99
+Uttarakhand,Rural,17,fuel and light,5.67,4R,99
+West Bengal,Rural,17,fuel and light,7.12,4R,99
+A & N Island,Rural,17,fuel and light,4.77,4R,99
+Telangana,Rural,18,toilet articles,2.39,4R,99
+Tripura,Rural,18,toilet articles,2.78,4R,99
+Uttar Pradesh,Rural,18,toilet articles,3.04,4R,99
+Uttarakhand,Rural,18,toilet articles,3.33,4R,99
+West Bengal,Rural,18,toilet articles,3.00,4R,99
+A & N Island,Rural,18,toilet articles,2.98,4R,99
+Telangana,Rural,19,other household consumables,2.00,4R,99
+Tripura,Rural,19,other household consumables,2.54,4R,99
+Uttar Pradesh,Rural,19,other household consumables,2.28,4R,99
+Uttarakhand,Rural,19,other household consumables,2.24,4R,99
+West Bengal,Rural,19,other household consumables,1.95,4R,99
+A & N Island,Rural,19,other household consumables,3.18,4R,99
+Telangana,Rural,20,education,3.37,4R,99
+Tripura,Rural,20,education,4.22,4R,99
+Uttar Pradesh,Rural,20,education,3.79,4R,99
+Uttarakhand,Rural,20,education,3.99,4R,99
+West Bengal,Rural,20,education,3.30,4R,99
+A & N Island,Rural,20,education,1.34,4R,99
+Telangana,Rural,21,medical (hospitalization),2.50,4R,99
+Tripura,Rural,21,medical (hospitalization),1.59,4R,99
+Uttar Pradesh,Rural,21,medical (hospitalization),2.52,4R,99
+Uttarakhand,Rural,21,medical (hospitalization),1.79,4R,99
+West Bengal,Rural,21,medical (hospitalization),1.38,4R,99
+A & N Island,Rural,21,medical (hospitalization),2.99,4R,99
+Telangana,Rural,22,medical (non- hospitalization),4.40,4R,99
+Tripura,Rural,22,medical (non- hospitalization),5.77,4R,99
+Uttar Pradesh,Rural,22,medical (non- hospitalization),4.74,4R,99
+Uttarakhand,Rural,22,medical (non- hospitalization),3.91,4R,99
+West Bengal,Rural,22,medical (non- hospitalization),6.45,4R,99
+A & N Island,Rural,22,medical (non- hospitalization),1.10,4R,99
+Telangana,Rural,23,conveyance,8.05,4R,99
+Tripura,Rural,23,conveyance,5.59,4R,99
+Uttar Pradesh,Rural,23,conveyance,6.91,4R,99
+Uttarakhand,Rural,23,conveyance,7.35,4R,99
+West Bengal,Rural,23,conveyance,4.22,4R,99
+A & N Island,Rural,23,conveyance,6.47,4R,99
+Telangana,Rural,24,consumer services excluding conveyance&,5.25,4R,99
+Tripura,Rural,24,consumer services excluding conveyance&,3.72,4R,99
+Uttar Pradesh,Rural,24,consumer services excluding conveyance&,5.62,4R,99
+Uttarakhand,Rural,24,consumer services excluding conveyance&,6.32,4R,99
+West Bengal,Rural,24,consumer services excluding conveyance&,4.15,4R,99
+A & N Island,Rural,24,consumer services excluding conveyance&,4.48,4R,99
+Telangana,Rural,25,entertainment,1.72,4R,99
+Tripura,Rural,25,entertainment,1.45,4R,99
+Uttar Pradesh,Rural,25,entertainment,0.64,4R,99
+Uttarakhand,Rural,25,entertainment,0.91,4R,99
+West Bengal,Rural,25,entertainment,1.24,4R,99
+A & N Island,Rural,25,entertainment,1.26,4R,99
+Telangana,Rural,26,rent,0.39,4R,99
+Tripura,Rural,26,rent,0.21,4R,99
+Uttar Pradesh,Rural,26,rent,0.14,4R,99
+Uttarakhand,Rural,26,rent,0.88,4R,99
+West Bengal,Rural,26,rent,0.18,4R,99
+A & N Island,Rural,26,rent,2.74,4R,99
+Telangana,Rural,27,other taxes & cesses,0.26,4R,99
+Tripura,Rural,27,other taxes & cesses,0.16,4R,99
+Uttar Pradesh,Rural,27,other taxes & cesses,0.05,4R,99
+Uttarakhand,Rural,27,other taxes & cesses,0.07,4R,99
+West Bengal,Rural,27,other taxes & cesses,0.14,4R,99
+A & N Island,Rural,27,other taxes & cesses,0.25,4R,99
+Telangana,Rural,28,clothing & bedding$,6.40,4R,99
+Tripura,Rural,28,clothing & bedding$,7.83,4R,99
+Uttar Pradesh,Rural,28,clothing & bedding$,5.84,4R,99
+Uttarakhand,Rural,28,clothing & bedding$,6.72,4R,99
+West Bengal,Rural,28,clothing & bedding$,6.25,4R,99
+A & N Island,Rural,28,clothing & bedding$,4.86,4R,99
+Telangana,Rural,29,footwear,0.73,4R,99
+Tripura,Rural,29,footwear,1.11,4R,99
+Uttar Pradesh,Rural,29,footwear,1.03,4R,99
+Uttarakhand,Rural,29,footwear,1.33,4R,99
+West Bengal,Rural,29,footwear,0.79,4R,99
+A & N Island,Rural,29,footwear,0.82,4R,99
+Telangana,Rural,30,durable goods,7.62,4R,99
+Tripura,Rural,30,durable goods,5.44,4R,99
+Uttar Pradesh,Rural,30,durable goods,6.17,4R,99
+Uttarakhand,Rural,30,durable goods,6.86,4R,99
+West Bengal,Rural,30,durable goods,4.81,4R,99
+A & N Island,Rural,30,durable goods,10.05,4R,99
+Telangana,Rural,31,non-food: total (16-30),56.60,4R,99
+Tripura,Rural,31,non-food: total (16-30),53.34,4R,99
+Uttar Pradesh,Rural,31,non-food: total (16-30),52.75,4R,99
+Uttarakhand,Rural,31,non-food: total (16-30),56.17,4R,99
+West Bengal,Rural,31,non-food: total (16-30),48.46,4R,99
+A & N Island,Rural,31,non-food: total (16-30),54.20,4R,99
+Telangana,Rural,32,total expenditure (15+31),100.00,4R,99
+Tripura,Rural,32,total expenditure (15+31),100.00,4R,99
+Uttar Pradesh,Rural,32,total expenditure (15+31),100.00,4R,99
+Uttarakhand,Rural,32,total expenditure (15+31),100.00,4R,99
+West Bengal,Rural,32,total expenditure (15+31),100.00,4R,99
+A & N Island,Rural,32,total expenditure (15+31),100.00,4R,99
+Chandigarh,Rural,1,cereal,3.22,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,1,cereal,5.38,4R,100
+Jammu & Kashmir,Rural,1,cereal,5.51,4R,100
+Ladakh,Rural,1,cereal,2.55,4R,100
+Lakshadweep,Rural,1,cereal,3.85,4R,100
+Puducherry,Rural,1,cereal,4.28,4R,100
+All-India,Rural,1,cereal,4.97,4R,100
+Chandigarh,Rural,2,cereal substitutes,,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,2,cereal substitutes,0.00,4R,100
+Jammu & Kashmir,Rural,2,cereal substitutes,0.00,4R,100
+Ladakh,Rural,2,cereal substitutes,,4R,100
+Lakshadweep,Rural,2,cereal substitutes,0.04,4R,100
+Puducherry,Rural,2,cereal substitutes,0.02,4R,100
+All-India,Rural,2,cereal substitutes,0.02,4R,100
+Chandigarh,Rural,3,gram,0.27,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,3,gram,0.43,4R,100
+Jammu & Kashmir,Rural,3,gram,0.11,4R,100
+Ladakh,Rural,3,gram,0.03,4R,100
+Lakshadweep,Rural,3,gram,0.41,4R,100
+Puducherry,Rural,3,gram,0.26,4R,100
+All-India,Rural,3,gram,0.26,4R,100
+Chandigarh,Rural,4,pulses and pulse products*,0.95,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,4,pulses and pulse products*,2.63,4R,100
+Jammu & Kashmir,Rural,4,pulses and pulse products*,1.55,4R,100
+Ladakh,Rural,4,pulses and pulse products*,1.11,4R,100
+Lakshadweep,Rural,4,pulses and pulse products*,1.77,4R,100
+Puducherry,Rural,4,pulses and pulse products*,1.45,4R,100
+All-India,Rural,4,pulses and pulse products*,1.78,4R,100
+Chandigarh,Rural,5,sugar,0.48,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,5,sugar,0.43,4R,100
+Jammu & Kashmir,Rural,5,sugar,0.73,4R,100
+Ladakh,Rural,5,sugar,0.43,4R,100
+Lakshadweep,Rural,5,sugar,0.98,4R,100
+Puducherry,Rural,5,sugar,0.38,4R,100
+All-India,Rural,5,sugar,0.78,4R,100
+Chandigarh,Rural,6,salt,0.06,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,6,salt,0.12,4R,100
+Jammu & Kashmir,Rural,6,salt,0.15,4R,100
+Ladakh,Rural,6,salt,0.14,4R,100
+Lakshadweep,Rural,6,salt,0.07,4R,100
+Puducherry,Rural,6,salt,0.09,4R,100
+All-India,Rural,6,salt,0.11,4R,100
+Chandigarh,Rural,7,milk and milk products,11.38,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,7,milk and milk products,5.68,4R,100
+Jammu & Kashmir,Rural,7,milk and milk products,12.09,4R,100
+Ladakh,Rural,7,milk and milk products,12.43,4R,100
+Lakshadweep,Rural,7,milk and milk products,2.02,4R,100
+Puducherry,Rural,7,milk and milk products,5.04,4R,100
+All-India,Rural,7,milk and milk products,8.44,4R,100
+Chandigarh,Rural,8,vegetables,3.98,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,8,vegetables,8.13,4R,100
+Jammu & Kashmir,Rural,8,vegetables,5.75,4R,100
+Ladakh,Rural,8,vegetables,6.44,4R,100
+Lakshadweep,Rural,8,vegetables,3.10,4R,100
+Puducherry,Rural,8,vegetables,3.65,4R,100
+All-India,Rural,8,vegetables,6.03,4R,100
+Chandigarh,Rural,9,fruits (fresh),2.63,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,9,fruits (fresh),2.44,4R,100
+Jammu & Kashmir,Rural,9,fruits (fresh),2.32,4R,100
+Ladakh,Rural,9,fruits (fresh),3.80,4R,100
+Lakshadweep,Rural,9,fruits (fresh),4.69,4R,100
+Puducherry,Rural,9,fruits (fresh),3.49,4R,100
+All-India,Rural,9,fruits (fresh),2.66,4R,100
+Chandigarh,Rural,10,fruits (dry),0.76,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,10,fruits (dry),0.55,4R,100
+Jammu & Kashmir,Rural,10,fruits (dry),1.92,4R,100
+Ladakh,Rural,10,fruits (dry),2.38,4R,100
+Lakshadweep,Rural,10,fruits (dry),1.78,4R,100
+Puducherry,Rural,10,fruits (dry),1.78,4R,100
+All-India,Rural,10,fruits (dry),1.19,4R,100
+Chandigarh,Rural,11,"egg, fish & meat",2.31,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,11,"egg, fish & meat",4.16,4R,100
+Jammu & Kashmir,Rural,11,"egg, fish & meat",5.54,4R,100
+Ladakh,Rural,11,"egg, fish & meat",7.30,4R,100
+Lakshadweep,Rural,11,"egg, fish & meat",10.77,4R,100
+Puducherry,Rural,11,"egg, fish & meat",6.26,4R,100
+All-India,Rural,11,"egg, fish & meat",4.92,4R,100
+Chandigarh,Rural,12,edible oil,1.45,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,12,edible oil,3.10,4R,100
+Jammu & Kashmir,Rural,12,edible oil,2.63,4R,100
+Ladakh,Rural,12,edible oil,2.98,4R,100
+Lakshadweep,Rural,12,edible oil,1.61,4R,100
+Puducherry,Rural,12,edible oil,2.75,4R,100
+All-India,Rural,12,edible oil,2.77,4R,100
+Chandigarh,Rural,13,spices,2.77,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,13,spices,3.25,4R,100
+Jammu & Kashmir,Rural,13,spices,2.64,4R,100
+Ladakh,Rural,13,spices,2.46,4R,100
+Lakshadweep,Rural,13,spices,3.17,4R,100
+Puducherry,Rural,13,spices,2.60,4R,100
+All-India,Rural,13,spices,3.27,4R,100
+Chandigarh,Rural,14,"beverages, processed food#, etc.",10.11,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,14,"beverages, processed food#, etc.",12.39,4R,100
+Jammu & Kashmir,Rural,14,"beverages, processed food#, etc.",10.32,4R,100
+Ladakh,Rural,14,"beverages, processed food#, etc.",15.24,4R,100
+Lakshadweep,Rural,14,"beverages, processed food#, etc.",14.41,4R,100
+Puducherry,Rural,14,"beverages, processed food#, etc.",11.05,4R,100
+All-India,Rural,14,"beverages, processed food#, etc.",9.84,4R,100
+Chandigarh,Rural,15,food: total (1-14),40.37,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,15,food: total (1-14),48.69,4R,100
+Jammu & Kashmir,Rural,15,food: total (1-14),51.25,4R,100
+Ladakh,Rural,15,food: total (1-14),57.27,4R,100
+Lakshadweep,Rural,15,food: total (1-14),48.67,4R,100
+Puducherry,Rural,15,food: total (1-14),43.08,4R,100
+All-India,Rural,15,food: total (1-14),47.04,4R,100
+Chandigarh,Rural,16,"pan, tobacco & intoxicants",5.67,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,16,"pan, tobacco & intoxicants",3.56,4R,100
+Jammu & Kashmir,Rural,16,"pan, tobacco & intoxicants",2.33,4R,100
+Ladakh,Rural,16,"pan, tobacco & intoxicants",4.85,4R,100
+Lakshadweep,Rural,16,"pan, tobacco & intoxicants",1.35,4R,100
+Puducherry,Rural,16,"pan, tobacco & intoxicants",5.86,4R,100
+All-India,Rural,16,"pan, tobacco & intoxicants",3.84,4R,100
+Chandigarh,Rural,17,fuel and light,4.84,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,17,fuel and light,6.18,4R,100
+Jammu & Kashmir,Rural,17,fuel and light,6.08,4R,100
+Ladakh,Rural,17,fuel and light,6.51,4R,100
+Lakshadweep,Rural,17,fuel and light,6.07,4R,100
+Puducherry,Rural,17,fuel and light,4.34,4R,100
+All-India,Rural,17,fuel and light,6.11,4R,100
+Chandigarh,Rural,18,toilet articles,3.22,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,18,toilet articles,2.88,4R,100
+Jammu & Kashmir,Rural,18,toilet articles,2.46,4R,100
+Ladakh,Rural,18,toilet articles,2.21,4R,100
+Lakshadweep,Rural,18,toilet articles,2.24,4R,100
+Puducherry,Rural,18,toilet articles,2.89,4R,100
+All-India,Rural,18,toilet articles,2.87,4R,100
+Chandigarh,Rural,19,other household consumables,2.14,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,19,other household consumables,2.11,4R,100
+Jammu & Kashmir,Rural,19,other household consumables,2.18,4R,100
+Ladakh,Rural,19,other household consumables,1.92,4R,100
+Lakshadweep,Rural,19,other household consumables,1.78,4R,100
+Puducherry,Rural,19,other household consumables,2.76,4R,100
+All-India,Rural,19,other household consumables,2.33,4R,100
+Chandigarh,Rural,20,education,3.60,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,20,education,2.28,4R,100
+Jammu & Kashmir,Rural,20,education,4.10,4R,100
+Ladakh,Rural,20,education,1.74,4R,100
+Lakshadweep,Rural,20,education,0.55,4R,100
+Puducherry,Rural,20,education,6.48,4R,100
+All-India,Rural,20,education,3.24,4R,100
+Chandigarh,Rural,21,medical (hospitalization),0.33,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,21,medical (hospitalization),0.54,4R,100
+Jammu & Kashmir,Rural,21,medical (hospitalization),0.92,4R,100
+Ladakh,Rural,21,medical (hospitalization),0.52,4R,100
+Lakshadweep,Rural,21,medical (hospitalization),5.90,4R,100
+Puducherry,Rural,21,medical (hospitalization),0.85,4R,100
+All-India,Rural,21,medical (hospitalization),2.25,4R,100
+Chandigarh,Rural,22,medical (non- hospitalization),3.45,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,22,medical (non- hospitalization),1.66,4R,100
+Jammu & Kashmir,Rural,22,medical (non- hospitalization),4.30,4R,100
+Ladakh,Rural,22,medical (non- hospitalization),3.16,4R,100
+Lakshadweep,Rural,22,medical (non- hospitalization),2.99,4R,100
+Puducherry,Rural,22,medical (non- hospitalization),3.47,4R,100
+All-India,Rural,22,medical (non- hospitalization),4.58,4R,100
+Chandigarh,Rural,23,conveyance,7.49,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,23,conveyance,7.35,4R,100
+Jammu & Kashmir,Rural,23,conveyance,6.86,4R,100
+Ladakh,Rural,23,conveyance,5.72,4R,100
+Lakshadweep,Rural,23,conveyance,6.42,4R,100
+Puducherry,Rural,23,conveyance,11.48,4R,100
+All-India,Rural,23,conveyance,7.59,4R,100
+Chandigarh,Rural,24,consumer services excluding conveyance&,4.86,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,24,consumer services excluding conveyance&,4.71,4R,100
+Jammu & Kashmir,Rural,24,consumer services excluding conveyance&,5.45,4R,100
+Ladakh,Rural,24,consumer services excluding conveyance&,5.25,4R,100
+Lakshadweep,Rural,24,consumer services excluding conveyance&,5.04,4R,100
+Puducherry,Rural,24,consumer services excluding conveyance&,5.27,4R,100
+All-India,Rural,24,consumer services excluding conveyance&,5.25,4R,100
+Chandigarh,Rural,25,entertainment,1.25,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,25,entertainment,0.77,4R,100
+Jammu & Kashmir,Rural,25,entertainment,0.78,4R,100
+Ladakh,Rural,25,entertainment,0.91,4R,100
+Lakshadweep,Rural,25,entertainment,0.74,4R,100
+Puducherry,Rural,25,entertainment,1.67,4R,100
+All-India,Rural,25,entertainment,1.02,4R,100
+Chandigarh,Rural,26,rent,7.88,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,26,rent,3.51,4R,100
+Jammu & Kashmir,Rural,26,rent,0.06,4R,100
+Ladakh,Rural,26,rent,0.06,4R,100
+Lakshadweep,Rural,26,rent,2.10,4R,100
+Puducherry,Rural,26,rent,1.90,4R,100
+All-India,Rural,26,rent,0.56,4R,100
+Chandigarh,Rural,27,other taxes & cesses,0.04,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,27,other taxes & cesses,0.35,4R,100
+Jammu & Kashmir,Rural,27,other taxes & cesses,0.08,4R,100
+Ladakh,Rural,27,other taxes & cesses,0.00,4R,100
+Lakshadweep,Rural,27,other taxes & cesses,0.07,4R,100
+Puducherry,Rural,27,other taxes & cesses,0.58,4R,100
+All-India,Rural,27,other taxes & cesses,0.21,4R,100
+Chandigarh,Rural,28,clothing & bedding$,8.47,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,28,clothing & bedding$,6.53,4R,100
+Jammu & Kashmir,Rural,28,clothing & bedding$,6.38,4R,100
+Ladakh,Rural,28,clothing & bedding$,4.93,4R,100
+Lakshadweep,Rural,28,clothing & bedding$,4.93,4R,100
+Puducherry,Rural,28,clothing & bedding$,3.99,4R,100
+All-India,Rural,28,clothing & bedding$,5.67,4R,100
+Chandigarh,Rural,29,footwear,1.23,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,29,footwear,0.98,4R,100
+Jammu & Kashmir,Rural,29,footwear,1.29,4R,100
+Ladakh,Rural,29,footwear,1.00,4R,100
+Lakshadweep,Rural,29,footwear,0.91,4R,100
+Puducherry,Rural,29,footwear,0.75,4R,100
+All-India,Rural,29,footwear,0.96,4R,100
+Chandigarh,Rural,30,durable goods,5.16,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,30,durable goods,7.90,4R,100
+Jammu & Kashmir,Rural,30,durable goods,5.47,4R,100
+Ladakh,Rural,30,durable goods,3.96,4R,100
+Lakshadweep,Rural,30,durable goods,10.24,4R,100
+Puducherry,Rural,30,durable goods,4.61,4R,100
+All-India,Rural,30,durable goods,6.48,4R,100
+Chandigarh,Rural,31,non-food: total (16-30),59.63,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,31,non-food: total (16-30),51.31,4R,100
+Jammu & Kashmir,Rural,31,non-food: total (16-30),48.75,4R,100
+Ladakh,Rural,31,non-food: total (16-30),42.73,4R,100
+Lakshadweep,Rural,31,non-food: total (16-30),51.33,4R,100
+Puducherry,Rural,31,non-food: total (16-30),56.92,4R,100
+All-India,Rural,31,non-food: total (16-30),52.96,4R,100
+Chandigarh,Rural,32,total expenditure (15+31),100.00,4R,100
+Dadra & Nagar Haveli and Daman & Diu,Rural,32,total expenditure (15+31),100.00,4R,100
+Jammu & Kashmir,Rural,32,total expenditure (15+31),100.00,4R,100
+Ladakh,Rural,32,total expenditure (15+31),100.00,4R,100
+Lakshadweep,Rural,32,total expenditure (15+31),100.00,4R,100
+Puducherry,Rural,32,total expenditure (15+31),100.00,4R,100
+All-India,Rural,32,total expenditure (15+31),100.00,4R,100
+Andhra Pradesh,Urban,1,cereal,3.97,4U,101
+Arunachal Pradesh,Urban,1,cereal,3.55,4U,101
+Assam,Urban,1,cereal,4.30,4U,101
+Bihar,Urban,1,cereal,5.76,4U,101
+Chhattisgarh,Urban,1,cereal,4.47,4U,101
+Delhi,Urban,1,cereal,2.53,4U,101
+Andhra Pradesh,Urban,2,cereal substitutes,0.00,4U,101
+Arunachal Pradesh,Urban,2,cereal substitutes,0.00,4U,101
+Assam,Urban,2,cereal substitutes,,4U,101
+Bihar,Urban,2,cereal substitutes,0.00,4U,101
+Chhattisgarh,Urban,2,cereal substitutes,0.01,4U,101
+Delhi,Urban,2,cereal substitutes,0.00,4U,101
+Andhra Pradesh,Urban,3,gram,0.10,4U,101
+Arunachal Pradesh,Urban,3,gram,0.13,4U,101
+Assam,Urban,3,gram,0.11,4U,101
+Bihar,Urban,3,gram,0.29,4U,101
+Chhattisgarh,Urban,3,gram,0.32,4U,101
+Delhi,Urban,3,gram,0.24,4U,101
+Andhra Pradesh,Urban,4,pulses and pulse products*,1.54,4U,101
+Arunachal Pradesh,Urban,4,pulses and pulse products*,0.76,4U,101
+Assam,Urban,4,pulses and pulse products*,1.08,4U,101
+Bihar,Urban,4,pulses and pulse products*,1.50,4U,101
+Chhattisgarh,Urban,4,pulses and pulse products*,2.29,4U,101
+Delhi,Urban,4,pulses and pulse products*,0.96,4U,101
+Andhra Pradesh,Urban,5,sugar,0.34,4U,101
+Arunachal Pradesh,Urban,5,sugar,0.23,4U,101
+Assam,Urban,5,sugar,0.36,4U,101
+Bihar,Urban,5,sugar,0.55,4U,101
+Chhattisgarh,Urban,5,sugar,0.61,4U,101
+Delhi,Urban,5,sugar,0.53,4U,101
+Andhra Pradesh,Urban,6,salt,0.07,4U,101
+Arunachal Pradesh,Urban,6,salt,0.05,4U,101
+Assam,Urban,6,salt,0.08,4U,101
+Bihar,Urban,6,salt,0.10,4U,101
+Chhattisgarh,Urban,6,salt,0.09,4U,101
+Delhi,Urban,6,salt,0.06,4U,101
+Andhra Pradesh,Urban,7,milk and milk products,6.00,4U,101
+Arunachal Pradesh,Urban,7,milk and milk products,3.84,4U,101
+Assam,Urban,7,milk and milk products,4.46,4U,101
+Bihar,Urban,7,milk and milk products,9.59,4U,101
+Chhattisgarh,Urban,7,milk and milk products,5.52,4U,101
+Delhi,Urban,7,milk and milk products,10.56,4U,101
+Andhra Pradesh,Urban,8,vegetables,3.88,4U,101
+Arunachal Pradesh,Urban,8,vegetables,5.19,4U,101
+Assam,Urban,8,vegetables,5.24,4U,101
+Bihar,Urban,8,vegetables,5.60,4U,101
+Chhattisgarh,Urban,8,vegetables,6.95,4U,101
+Delhi,Urban,8,vegetables,3.98,4U,101
+Andhra Pradesh,Urban,9,fruits (fresh),3.03,4U,101
+Arunachal Pradesh,Urban,9,fruits (fresh),3.08,4U,101
+Assam,Urban,9,fruits (fresh),2.87,4U,101
+Bihar,Urban,9,fruits (fresh),2.76,4U,101
+Chhattisgarh,Urban,9,fruits (fresh),2.77,4U,101
+Delhi,Urban,9,fruits (fresh),2.26,4U,101
+Andhra Pradesh,Urban,10,fruits (dry),1.46,4U,101
+Arunachal Pradesh,Urban,10,fruits (dry),1.48,4U,101
+Assam,Urban,10,fruits (dry),1.46,4U,101
+Bihar,Urban,10,fruits (dry),1.70,4U,101
+Chhattisgarh,Urban,10,fruits (dry),1.36,4U,101
+Delhi,Urban,10,fruits (dry),1.63,4U,101
+Andhra Pradesh,Urban,11,"egg, fish & meat",4.97,4U,101
+Arunachal Pradesh,Urban,11,"egg, fish & meat",7.57,4U,101
+Assam,Urban,11,"egg, fish & meat",7.27,4U,101
+Bihar,Urban,11,"egg, fish & meat",4.68,4U,101
+Chhattisgarh,Urban,11,"egg, fish & meat",2.51,4U,101
+Delhi,Urban,11,"egg, fish & meat",1.63,4U,101
+Andhra Pradesh,Urban,12,edible oil,1.66,4U,101
+Arunachal Pradesh,Urban,12,edible oil,1.57,4U,101
+Assam,Urban,12,edible oil,2.32,4U,101
+Bihar,Urban,12,edible oil,2.97,4U,101
+Chhattisgarh,Urban,12,edible oil,2.72,4U,101
+Delhi,Urban,12,edible oil,1.34,4U,101
+Andhra Pradesh,Urban,13,spices,2.25,4U,101
+Arunachal Pradesh,Urban,13,spices,1.58,4U,101
+Assam,Urban,13,spices,2.18,4U,101
+Bihar,Urban,13,spices,2.55,4U,101
+Chhattisgarh,Urban,13,spices,2.61,4U,101
+Delhi,Urban,13,spices,1.76,4U,101
+Andhra Pradesh,Urban,14,"beverages, processed food#, etc.",10.14,4U,101
+Arunachal Pradesh,Urban,14,"beverages, processed food#, etc.",15.22,4U,101
+Assam,Urban,14,"beverages, processed food#, etc.",15.66,4U,101
+Bihar,Urban,14,"beverages, processed food#, etc.",10.72,4U,101
+Chhattisgarh,Urban,14,"beverages, processed food#, etc.",8.31,4U,101
+Delhi,Urban,14,"beverages, processed food#, etc.",12.08,4U,101
+Andhra Pradesh,Urban,15,food: total (1-14),39.43,4U,101
+Arunachal Pradesh,Urban,15,food: total (1-14),44.25,4U,101
+Assam,Urban,15,food: total (1-14),47.40,4U,101
+Bihar,Urban,15,food: total (1-14),48.79,4U,101
+Chhattisgarh,Urban,15,food: total (1-14),40.53,4U,101
+Delhi,Urban,15,food: total (1-14),39.57,4U,101
+Andhra Pradesh,Urban,16,"pan, tobacco & intoxicants",2.50,4U,101
+Arunachal Pradesh,Urban,16,"pan, tobacco & intoxicants",6.16,4U,101
+Assam,Urban,16,"pan, tobacco & intoxicants",4.28,4U,101
+Bihar,Urban,16,"pan, tobacco & intoxicants",1.99,4U,101
+Chhattisgarh,Urban,16,"pan, tobacco & intoxicants",4.52,4U,101
+Delhi,Urban,16,"pan, tobacco & intoxicants",3.85,4U,101
+Andhra Pradesh,Urban,17,fuel and light,4.97,4U,101
+Arunachal Pradesh,Urban,17,fuel and light,3.31,4U,101
+Assam,Urban,17,fuel and light,5.00,4U,101
+Bihar,Urban,17,fuel and light,5.69,4U,101
+Chhattisgarh,Urban,17,fuel and light,6.52,4U,101
+Delhi,Urban,17,fuel and light,5.06,4U,101
+Andhra Pradesh,Urban,18,toilet articles,2.68,4U,101
+Arunachal Pradesh,Urban,18,toilet articles,2.63,4U,101
+Assam,Urban,18,toilet articles,3.55,4U,101
+Bihar,Urban,18,toilet articles,2.99,4U,101
+Chhattisgarh,Urban,18,toilet articles,3.60,4U,101
+Delhi,Urban,18,toilet articles,3.30,4U,101
+Andhra Pradesh,Urban,19,other household consumables,2.40,4U,101
+Arunachal Pradesh,Urban,19,other household consumables,2.27,4U,101
+Assam,Urban,19,other household consumables,1.83,4U,101
+Bihar,Urban,19,other household consumables,2.28,4U,101
+Chhattisgarh,Urban,19,other household consumables,2.17,4U,101
+Delhi,Urban,19,other household consumables,1.97,4U,101
+Andhra Pradesh,Urban,20,education,5.61,4U,101
+Arunachal Pradesh,Urban,20,education,3.25,4U,101
+Assam,Urban,20,education,3.20,4U,101
+Bihar,Urban,20,education,5.34,4U,101
+Chhattisgarh,Urban,20,education,4.43,4U,101
+Delhi,Urban,20,education,4.34,4U,101
+Andhra Pradesh,Urban,21,medical (hospitalization),1.63,4U,101
+Arunachal Pradesh,Urban,21,medical (hospitalization),0.62,4U,101
+Assam,Urban,21,medical (hospitalization),1.06,4U,101
+Bihar,Urban,21,medical (hospitalization),1.44,4U,101
+Chhattisgarh,Urban,21,medical (hospitalization),1.17,4U,101
+Delhi,Urban,21,medical (hospitalization),0.49,4U,101
+Andhra Pradesh,Urban,22,medical (non- hospitalization),4.67,4U,101
+Arunachal Pradesh,Urban,22,medical (non- hospitalization),3.00,4U,101
+Assam,Urban,22,medical (non- hospitalization),3.03,4U,101
+Bihar,Urban,22,medical (non- hospitalization),4.50,4U,101
+Chhattisgarh,Urban,22,medical (non- hospitalization),4.66,4U,101
+Delhi,Urban,22,medical (non- hospitalization),2.92,4U,101
+Andhra Pradesh,Urban,23,conveyance,8.42,4U,101
+Arunachal Pradesh,Urban,23,conveyance,7.98,4U,101
+Assam,Urban,23,conveyance,7.48,4U,101
+Bihar,Urban,23,conveyance,5.57,4U,101
+Chhattisgarh,Urban,23,conveyance,9.03,4U,101
+Delhi,Urban,23,conveyance,8.18,4U,101
+Andhra Pradesh,Urban,24,consumer services excluding conveyance&,4.79,4U,101
+Arunachal Pradesh,Urban,24,consumer services excluding conveyance&,5.21,4U,101
+Assam,Urban,24,consumer services excluding conveyance&,5.08,4U,101
+Bihar,Urban,24,consumer services excluding conveyance&,4.41,4U,101
+Chhattisgarh,Urban,24,consumer services excluding conveyance&,5.56,4U,101
+Delhi,Urban,24,consumer services excluding conveyance&,7.17,4U,101
+Andhra Pradesh,Urban,25,entertainment,1.99,4U,101
+Arunachal Pradesh,Urban,25,entertainment,1.66,4U,101
+Assam,Urban,25,entertainment,1.67,4U,101
+Bihar,Urban,25,entertainment,1.52,4U,101
+Chhattisgarh,Urban,25,entertainment,1.60,4U,101
+Delhi,Urban,25,entertainment,1.82,4U,101
+Andhra Pradesh,Urban,26,rent,8.04,4U,101
+Arunachal Pradesh,Urban,26,rent,7.10,4U,101
+Assam,Urban,26,rent,4.73,4U,101
+Bihar,Urban,26,rent,3.11,4U,101
+Chhattisgarh,Urban,26,rent,3.21,4U,101
+Delhi,Urban,26,rent,6.39,4U,101
+Andhra Pradesh,Urban,27,other taxes & cesses,0.34,4U,101
+Arunachal Pradesh,Urban,27,other taxes & cesses,0.29,4U,101
+Assam,Urban,27,other taxes & cesses,0.32,4U,101
+Bihar,Urban,27,other taxes & cesses,0.22,4U,101
+Chhattisgarh,Urban,27,other taxes & cesses,0.89,4U,101
+Delhi,Urban,27,other taxes & cesses,0.02,4U,101
+Andhra Pradesh,Urban,28,clothing & bedding$,4.39,4U,101
+Arunachal Pradesh,Urban,28,clothing & bedding$,4.66,4U,101
+Assam,Urban,28,clothing & bedding$,5.28,4U,101
+Bihar,Urban,28,clothing & bedding$,5.21,4U,101
+Chhattisgarh,Urban,28,clothing & bedding$,5.83,4U,101
+Delhi,Urban,28,clothing & bedding$,4.45,4U,101
+Andhra Pradesh,Urban,29,footwear,0.67,4U,101
+Arunachal Pradesh,Urban,29,footwear,0.81,4U,101
+Assam,Urban,29,footwear,0.68,4U,101
+Bihar,Urban,29,footwear,0.72,4U,101
+Chhattisgarh,Urban,29,footwear,0.91,4U,101
+Delhi,Urban,29,footwear,0.75,4U,101
+Andhra Pradesh,Urban,30,durable goods,7.47,4U,101
+Arunachal Pradesh,Urban,30,durable goods,6.80,4U,101
+Assam,Urban,30,durable goods,5.40,4U,101
+Bihar,Urban,30,durable goods,6.23,4U,101
+Chhattisgarh,Urban,30,durable goods,5.35,4U,101
+Delhi,Urban,30,durable goods,9.70,4U,101
+Andhra Pradesh,Urban,31,non-food: total (16-30),60.57,4U,101
+Arunachal Pradesh,Urban,31,non-food: total (16-30),55.75,4U,101
+Assam,Urban,31,non-food: total (16-30),52.60,4U,101
+Bihar,Urban,31,non-food: total (16-30),51.21,4U,101
+Chhattisgarh,Urban,31,non-food: total (16-30),59.47,4U,101
+Delhi,Urban,31,non-food: total (16-30),60.43,4U,101
+Andhra Pradesh,Urban,32,total expenditure (15+31),100.00,4U,101
+Arunachal Pradesh,Urban,32,total expenditure (15+31),100.00,4U,101
+Assam,Urban,32,total expenditure (15+31),100.00,4U,101
+Bihar,Urban,32,total expenditure (15+31),100.00,4U,101
+Chhattisgarh,Urban,32,total expenditure (15+31),100.00,4U,101
+Delhi,Urban,32,total expenditure (15+31),100.00,4U,101
+Goa,Urban,1,cereal,2.97,4U,102
+Gujarat,Urban,1,cereal,3.79,4U,102
+Haryana,Urban,1,cereal,2.75,4U,102
+Himachal Pradesh,Urban,1,cereal,3.12,4U,102
+Jharkhand,Urban,1,cereal,5.84,4U,102
+Karnataka,Urban,1,cereal,3.60,4U,102
+Goa,Urban,2,cereal substitutes,,4U,102
+Gujarat,Urban,2,cereal substitutes,0.02,4U,102
+Haryana,Urban,2,cereal substitutes,0.00,4U,102
+Himachal Pradesh,Urban,2,cereal substitutes,0.01,4U,102
+Jharkhand,Urban,2,cereal substitutes,,4U,102
+Karnataka,Urban,2,cereal substitutes,0.00,4U,102
+Goa,Urban,3,gram,0.32,4U,102
+Gujarat,Urban,3,gram,0.30,4U,102
+Haryana,Urban,3,gram,0.23,4U,102
+Himachal Pradesh,Urban,3,gram,0.26,4U,102
+Jharkhand,Urban,3,gram,0.30,4U,102
+Karnataka,Urban,3,gram,0.17,4U,102
+Goa,Urban,4,pulses and pulse products*,0.98,4U,102
+Gujarat,Urban,4,pulses and pulse products*,1.30,4U,102
+Haryana,Urban,4,pulses and pulse products*,0.88,4U,102
+Himachal Pradesh,Urban,4,pulses and pulse products*,1.14,4U,102
+Jharkhand,Urban,4,pulses and pulse products*,1.44,4U,102
+Karnataka,Urban,4,pulses and pulse products*,1.30,4U,102
+Goa,Urban,5,sugar,0.38,4U,102
+Gujarat,Urban,5,sugar,0.57,4U,102
+Haryana,Urban,5,sugar,0.66,4U,102
+Himachal Pradesh,Urban,5,sugar,0.47,4U,102
+Jharkhand,Urban,5,sugar,0.38,4U,102
+Karnataka,Urban,5,sugar,0.43,4U,102
+Goa,Urban,6,salt,0.06,4U,102
+Gujarat,Urban,6,salt,0.07,4U,102
+Haryana,Urban,6,salt,0.07,4U,102
+Himachal Pradesh,Urban,6,salt,0.05,4U,102
+Jharkhand,Urban,6,salt,0.09,4U,102
+Karnataka,Urban,6,salt,0.06,4U,102
+Goa,Urban,7,milk and milk products,5.57,4U,102
+Gujarat,Urban,7,milk and milk products,9.20,4U,102
+Haryana,Urban,7,milk and milk products,13.99,4U,102
+Himachal Pradesh,Urban,7,milk and milk products,8.66,4U,102
+Jharkhand,Urban,7,milk and milk products,6.70,4U,102
+Karnataka,Urban,7,milk and milk products,4.54,4U,102
+Goa,Urban,8,vegetables,3.78,4U,102
+Gujarat,Urban,8,vegetables,4.76,4U,102
+Haryana,Urban,8,vegetables,4.57,4U,102
+Himachal Pradesh,Urban,8,vegetables,4.01,4U,102
+Jharkhand,Urban,8,vegetables,5.16,4U,102
+Karnataka,Urban,8,vegetables,3.20,4U,102
+Goa,Urban,9,fruits (fresh),4.04,4U,102
+Gujarat,Urban,9,fruits (fresh),2.37,4U,102
+Haryana,Urban,9,fruits (fresh),2.54,4U,102
+Himachal Pradesh,Urban,9,fruits (fresh),2.27,4U,102
+Jharkhand,Urban,9,fruits (fresh),2.46,4U,102
+Karnataka,Urban,9,fruits (fresh),2.86,4U,102
+Goa,Urban,10,fruits (dry),1.01,4U,102
+Gujarat,Urban,10,fruits (dry),1.06,4U,102
+Haryana,Urban,10,fruits (dry),1.09,4U,102
+Himachal Pradesh,Urban,10,fruits (dry),1.28,4U,102
+Jharkhand,Urban,10,fruits (dry),1.11,4U,102
+Karnataka,Urban,10,fruits (dry),1.31,4U,102
+Goa,Urban,11,"egg, fish & meat",8.16,4U,102
+Gujarat,Urban,11,"egg, fish & meat",0.80,4U,102
+Haryana,Urban,11,"egg, fish & meat",1.01,4U,102
+Himachal Pradesh,Urban,11,"egg, fish & meat",1.58,4U,102
+Jharkhand,Urban,11,"egg, fish & meat",3.56,4U,102
+Karnataka,Urban,11,"egg, fish & meat",3.92,4U,102
+Goa,Urban,12,edible oil,1.37,4U,102
+Gujarat,Urban,12,edible oil,2.88,4U,102
+Haryana,Urban,12,edible oil,1.07,4U,102
+Himachal Pradesh,Urban,12,edible oil,1.39,4U,102
+Jharkhand,Urban,12,edible oil,2.51,4U,102
+Karnataka,Urban,12,edible oil,1.51,4U,102
+Goa,Urban,13,spices,2.12,4U,102
+Gujarat,Urban,13,spices,2.60,4U,102
+Haryana,Urban,13,spices,2.64,4U,102
+Himachal Pradesh,Urban,13,spices,1.44,4U,102
+Jharkhand,Urban,13,spices,2.65,4U,102
+Karnataka,Urban,13,spices,2.26,4U,102
+Goa,Urban,14,"beverages, processed food#, etc.",17.17,4U,102
+Gujarat,Urban,14,"beverages, processed food#, etc.",13.65,4U,102
+Haryana,Urban,14,"beverages, processed food#, etc.",9.80,4U,102
+Himachal Pradesh,Urban,14,"beverages, processed food#, etc.",12.22,4U,102
+Jharkhand,Urban,14,"beverages, processed food#, etc.",8.66,4U,102
+Karnataka,Urban,14,"beverages, processed food#, etc.",12.52,4U,102
+Goa,Urban,15,food: total (1-14),47.94,4U,102
+Gujarat,Urban,15,food: total (1-14),43.37,4U,102
+Haryana,Urban,15,food: total (1-14),41.29,4U,102
+Himachal Pradesh,Urban,15,food: total (1-14),37.90,4U,102
+Jharkhand,Urban,15,food: total (1-14),40.86,4U,102
+Karnataka,Urban,15,food: total (1-14),37.67,4U,102
+Goa,Urban,16,"pan, tobacco & intoxicants",2.31,4U,102
+Gujarat,Urban,16,"pan, tobacco & intoxicants",1.41,4U,102
+Haryana,Urban,16,"pan, tobacco & intoxicants",2.74,4U,102
+Himachal Pradesh,Urban,16,"pan, tobacco & intoxicants",3.40,4U,102
+Jharkhand,Urban,16,"pan, tobacco & intoxicants",1.58,4U,102
+Karnataka,Urban,16,"pan, tobacco & intoxicants",2.90,4U,102
+Goa,Urban,17,fuel and light,4.29,4U,102
+Gujarat,Urban,17,fuel and light,6.22,4U,102
+Haryana,Urban,17,fuel and light,5.80,4U,102
+Himachal Pradesh,Urban,17,fuel and light,4.43,4U,102
+Jharkhand,Urban,17,fuel and light,6.18,4U,102
+Karnataka,Urban,17,fuel and light,4.27,4U,102
+Goa,Urban,18,toilet articles,3.10,4U,102
+Gujarat,Urban,18,toilet articles,3.11,4U,102
+Haryana,Urban,18,toilet articles,3.01,4U,102
+Himachal Pradesh,Urban,18,toilet articles,3.45,4U,102
+Jharkhand,Urban,18,toilet articles,3.34,4U,102
+Karnataka,Urban,18,toilet articles,3.01,4U,102
+Goa,Urban,19,other household consumables,2.65,4U,102
+Gujarat,Urban,19,other household consumables,2.04,4U,102
+Haryana,Urban,19,other household consumables,2.13,4U,102
+Himachal Pradesh,Urban,19,other household consumables,2.30,4U,102
+Jharkhand,Urban,19,other household consumables,2.11,4U,102
+Karnataka,Urban,19,other household consumables,2.42,4U,102
+Goa,Urban,20,education,1.73,4U,102
+Gujarat,Urban,20,education,6.26,4U,102
+Haryana,Urban,20,education,4.63,4U,102
+Himachal Pradesh,Urban,20,education,7.14,4U,102
+Jharkhand,Urban,20,education,6.37,4U,102
+Karnataka,Urban,20,education,6.30,4U,102
+Goa,Urban,21,medical (hospitalization),1.33,4U,102
+Gujarat,Urban,21,medical (hospitalization),2.58,4U,102
+Haryana,Urban,21,medical (hospitalization),1.36,4U,102
+Himachal Pradesh,Urban,21,medical (hospitalization),1.39,4U,102
+Jharkhand,Urban,21,medical (hospitalization),1.68,4U,102
+Karnataka,Urban,21,medical (hospitalization),2.00,4U,102
+Goa,Urban,22,medical (non- hospitalization),3.99,4U,102
+Gujarat,Urban,22,medical (non- hospitalization),2.68,4U,102
+Haryana,Urban,22,medical (non- hospitalization),2.92,4U,102
+Himachal Pradesh,Urban,22,medical (non- hospitalization),3.40,4U,102
+Jharkhand,Urban,22,medical (non- hospitalization),3.60,4U,102
+Karnataka,Urban,22,medical (non- hospitalization),2.98,4U,102
+Goa,Urban,23,conveyance,9.91,4U,102
+Gujarat,Urban,23,conveyance,9.43,4U,102
+Haryana,Urban,23,conveyance,8.11,4U,102
+Himachal Pradesh,Urban,23,conveyance,6.28,4U,102
+Jharkhand,Urban,23,conveyance,8.02,4U,102
+Karnataka,Urban,23,conveyance,8.34,4U,102
+Goa,Urban,24,consumer services excluding conveyance&,4.34,4U,102
+Gujarat,Urban,24,consumer services excluding conveyance&,4.90,4U,102
+Haryana,Urban,24,consumer services excluding conveyance&,6.55,4U,102
+Himachal Pradesh,Urban,24,consumer services excluding conveyance&,5.87,4U,102
+Jharkhand,Urban,24,consumer services excluding conveyance&,4.94,4U,102
+Karnataka,Urban,24,consumer services excluding conveyance&,5.01,4U,102
+Goa,Urban,25,entertainment,1.82,4U,102
+Gujarat,Urban,25,entertainment,1.88,4U,102
+Haryana,Urban,25,entertainment,1.82,4U,102
+Himachal Pradesh,Urban,25,entertainment,1.39,4U,102
+Jharkhand,Urban,25,entertainment,1.68,4U,102
+Karnataka,Urban,25,entertainment,1.81,4U,102
+Goa,Urban,26,rent,4.13,4U,102
+Gujarat,Urban,26,rent,4.99,4U,102
+Haryana,Urban,26,rent,6.77,4U,102
+Himachal Pradesh,Urban,26,rent,9.02,4U,102
+Jharkhand,Urban,26,rent,5.72,4U,102
+Karnataka,Urban,26,rent,11.98,4U,102
+Goa,Urban,27,other taxes & cesses,0.21,4U,102
+Gujarat,Urban,27,other taxes & cesses,0.49,4U,102
+Haryana,Urban,27,other taxes & cesses,0.13,4U,102
+Himachal Pradesh,Urban,27,other taxes & cesses,0.16,4U,102
+Jharkhand,Urban,27,other taxes & cesses,0.26,4U,102
+Karnataka,Urban,27,other taxes & cesses,0.39,4U,102
+Goa,Urban,28,clothing & bedding$,4.51,4U,102
+Gujarat,Urban,28,clothing & bedding$,4.92,4U,102
+Haryana,Urban,28,clothing & bedding$,5.62,4U,102
+Himachal Pradesh,Urban,28,clothing & bedding$,6.29,4U,102
+Jharkhand,Urban,28,clothing & bedding$,5.97,4U,102
+Karnataka,Urban,28,clothing & bedding$,3.90,4U,102
+Goa,Urban,29,footwear,0.82,4U,102
+Gujarat,Urban,29,footwear,0.85,4U,102
+Haryana,Urban,29,footwear,1.40,4U,102
+Himachal Pradesh,Urban,29,footwear,1.46,4U,102
+Jharkhand,Urban,29,footwear,0.95,4U,102
+Karnataka,Urban,29,footwear,0.73,4U,102
+Goa,Urban,30,durable goods,6.93,4U,102
+Gujarat,Urban,30,durable goods,4.88,4U,102
+Haryana,Urban,30,durable goods,5.71,4U,102
+Himachal Pradesh,Urban,30,durable goods,6.12,4U,102
+Jharkhand,Urban,30,durable goods,6.73,4U,102
+Karnataka,Urban,30,durable goods,6.28,4U,102
+Goa,Urban,31,non-food: total (16-30),52.06,4U,102
+Gujarat,Urban,31,non-food: total (16-30),56.63,4U,102
+Haryana,Urban,31,non-food: total (16-30),58.71,4U,102
+Himachal Pradesh,Urban,31,non-food: total (16-30),62.10,4U,102
+Jharkhand,Urban,31,non-food: total (16-30),59.14,4U,102
+Karnataka,Urban,31,non-food: total (16-30),62.33,4U,102
+Goa,Urban,32,total expenditure (15+31),100.00,4U,102
+Gujarat,Urban,32,total expenditure (15+31),100.00,4U,102
+Haryana,Urban,32,total expenditure (15+31),100.00,4U,102
+Himachal Pradesh,Urban,32,total expenditure (15+31),100.00,4U,102
+Jharkhand,Urban,32,total expenditure (15+31),100.00,4U,102
+Karnataka,Urban,32,total expenditure (15+31),100.00,4U,102
+Kerala,Urban,1,cereal,2.86,4U,103
+Madhya Pradesh,Urban,1,cereal,3.94,4U,103
+Maharashtra,Urban,1,cereal,3.77,4U,103
+Manipur,Urban,1,cereal,6.68,4U,103
+Meghalaya,Urban,1,cereal,3.58,4U,103
+Mizoram,Urban,1,cereal,1.93,4U,103
+Kerala,Urban,2,cereal substitutes,0.10,4U,103
+Madhya Pradesh,Urban,2,cereal substitutes,0.06,4U,103
+Maharashtra,Urban,2,cereal substitutes,0.05,4U,103
+Manipur,Urban,2,cereal substitutes,,4U,103
+Meghalaya,Urban,2,cereal substitutes,,4U,103
+Mizoram,Urban,2,cereal substitutes,0.00,4U,103
+Kerala,Urban,3,gram,0.20,4U,103
+Madhya Pradesh,Urban,3,gram,0.24,4U,103
+Maharashtra,Urban,3,gram,0.15,4U,103
+Manipur,Urban,3,gram,0.16,4U,103
+Meghalaya,Urban,3,gram,0.08,4U,103
+Mizoram,Urban,3,gram,0.01,4U,103
+Kerala,Urban,4,pulses and pulse products*,1.10,4U,103
+Madhya Pradesh,Urban,4,pulses and pulse products*,1.64,4U,103
+Maharashtra,Urban,4,pulses and pulse products*,1.23,4U,103
+Manipur,Urban,4,pulses and pulse products*,0.58,4U,103
+Meghalaya,Urban,4,pulses and pulse products*,0.70,4U,103
+Mizoram,Urban,4,pulses and pulse products*,0.50,4U,103
+Kerala,Urban,5,sugar,0.44,4U,103
+Madhya Pradesh,Urban,5,sugar,0.69,4U,103
+Maharashtra,Urban,5,sugar,0.55,4U,103
+Manipur,Urban,5,sugar,0.28,4U,103
+Meghalaya,Urban,5,sugar,0.40,4U,103
+Mizoram,Urban,5,sugar,0.22,4U,103
+Kerala,Urban,6,salt,0.04,4U,103
+Madhya Pradesh,Urban,6,salt,0.06,4U,103
+Maharashtra,Urban,6,salt,0.07,4U,103
+Manipur,Urban,6,salt,0.07,4U,103
+Meghalaya,Urban,6,salt,0.08,4U,103
+Mizoram,Urban,6,salt,0.08,4U,103
+Kerala,Urban,7,milk and milk products,3.47,4U,103
+Madhya Pradesh,Urban,7,milk and milk products,8.78,4U,103
+Maharashtra,Urban,7,milk and milk products,5.80,4U,103
+Manipur,Urban,7,milk and milk products,3.06,4U,103
+Meghalaya,Urban,7,milk and milk products,2.93,4U,103
+Mizoram,Urban,7,milk and milk products,2.70,4U,103
+Kerala,Urban,8,vegetables,3.02,4U,103
+Madhya Pradesh,Urban,8,vegetables,4.41,4U,103
+Maharashtra,Urban,8,vegetables,3.60,4U,103
+Manipur,Urban,8,vegetables,5.32,4U,103
+Meghalaya,Urban,8,vegetables,5.58,4U,103
+Mizoram,Urban,8,vegetables,6.02,4U,103
+Kerala,Urban,9,fruits (fresh),3.56,4U,103
+Madhya Pradesh,Urban,9,fruits (fresh),2.31,4U,103
+Maharashtra,Urban,9,fruits (fresh),2.53,4U,103
+Manipur,Urban,9,fruits (fresh),2.70,4U,103
+Meghalaya,Urban,9,fruits (fresh),2.82,4U,103
+Mizoram,Urban,9,fruits (fresh),2.65,4U,103
+Kerala,Urban,10,fruits (dry),0.97,4U,103
+Madhya Pradesh,Urban,10,fruits (dry),1.37,4U,103
+Maharashtra,Urban,10,fruits (dry),1.58,4U,103
+Manipur,Urban,10,fruits (dry),0.97,4U,103
+Meghalaya,Urban,10,fruits (dry),0.73,4U,103
+Mizoram,Urban,10,fruits (dry),1.11,4U,103
+Kerala,Urban,11,"egg, fish & meat",7.79,4U,103
+Madhya Pradesh,Urban,11,"egg, fish & meat",1.49,4U,103
+Maharashtra,Urban,11,"egg, fish & meat",2.66,4U,103
+Manipur,Urban,11,"egg, fish & meat",9.39,4U,103
+Meghalaya,Urban,11,"egg, fish & meat",8.63,4U,103
+Mizoram,Urban,11,"egg, fish & meat",8.34,4U,103
+Kerala,Urban,12,edible oil,1.42,4U,103
+Madhya Pradesh,Urban,12,edible oil,2.04,4U,103
+Maharashtra,Urban,12,edible oil,1.80,4U,103
+Manipur,Urban,12,edible oil,2.06,4U,103
+Meghalaya,Urban,12,edible oil,1.84,4U,103
+Mizoram,Urban,12,edible oil,1.75,4U,103
+Kerala,Urban,13,spices,2.36,4U,103
+Madhya Pradesh,Urban,13,spices,2.42,4U,103
+Maharashtra,Urban,13,spices,2.16,4U,103
+Manipur,Urban,13,spices,2.44,4U,103
+Meghalaya,Urban,13,spices,1.48,4U,103
+Mizoram,Urban,13,spices,1.89,4U,103
+Kerala,Urban,14,"beverages, processed food#, etc.",9.21,4U,103
+Madhya Pradesh,Urban,14,"beverages, processed food#, etc.",8.60,4U,103
+Maharashtra,Urban,14,"beverages, processed food#, etc.",10.16,4U,103
+Manipur,Urban,14,"beverages, processed food#, etc.",9.93,4U,103
+Meghalaya,Urban,14,"beverages, processed food#, etc.",10.52,4U,103
+Mizoram,Urban,14,"beverages, processed food#, etc.",14.05,4U,103
+Kerala,Urban,15,food: total (1-14),36.55,4U,103
+Madhya Pradesh,Urban,15,food: total (1-14),38.05,4U,103
+Maharashtra,Urban,15,food: total (1-14),36.14,4U,103
+Manipur,Urban,15,food: total (1-14),43.64,4U,103
+Meghalaya,Urban,15,food: total (1-14),39.38,4U,103
+Mizoram,Urban,15,food: total (1-14),41.24,4U,103
+Kerala,Urban,16,"pan, tobacco & intoxicants",1.21,4U,103
+Madhya Pradesh,Urban,16,"pan, tobacco & intoxicants",3.83,4U,103
+Maharashtra,Urban,16,"pan, tobacco & intoxicants",1.12,4U,103
+Manipur,Urban,16,"pan, tobacco & intoxicants",5.02,4U,103
+Meghalaya,Urban,16,"pan, tobacco & intoxicants",4.82,4U,103
+Mizoram,Urban,16,"pan, tobacco & intoxicants",5.40,4U,103
+Kerala,Urban,17,fuel and light,5.34,4U,103
+Madhya Pradesh,Urban,17,fuel and light,5.49,4U,103
+Maharashtra,Urban,17,fuel and light,6.33,4U,103
+Manipur,Urban,17,fuel and light,5.31,4U,103
+Meghalaya,Urban,17,fuel and light,5.36,4U,103
+Mizoram,Urban,17,fuel and light,4.70,4U,103
+Kerala,Urban,18,toilet articles,2.14,4U,103
+Madhya Pradesh,Urban,18,toilet articles,3.59,4U,103
+Maharashtra,Urban,18,toilet articles,3.25,4U,103
+Manipur,Urban,18,toilet articles,3.65,4U,103
+Meghalaya,Urban,18,toilet articles,3.52,4U,103
+Mizoram,Urban,18,toilet articles,3.75,4U,103
+Kerala,Urban,19,other household consumables,1.53,4U,103
+Madhya Pradesh,Urban,19,other household consumables,2.35,4U,103
+Maharashtra,Urban,19,other household consumables,2.00,4U,103
+Manipur,Urban,19,other household consumables,1.93,4U,103
+Meghalaya,Urban,19,other household consumables,2.41,4U,103
+Mizoram,Urban,19,other household consumables,2.49,4U,103
+Kerala,Urban,20,education,4.26,4U,103
+Madhya Pradesh,Urban,20,education,6.86,4U,103
+Maharashtra,Urban,20,education,6.91,4U,103
+Manipur,Urban,20,education,7.02,4U,103
+Meghalaya,Urban,20,education,5.95,4U,103
+Mizoram,Urban,20,education,2.03,4U,103
+Kerala,Urban,21,medical (hospitalization),3.65,4U,103
+Madhya Pradesh,Urban,21,medical (hospitalization),1.76,4U,103
+Maharashtra,Urban,21,medical (hospitalization),2.60,4U,103
+Manipur,Urban,21,medical (hospitalization),0.77,4U,103
+Meghalaya,Urban,21,medical (hospitalization),1.27,4U,103
+Mizoram,Urban,21,medical (hospitalization),0.47,4U,103
+Kerala,Urban,22,medical (non- hospitalization),5.50,4U,103
+Madhya Pradesh,Urban,22,medical (non- hospitalization),4.06,4U,103
+Maharashtra,Urban,22,medical (non- hospitalization),3.56,4U,103
+Manipur,Urban,22,medical (non- hospitalization),3.06,4U,103
+Meghalaya,Urban,22,medical (non- hospitalization),2.06,4U,103
+Mizoram,Urban,22,medical (non- hospitalization),2.36,4U,103
+Kerala,Urban,23,conveyance,10.47,4U,103
+Madhya Pradesh,Urban,23,conveyance,9.27,4U,103
+Maharashtra,Urban,23,conveyance,8.16,4U,103
+Manipur,Urban,23,conveyance,10.96,4U,103
+Meghalaya,Urban,23,conveyance,8.13,4U,103
+Mizoram,Urban,23,conveyance,6.79,4U,103
+Kerala,Urban,24,consumer services excluding conveyance&,7.11,4U,103
+Madhya Pradesh,Urban,24,consumer services excluding conveyance&,5.22,4U,103
+Maharashtra,Urban,24,consumer services excluding conveyance&,6.89,4U,103
+Manipur,Urban,24,consumer services excluding conveyance&,5.42,4U,103
+Meghalaya,Urban,24,consumer services excluding conveyance&,6.29,4U,103
+Mizoram,Urban,24,consumer services excluding conveyance&,6.07,4U,103
+Kerala,Urban,25,entertainment,1.98,4U,103
+Madhya Pradesh,Urban,25,entertainment,1.97,4U,103
+Maharashtra,Urban,25,entertainment,1.72,4U,103
+Manipur,Urban,25,entertainment,1.56,4U,103
+Meghalaya,Urban,25,entertainment,1.38,4U,103
+Mizoram,Urban,25,entertainment,1.45,4U,103
+Kerala,Urban,26,rent,3.86,4U,103
+Madhya Pradesh,Urban,26,rent,3.24,4U,103
+Maharashtra,Urban,26,rent,9.08,4U,103
+Manipur,Urban,26,rent,0.76,4U,103
+Meghalaya,Urban,26,rent,8.17,4U,103
+Mizoram,Urban,26,rent,5.40,4U,103
+Kerala,Urban,27,other taxes & cesses,0.27,4U,103
+Madhya Pradesh,Urban,27,other taxes & cesses,0.29,4U,103
+Maharashtra,Urban,27,other taxes & cesses,0.74,4U,103
+Manipur,Urban,27,other taxes & cesses,0.23,4U,103
+Meghalaya,Urban,27,other taxes & cesses,0.31,4U,103
+Mizoram,Urban,27,other taxes & cesses,0.18,4U,103
+Kerala,Urban,28,clothing & bedding$,3.99,4U,103
+Madhya Pradesh,Urban,28,clothing & bedding$,5.47,4U,103
+Maharashtra,Urban,28,clothing & bedding$,4.53,4U,103
+Manipur,Urban,28,clothing & bedding$,5.01,4U,103
+Meghalaya,Urban,28,clothing & bedding$,5.38,4U,103
+Mizoram,Urban,28,clothing & bedding$,5.02,4U,103
+Kerala,Urban,29,footwear,0.74,4U,103
+Madhya Pradesh,Urban,29,footwear,1.05,4U,103
+Maharashtra,Urban,29,footwear,0.85,4U,103
+Manipur,Urban,29,footwear,1.14,4U,103
+Meghalaya,Urban,29,footwear,1.41,4U,103
+Mizoram,Urban,29,footwear,1.98,4U,103
+Kerala,Urban,30,durable goods,11.40,4U,103
+Madhya Pradesh,Urban,30,durable goods,7.49,4U,103
+Maharashtra,Urban,30,durable goods,6.11,4U,103
+Manipur,Urban,30,durable goods,4.51,4U,103
+Meghalaya,Urban,30,durable goods,4.15,4U,103
+Mizoram,Urban,30,durable goods,10.69,4U,103
+Kerala,Urban,31,non-food: total (16-30),63.45,4U,103
+Madhya Pradesh,Urban,31,non-food: total (16-30),61.95,4U,103
+Maharashtra,Urban,31,non-food: total (16-30),63.86,4U,103
+Manipur,Urban,31,non-food: total (16-30),56.36,4U,103
+Meghalaya,Urban,31,non-food: total (16-30),60.62,4U,103
+Mizoram,Urban,31,non-food: total (16-30),58.76,4U,103
+Kerala,Urban,32,total expenditure (15+31),100.00,4U,103
+Madhya Pradesh,Urban,32,total expenditure (15+31),100.00,4U,103
+Maharashtra,Urban,32,total expenditure (15+31),100.00,4U,103
+Manipur,Urban,32,total expenditure (15+31),100.00,4U,103
+Meghalaya,Urban,32,total expenditure (15+31),100.00,4U,103
+Mizoram,Urban,32,total expenditure (15+31),100.00,4U,103
+Nagaland,Urban,1,cereal,3.65,4U,104
+Odisha,Urban,1,cereal,5.24,4U,104
+Punjab,Urban,1,cereal,2.88,4U,104
+Rajasthan,Urban,1,cereal,3.98,4U,104
+Sikkim,Urban,1,cereal,2.74,4U,104
+Tamil Nadu,Urban,1,cereal,3.40,4U,104
+Nagaland,Urban,2,cereal substitutes,0.01,4U,104
+Odisha,Urban,2,cereal substitutes,,4U,104
+Punjab,Urban,2,cereal substitutes,,4U,104
+Rajasthan,Urban,2,cereal substitutes,0.01,4U,104
+Sikkim,Urban,2,cereal substitutes,0.01,4U,104
+Tamil Nadu,Urban,2,cereal substitutes,0.01,4U,104
+Nagaland,Urban,3,gram,0.04,4U,104
+Odisha,Urban,3,gram,0.17,4U,104
+Punjab,Urban,3,gram,0.31,4U,104
+Rajasthan,Urban,3,gram,0.19,4U,104
+Sikkim,Urban,3,gram,0.09,4U,104
+Tamil Nadu,Urban,3,gram,0.14,4U,104
+Nagaland,Urban,4,pulses and pulse products*,0.60,4U,104
+Odisha,Urban,4,pulses and pulse products*,1.82,4U,104
+Punjab,Urban,4,pulses and pulse products*,1.05,4U,104
+Rajasthan,Urban,4,pulses and pulse products*,0.62,4U,104
+Sikkim,Urban,4,pulses and pulse products*,0.77,4U,104
+Tamil Nadu,Urban,4,pulses and pulse products*,1.23,4U,104
+Nagaland,Urban,5,sugar,0.24,4U,104
+Odisha,Urban,5,sugar,0.47,4U,104
+Punjab,Urban,5,sugar,0.74,4U,104
+Rajasthan,Urban,5,sugar,0.68,4U,104
+Sikkim,Urban,5,sugar,0.35,4U,104
+Tamil Nadu,Urban,5,sugar,0.27,4U,104
+Nagaland,Urban,6,salt,0.06,4U,104
+Odisha,Urban,6,salt,0.10,4U,104
+Punjab,Urban,6,salt,0.07,4U,104
+Rajasthan,Urban,6,salt,0.07,4U,104
+Sikkim,Urban,6,salt,0.03,4U,104
+Tamil Nadu,Urban,6,salt,0.05,4U,104
+Nagaland,Urban,7,milk and milk products,3.44,4U,104
+Odisha,Urban,7,milk and milk products,3.87,4U,104
+Punjab,Urban,7,milk and milk products,11.98,4U,104
+Rajasthan,Urban,7,milk and milk products,12.39,4U,104
+Sikkim,Urban,7,milk and milk products,7.24,4U,104
+Tamil Nadu,Urban,7,milk and milk products,4.38,4U,104
+Nagaland,Urban,8,vegetables,5.12,4U,104
+Odisha,Urban,8,vegetables,5.77,4U,104
+Punjab,Urban,8,vegetables,4.09,4U,104
+Rajasthan,Urban,8,vegetables,3.81,4U,104
+Sikkim,Urban,8,vegetables,4.80,4U,104
+Tamil Nadu,Urban,8,vegetables,3.67,4U,104
+Nagaland,Urban,9,fruits (fresh),2.64,4U,104
+Odisha,Urban,9,fruits (fresh),2.50,4U,104
+Punjab,Urban,9,fruits (fresh),2.22,4U,104
+Rajasthan,Urban,9,fruits (fresh),2.26,4U,104
+Sikkim,Urban,9,fruits (fresh),1.99,4U,104
+Tamil Nadu,Urban,9,fruits (fresh),2.78,4U,104
+Nagaland,Urban,10,fruits (dry),0.71,4U,104
+Odisha,Urban,10,fruits (dry),0.71,4U,104
+Punjab,Urban,10,fruits (dry),0.93,4U,104
+Rajasthan,Urban,10,fruits (dry),1.30,4U,104
+Sikkim,Urban,10,fruits (dry),2.33,4U,104
+Tamil Nadu,Urban,10,fruits (dry),1.01,4U,104
+Nagaland,Urban,11,"egg, fish & meat",16.00,4U,104
+Odisha,Urban,11,"egg, fish & meat",4.00,4U,104
+Punjab,Urban,11,"egg, fish & meat",1.07,4U,104
+Rajasthan,Urban,11,"egg, fish & meat",0.87,4U,104
+Sikkim,Urban,11,"egg, fish & meat",4.90,4U,104
+Tamil Nadu,Urban,11,"egg, fish & meat",4.88,4U,104
+Nagaland,Urban,12,edible oil,0.98,4U,104
+Odisha,Urban,12,edible oil,1.94,4U,104
+Punjab,Urban,12,edible oil,1.62,4U,104
+Rajasthan,Urban,12,edible oil,1.58,4U,104
+Sikkim,Urban,12,edible oil,1.57,4U,104
+Tamil Nadu,Urban,12,edible oil,1.21,4U,104
+Nagaland,Urban,13,spices,1.40,4U,104
+Odisha,Urban,13,spices,2.47,4U,104
+Punjab,Urban,13,spices,1.67,4U,104
+Rajasthan,Urban,13,spices,2.36,4U,104
+Sikkim,Urban,13,spices,1.89,4U,104
+Tamil Nadu,Urban,13,spices,2.29,4U,104
+Nagaland,Urban,14,"beverages, processed food#, etc.",10.58,4U,104
+Odisha,Urban,14,"beverages, processed food#, etc.",11.63,4U,104
+Punjab,Urban,14,"beverages, processed food#, etc.",12.69,4U,104
+Rajasthan,Urban,14,"beverages, processed food#, etc.",8.26,4U,104
+Sikkim,Urban,14,"beverages, processed food#, etc.",17.53,4U,104
+Tamil Nadu,Urban,14,"beverages, processed food#, etc.",13.23,4U,104
+Nagaland,Urban,15,food: total (1-14),45.46,4U,104
+Odisha,Urban,15,food: total (1-14),40.70,4U,104
+Punjab,Urban,15,food: total (1-14),41.30,4U,104
+Rajasthan,Urban,15,food: total (1-14),38.38,4U,104
+Sikkim,Urban,15,food: total (1-14),46.24,4U,104
+Tamil Nadu,Urban,15,food: total (1-14),38.57,4U,104
+Nagaland,Urban,16,"pan, tobacco & intoxicants",4.07,4U,104
+Odisha,Urban,16,"pan, tobacco & intoxicants",3.16,4U,104
+Punjab,Urban,16,"pan, tobacco & intoxicants",1.40,4U,104
+Rajasthan,Urban,16,"pan, tobacco & intoxicants",1.63,4U,104
+Sikkim,Urban,16,"pan, tobacco & intoxicants",6.01,4U,104
+Tamil Nadu,Urban,16,"pan, tobacco & intoxicants",2.00,4U,104
+Nagaland,Urban,17,fuel and light,4.56,4U,104
+Odisha,Urban,17,fuel and light,6.12,4U,104
+Punjab,Urban,17,fuel and light,7.51,4U,104
+Rajasthan,Urban,17,fuel and light,7.01,4U,104
+Sikkim,Urban,17,fuel and light,2.56,4U,104
+Tamil Nadu,Urban,17,fuel and light,4.07,4U,104
+Nagaland,Urban,18,toilet articles,3.92,4U,104
+Odisha,Urban,18,toilet articles,3.13,4U,104
+Punjab,Urban,18,toilet articles,3.64,4U,104
+Rajasthan,Urban,18,toilet articles,2.86,4U,104
+Sikkim,Urban,18,toilet articles,2.54,4U,104
+Tamil Nadu,Urban,18,toilet articles,2.70,4U,104
+Nagaland,Urban,19,other household consumables,2.39,4U,104
+Odisha,Urban,19,other household consumables,2.26,4U,104
+Punjab,Urban,19,other household consumables,2.10,4U,104
+Rajasthan,Urban,19,other household consumables,2.09,4U,104
+Sikkim,Urban,19,other household consumables,2.29,4U,104
+Tamil Nadu,Urban,19,other household consumables,2.20,4U,104
+Nagaland,Urban,20,education,3.43,4U,104
+Odisha,Urban,20,education,3.59,4U,104
+Punjab,Urban,20,education,5.57,4U,104
+Rajasthan,Urban,20,education,7.48,4U,104
+Sikkim,Urban,20,education,2.70,4U,104
+Tamil Nadu,Urban,20,education,5.80,4U,104
+Nagaland,Urban,21,medical (hospitalization),0.27,4U,104
+Odisha,Urban,21,medical (hospitalization),1.26,4U,104
+Punjab,Urban,21,medical (hospitalization),2.41,4U,104
+Rajasthan,Urban,21,medical (hospitalization),1.56,4U,104
+Sikkim,Urban,21,medical (hospitalization),0.22,4U,104
+Tamil Nadu,Urban,21,medical (hospitalization),2.13,4U,104
+Nagaland,Urban,22,medical (non- hospitalization),2.32,4U,104
+Odisha,Urban,22,medical (non- hospitalization),3.48,4U,104
+Punjab,Urban,22,medical (non- hospitalization),5.08,4U,104
+Rajasthan,Urban,22,medical (non- hospitalization),3.54,4U,104
+Sikkim,Urban,22,medical (non- hospitalization),1.97,4U,104
+Tamil Nadu,Urban,22,medical (non- hospitalization),3.67,4U,104
+Nagaland,Urban,23,conveyance,6.85,4U,104
+Odisha,Urban,23,conveyance,8.37,4U,104
+Punjab,Urban,23,conveyance,8.55,4U,104
+Rajasthan,Urban,23,conveyance,9.59,4U,104
+Sikkim,Urban,23,conveyance,4.48,4U,104
+Tamil Nadu,Urban,23,conveyance,9.91,4U,104
+Nagaland,Urban,24,consumer services excluding conveyance&,4.85,4U,104
+Odisha,Urban,24,consumer services excluding conveyance&,4.53,4U,104
+Punjab,Urban,24,consumer services excluding conveyance&,5.53,4U,104
+Rajasthan,Urban,24,consumer services excluding conveyance&,6.13,4U,104
+Sikkim,Urban,24,consumer services excluding conveyance&,5.48,4U,104
+Tamil Nadu,Urban,24,consumer services excluding conveyance&,5.15,4U,104
+Nagaland,Urban,25,entertainment,1.38,4U,104
+Odisha,Urban,25,entertainment,1.99,4U,104
+Punjab,Urban,25,entertainment,1.45,4U,104
+Rajasthan,Urban,25,entertainment,1.00,4U,104
+Sikkim,Urban,25,entertainment,1.95,4U,104
+Tamil Nadu,Urban,25,entertainment,1.73,4U,104
+Nagaland,Urban,26,rent,4.10,4U,104
+Odisha,Urban,26,rent,6.54,4U,104
+Punjab,Urban,26,rent,3.17,4U,104
+Rajasthan,Urban,26,rent,4.56,4U,104
+Sikkim,Urban,26,rent,9.66,4U,104
+Tamil Nadu,Urban,26,rent,9.86,4U,104
+Nagaland,Urban,27,other taxes & cesses,0.11,4U,104
+Odisha,Urban,27,other taxes & cesses,0.32,4U,104
+Punjab,Urban,27,other taxes & cesses,0.04,4U,104
+Rajasthan,Urban,27,other taxes & cesses,0.09,4U,104
+Sikkim,Urban,27,other taxes & cesses,0.16,4U,104
+Tamil Nadu,Urban,27,other taxes & cesses,0.20,4U,104
+Nagaland,Urban,28,clothing & bedding$,7.61,4U,104
+Odisha,Urban,28,clothing & bedding$,6.16,4U,104
+Punjab,Urban,28,clothing & bedding$,5.70,4U,104
+Rajasthan,Urban,28,clothing & bedding$,5.14,4U,104
+Sikkim,Urban,28,clothing & bedding$,5.38,4U,104
+Tamil Nadu,Urban,28,clothing & bedding$,3.92,4U,104
+Nagaland,Urban,29,footwear,2.47,4U,104
+Odisha,Urban,29,footwear,1.03,4U,104
+Punjab,Urban,29,footwear,1.50,4U,104
+Rajasthan,Urban,29,footwear,1.02,4U,104
+Sikkim,Urban,29,footwear,1.59,4U,104
+Tamil Nadu,Urban,29,footwear,0.62,4U,104
+Nagaland,Urban,30,durable goods,6.21,4U,104
+Odisha,Urban,30,durable goods,7.38,4U,104
+Punjab,Urban,30,durable goods,5.06,4U,104
+Rajasthan,Urban,30,durable goods,7.93,4U,104
+Sikkim,Urban,30,durable goods,6.78,4U,104
+Tamil Nadu,Urban,30,durable goods,7.45,4U,104
+Nagaland,Urban,31,non-food: total (16-30),54.54,4U,104
+Odisha,Urban,31,non-food: total (16-30),59.30,4U,104
+Punjab,Urban,31,non-food: total (16-30),58.70,4U,104
+Rajasthan,Urban,31,non-food: total (16-30),61.62,4U,104
+Sikkim,Urban,31,non-food: total (16-30),53.76,4U,104
+Tamil Nadu,Urban,31,non-food: total (16-30),61.43,4U,104
+Nagaland,Urban,32,total expenditure (15+31),100.00,4U,104
+Odisha,Urban,32,total expenditure (15+31),100.00,4U,104
+Punjab,Urban,32,total expenditure (15+31),100.00,4U,104
+Rajasthan,Urban,32,total expenditure (15+31),100.00,4U,104
+Sikkim,Urban,32,total expenditure (15+31),100.00,4U,104
+Tamil Nadu,Urban,32,total expenditure (15+31),100.00,4U,104
+Telangana,Urban,1,cereal,3.78,4U,105
+Tripura,Urban,1,cereal,3.45,4U,105
+Uttar Pradesh,Urban,1,cereal,3.68,4U,105
+Uttarakhand,Urban,1,cereal,3.86,4U,105
+West Bengal,Urban,1,cereal,5.04,4U,105
+A & N Island,Urban,1,cereal,2.79,4U,105
+Telangana,Urban,2,cereal substitutes,0.00,4U,105
+Tripura,Urban,2,cereal substitutes,0.00,4U,105
+Uttar Pradesh,Urban,2,cereal substitutes,0.00,4U,105
+Uttarakhand,Urban,2,cereal substitutes,,4U,105
+West Bengal,Urban,2,cereal substitutes,0.00,4U,105
+A & N Island,Urban,2,cereal substitutes,,4U,105
+Telangana,Urban,3,gram,0.06,4U,105
+Tripura,Urban,3,gram,0.04,4U,105
+Uttar Pradesh,Urban,3,gram,0.26,4U,105
+Uttarakhand,Urban,3,gram,0.17,4U,105
+West Bengal,Urban,3,gram,0.11,4U,105
+A & N Island,Urban,3,gram,0.12,4U,105
+Telangana,Urban,4,pulses and pulse products*,1.16,4U,105
+Tripura,Urban,4,pulses and pulse products*,0.88,4U,105
+Uttar Pradesh,Urban,4,pulses and pulse products*,1.38,4U,105
+Uttarakhand,Urban,4,pulses and pulse products*,1.42,4U,105
+West Bengal,Urban,4,pulses and pulse products*,0.98,4U,105
+A & N Island,Urban,4,pulses and pulse products*,1.73,4U,105
+Telangana,Urban,5,sugar,0.27,4U,105
+Tripura,Urban,5,sugar,0.24,4U,105
+Uttar Pradesh,Urban,5,sugar,0.68,4U,105
+Uttarakhand,Urban,5,sugar,0.57,4U,105
+West Bengal,Urban,5,sugar,0.41,4U,105
+A & N Island,Urban,5,sugar,0.42,4U,105
+Telangana,Urban,6,salt,0.06,4U,105
+Tripura,Urban,6,salt,0.06,4U,105
+Uttar Pradesh,Urban,6,salt,0.09,4U,105
+Uttarakhand,Urban,6,salt,0.07,4U,105
+West Bengal,Urban,6,salt,0.10,4U,105
+A & N Island,Urban,6,salt,0.05,4U,105
+Telangana,Urban,7,milk and milk products,4.99,4U,105
+Tripura,Urban,7,milk and milk products,4.81,4U,105
+Uttar Pradesh,Urban,7,milk and milk products,10.55,4U,105
+Uttarakhand,Urban,7,milk and milk products,8.70,4U,105
+West Bengal,Urban,7,milk and milk products,4.17,4U,105
+A & N Island,Urban,7,milk and milk products,4.20,4U,105
+Telangana,Urban,8,vegetables,3.20,4U,105
+Tripura,Urban,8,vegetables,5.89,4U,105
+Uttar Pradesh,Urban,8,vegetables,4.51,4U,105
+Uttarakhand,Urban,8,vegetables,3.98,4U,105
+West Bengal,Urban,8,vegetables,5.60,4U,105
+A & N Island,Urban,8,vegetables,6.53,4U,105
+Telangana,Urban,9,fruits (fresh),2.64,4U,105
+Tripura,Urban,9,fruits (fresh),3.45,4U,105
+Uttar Pradesh,Urban,9,fruits (fresh),2.29,4U,105
+Uttarakhand,Urban,9,fruits (fresh),1.82,4U,105
+West Bengal,Urban,9,fruits (fresh),2.84,4U,105
+A & N Island,Urban,9,fruits (fresh),2.68,4U,105
+Telangana,Urban,10,fruits (dry),1.28,4U,105
+Tripura,Urban,10,fruits (dry),1.25,4U,105
+Uttar Pradesh,Urban,10,fruits (dry),1.50,4U,105
+Uttarakhand,Urban,10,fruits (dry),1.08,4U,105
+West Bengal,Urban,10,fruits (dry),0.78,4U,105
+A & N Island,Urban,10,fruits (dry),0.75,4U,105
+Telangana,Urban,11,"egg, fish & meat",4.47,4U,105
+Tripura,Urban,11,"egg, fish & meat",9.93,4U,105
+Uttar Pradesh,Urban,11,"egg, fish & meat",2.22,4U,105
+Uttarakhand,Urban,11,"egg, fish & meat",1.53,4U,105
+West Bengal,Urban,11,"egg, fish & meat",8.29,4U,105
+A & N Island,Urban,11,"egg, fish & meat",5.75,4U,105
+Telangana,Urban,12,edible oil,1.33,4U,105
+Tripura,Urban,12,edible oil,1.87,4U,105
+Uttar Pradesh,Urban,12,edible oil,2.26,4U,105
+Uttarakhand,Urban,12,edible oil,1.58,4U,105
+West Bengal,Urban,12,edible oil,2.35,4U,105
+A & N Island,Urban,12,edible oil,1.85,4U,105
+Telangana,Urban,13,spices,1.85,4U,105
+Tripura,Urban,13,spices,2.57,4U,105
+Uttar Pradesh,Urban,13,spices,2.47,4U,105
+Uttarakhand,Urban,13,spices,2.45,4U,105
+West Bengal,Urban,13,spices,2.69,4U,105
+A & N Island,Urban,13,spices,2.05,4U,105
+Telangana,Urban,14,"beverages, processed food#, etc.",12.73,4U,105
+Tripura,Urban,14,"beverages, processed food#, etc.",8.99,4U,105
+Uttar Pradesh,Urban,14,"beverages, processed food#, etc.",9.49,4U,105
+Uttarakhand,Urban,14,"beverages, processed food#, etc.",10.93,4U,105
+West Bengal,Urban,14,"beverages, processed food#, etc.",10.81,4U,105
+A & N Island,Urban,14,"beverages, processed food#, etc.",14.00,4U,105
+Telangana,Urban,15,food: total (1-14),37.84,4U,105
+Tripura,Urban,15,food: total (1-14),43.46,4U,105
+Uttar Pradesh,Urban,15,food: total (1-14),41.37,4U,105
+Uttarakhand,Urban,15,food: total (1-14),38.16,4U,105
+West Bengal,Urban,15,food: total (1-14),44.16,4U,105
+A & N Island,Urban,15,food: total (1-14),42.91,4U,105
+Telangana,Urban,16,"pan, tobacco & intoxicants",3.57,4U,105
+Tripura,Urban,16,"pan, tobacco & intoxicants",5.24,4U,105
+Uttar Pradesh,Urban,16,"pan, tobacco & intoxicants",3.06,4U,105
+Uttarakhand,Urban,16,"pan, tobacco & intoxicants",3.41,4U,105
+West Bengal,Urban,16,"pan, tobacco & intoxicants",2.43,4U,105
+A & N Island,Urban,16,"pan, tobacco & intoxicants",2.62,4U,105
+Telangana,Urban,17,fuel and light,3.24,4U,105
+Tripura,Urban,17,fuel and light,5.25,4U,105
+Uttar Pradesh,Urban,17,fuel and light,6.73,4U,105
+Uttarakhand,Urban,17,fuel and light,5.19,4U,105
+West Bengal,Urban,17,fuel and light,6.77,4U,105
+A & N Island,Urban,17,fuel and light,4.50,4U,105
+Telangana,Urban,18,toilet articles,2.67,4U,105
+Tripura,Urban,18,toilet articles,3.17,4U,105
+Uttar Pradesh,Urban,18,toilet articles,3.09,4U,105
+Uttarakhand,Urban,18,toilet articles,3.36,4U,105
+West Bengal,Urban,18,toilet articles,3.22,4U,105
+A & N Island,Urban,18,toilet articles,3.17,4U,105
+Telangana,Urban,19,other household consumables,1.74,4U,105
+Tripura,Urban,19,other household consumables,2.38,4U,105
+Uttar Pradesh,Urban,19,other household consumables,2.40,4U,105
+Uttarakhand,Urban,19,other household consumables,1.91,4U,105
+West Bengal,Urban,19,other household consumables,1.96,4U,105
+A & N Island,Urban,19,other household consumables,2.49,4U,105
+Telangana,Urban,20,education,7.95,4U,105
+Tripura,Urban,20,education,4.09,4U,105
+Uttar Pradesh,Urban,20,education,6.09,4U,105
+Uttarakhand,Urban,20,education,5.99,4U,105
+West Bengal,Urban,20,education,5.77,4U,105
+A & N Island,Urban,20,education,3.18,4U,105
+Telangana,Urban,21,medical (hospitalization),1.64,4U,105
+Tripura,Urban,21,medical (hospitalization),1.32,4U,105
+Uttar Pradesh,Urban,21,medical (hospitalization),1.75,4U,105
+Uttarakhand,Urban,21,medical (hospitalization),1.51,4U,105
+West Bengal,Urban,21,medical (hospitalization),1.85,4U,105
+A & N Island,Urban,21,medical (hospitalization),2.28,4U,105
+Telangana,Urban,22,medical (non- hospitalization),3.12,4U,105
+Tripura,Urban,22,medical (non- hospitalization),6.20,4U,105
+Uttar Pradesh,Urban,22,medical (non- hospitalization),4.46,4U,105
+Uttarakhand,Urban,22,medical (non- hospitalization),3.31,4U,105
+West Bengal,Urban,22,medical (non- hospitalization),6.43,4U,105
+A & N Island,Urban,22,medical (non- hospitalization),1.42,4U,105
+Telangana,Urban,23,conveyance,8.24,4U,105
+Tripura,Urban,23,conveyance,6.06,4U,105
+Uttar Pradesh,Urban,23,conveyance,7.62,4U,105
+Uttarakhand,Urban,23,conveyance,8.90,4U,105
+West Bengal,Urban,23,conveyance,5.67,4U,105
+A & N Island,Urban,23,conveyance,6.99,4U,105
+Telangana,Urban,24,consumer services excluding conveyance&,5.93,4U,105
+Tripura,Urban,24,consumer services excluding conveyance&,3.94,4U,105
+Uttar Pradesh,Urban,24,consumer services excluding conveyance&,5.49,4U,105
+Uttarakhand,Urban,24,consumer services excluding conveyance&,6.42,4U,105
+West Bengal,Urban,24,consumer services excluding conveyance&,4.78,4U,105
+A & N Island,Urban,24,consumer services excluding conveyance&,5.17,4U,105
+Telangana,Urban,25,entertainment,2.22,4U,105
+Tripura,Urban,25,entertainment,1.63,4U,105
+Uttar Pradesh,Urban,25,entertainment,1.98,4U,105
+Uttarakhand,Urban,25,entertainment,1.55,4U,105
+West Bengal,Urban,25,entertainment,1.62,4U,105
+A & N Island,Urban,25,entertainment,1.09,4U,105
+Telangana,Urban,26,rent,10.13,4U,105
+Tripura,Urban,26,rent,2.63,4U,105
+Uttar Pradesh,Urban,26,rent,2.75,4U,105
+Uttarakhand,Urban,26,rent,5.58,4U,105
+West Bengal,Urban,26,rent,3.11,4U,105
+A & N Island,Urban,26,rent,8.05,4U,105
+Telangana,Urban,27,other taxes & cesses,0.33,4U,105
+Tripura,Urban,27,other taxes & cesses,0.27,4U,105
+Uttar Pradesh,Urban,27,other taxes & cesses,0.18,4U,105
+Uttarakhand,Urban,27,other taxes & cesses,0.08,4U,105
+West Bengal,Urban,27,other taxes & cesses,0.29,4U,105
+A & N Island,Urban,27,other taxes & cesses,0.22,4U,105
+Telangana,Urban,28,clothing & bedding$,4.02,4U,105
+Tripura,Urban,28,clothing & bedding$,6.98,4U,105
+Uttar Pradesh,Urban,28,clothing & bedding$,5.49,4U,105
+Uttarakhand,Urban,28,clothing & bedding$,5.28,4U,105
+West Bengal,Urban,28,clothing & bedding$,5.64,4U,105
+A & N Island,Urban,28,clothing & bedding$,4.67,4U,105
+Telangana,Urban,29,footwear,0.64,4U,105
+Tripura,Urban,29,footwear,1.17,4U,105
+Uttar Pradesh,Urban,29,footwear,0.95,4U,105
+Uttarakhand,Urban,29,footwear,1.09,4U,105
+West Bengal,Urban,29,footwear,0.79,4U,105
+A & N Island,Urban,29,footwear,0.77,4U,105
+Telangana,Urban,30,durable goods,6.72,4U,105
+Tripura,Urban,30,durable goods,6.22,4U,105
+Uttar Pradesh,Urban,30,durable goods,6.58,4U,105
+Uttarakhand,Urban,30,durable goods,8.25,4U,105
+West Bengal,Urban,30,durable goods,5.51,4U,105
+A & N Island,Urban,30,durable goods,10.47,4U,105
+Telangana,Urban,31,non-food: total (16-30),62.16,4U,105
+Tripura,Urban,31,non-food: total (16-30),56.54,4U,105
+Uttar Pradesh,Urban,31,non-food: total (16-30),58.63,4U,105
+Uttarakhand,Urban,31,non-food: total (16-30),61.84,4U,105
+West Bengal,Urban,31,non-food: total (16-30),55.84,4U,105
+A & N Island,Urban,31,non-food: total (16-30),57.09,4U,105
+Telangana,Urban,32,total expenditure (15+31),100.00,4U,105
+Tripura,Urban,32,total expenditure (15+31),100.00,4U,105
+Uttar Pradesh,Urban,32,total expenditure (15+31),100.00,4U,105
+Uttarakhand,Urban,32,total expenditure (15+31),100.00,4U,105
+West Bengal,Urban,32,total expenditure (15+31),100.00,4U,105
+A & N Island,Urban,32,total expenditure (15+31),100.00,4U,105
+Chandigarh,Urban,1,cereal,2.33,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,1,cereal,5.05,4U,106
+Jammu & Kashmir,Urban,1,cereal,3.84,4U,106
+Ladakh,Urban,1,cereal,2.60,4U,106
+Lakshadweep,Urban,1,cereal,3.08,4U,106
+Puducherry,Urban,1,cereal,3.87,4U,106
+All-India,Urban,1,cereal,3.74,4U,106
+Chandigarh,Urban,2,cereal substitutes,,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,2,cereal substitutes,0.00,4U,106
+Jammu & Kashmir,Urban,2,cereal substitutes,0.00,4U,106
+Ladakh,Urban,2,cereal substitutes,,4U,106
+Lakshadweep,Urban,2,cereal substitutes,0.02,4U,106
+Puducherry,Urban,2,cereal substitutes,0.03,4U,106
+All-India,Urban,2,cereal substitutes,0.02,4U,106
+Chandigarh,Urban,3,gram,0.23,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,3,gram,0.29,4U,106
+Jammu & Kashmir,Urban,3,gram,0.09,4U,106
+Ladakh,Urban,3,gram,0.03,4U,106
+Lakshadweep,Urban,3,gram,0.27,4U,106
+Puducherry,Urban,3,gram,0.27,4U,106
+All-India,Urban,3,gram,0.18,4U,106
+Chandigarh,Urban,4,pulses and pulse products*,0.70,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,4,pulses and pulse products*,1.83,4U,106
+Jammu & Kashmir,Urban,4,pulses and pulse products*,1.19,4U,106
+Ladakh,Urban,4,pulses and pulse products*,1.03,4U,106
+Lakshadweep,Urban,4,pulses and pulse products*,1.34,4U,106
+Puducherry,Urban,4,pulses and pulse products*,1.43,4U,106
+All-India,Urban,4,pulses and pulse products*,1.22,4U,106
+Chandigarh,Urban,5,sugar,0.39,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,5,sugar,0.43,4U,106
+Jammu & Kashmir,Urban,5,sugar,0.48,4U,106
+Ladakh,Urban,5,sugar,0.31,4U,106
+Lakshadweep,Urban,5,sugar,0.90,4U,106
+Puducherry,Urban,5,sugar,0.32,4U,106
+All-India,Urban,5,sugar,0.50,4U,106
+Chandigarh,Urban,6,salt,0.04,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,6,salt,0.09,4U,106
+Jammu & Kashmir,Urban,6,salt,0.11,4U,106
+Ladakh,Urban,6,salt,0.11,4U,106
+Lakshadweep,Urban,6,salt,0.06,4U,106
+Puducherry,Urban,6,salt,0.08,4U,106
+All-India,Urban,6,salt,0.07,4U,106
+Chandigarh,Urban,7,milk and milk products,9.48,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,7,milk and milk products,6.39,4U,106
+Jammu & Kashmir,Urban,7,milk and milk products,10.64,4U,106
+Ladakh,Urban,7,milk and milk products,11.09,4U,106
+Lakshadweep,Urban,7,milk and milk products,2.13,4U,106
+Puducherry,Urban,7,milk and milk products,4.78,4U,106
+All-India,Urban,7,milk and milk products,7.19,4U,106
+Chandigarh,Urban,8,vegetables,3.32,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,8,vegetables,6.58,4U,106
+Jammu & Kashmir,Urban,8,vegetables,4.56,4U,106
+Ladakh,Urban,8,vegetables,5.31,4U,106
+Lakshadweep,Urban,8,vegetables,4.13,4U,106
+Puducherry,Urban,8,vegetables,3.38,4U,106
+All-India,Urban,8,vegetables,4.12,4U,106
+Chandigarh,Urban,9,fruits (fresh),2.86,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,9,fruits (fresh),3.13,4U,106
+Jammu & Kashmir,Urban,9,fruits (fresh),2.20,4U,106
+Ladakh,Urban,9,fruits (fresh),4.14,4U,106
+Lakshadweep,Urban,9,fruits (fresh),4.93,4U,106
+Puducherry,Urban,9,fruits (fresh),3.40,4U,106
+All-India,Urban,9,fruits (fresh),2.61,4U,106
+Chandigarh,Urban,10,fruits (dry),0.61,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,10,fruits (dry),1.16,4U,106
+Jammu & Kashmir,Urban,10,fruits (dry),1.45,4U,106
+Ladakh,Urban,10,fruits (dry),2.42,4U,106
+Lakshadweep,Urban,10,fruits (dry),1.45,4U,106
+Puducherry,Urban,10,fruits (dry),1.72,4U,106
+All-India,Urban,10,fruits (dry),1.26,4U,106
+Chandigarh,Urban,11,"egg, fish & meat",1.58,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,11,"egg, fish & meat",2.95,4U,106
+Jammu & Kashmir,Urban,11,"egg, fish & meat",4.26,4U,106
+Ladakh,Urban,11,"egg, fish & meat",6.74,4U,106
+Lakshadweep,Urban,11,"egg, fish & meat",17.88,4U,106
+Puducherry,Urban,11,"egg, fish & meat",5.88,4U,106
+All-India,Urban,11,"egg, fish & meat",3.56,4U,106
+Chandigarh,Urban,12,edible oil,0.99,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,12,edible oil,2.40,4U,106
+Jammu & Kashmir,Urban,12,edible oil,2.23,4U,106
+Ladakh,Urban,12,edible oil,2.36,4U,106
+Lakshadweep,Urban,12,edible oil,2.16,4U,106
+Puducherry,Urban,12,edible oil,2.51,4U,106
+All-India,Urban,12,edible oil,1.82,4U,106
+Chandigarh,Urban,13,spices,1.98,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,13,spices,2.62,4U,106
+Jammu & Kashmir,Urban,13,spices,2.04,4U,106
+Ladakh,Urban,13,spices,2.12,4U,106
+Lakshadweep,Urban,13,spices,2.78,4U,106
+Puducherry,Urban,13,spices,2.52,4U,106
+All-India,Urban,13,spices,2.30,4U,106
+Chandigarh,Urban,14,"beverages, processed food#, etc.",12.75,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,14,"beverages, processed food#, etc.",13.73,4U,106
+Jammu & Kashmir,Urban,14,"beverages, processed food#, etc.",9.40,4U,106
+Ladakh,Urban,14,"beverages, processed food#, etc.",14.37,4U,106
+Lakshadweep,Urban,14,"beverages, processed food#, etc.",12.97,4U,106
+Puducherry,Urban,14,"beverages, processed food#, etc.",8.84,4U,106
+All-India,Urban,14,"beverages, processed food#, etc.",11.09,4U,106
+Chandigarh,Urban,15,food: total (1-14),37.25,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,15,food: total (1-14),46.66,4U,106
+Jammu & Kashmir,Urban,15,food: total (1-14),42.51,4U,106
+Ladakh,Urban,15,food: total (1-14),52.63,4U,106
+Lakshadweep,Urban,15,food: total (1-14),54.10,4U,106
+Puducherry,Urban,15,food: total (1-14),39.01,4U,106
+All-India,Urban,15,food: total (1-14),39.68,4U,106
+Chandigarh,Urban,16,"pan, tobacco & intoxicants",2.95,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,16,"pan, tobacco & intoxicants",3.63,4U,106
+Jammu & Kashmir,Urban,16,"pan, tobacco & intoxicants",2.32,4U,106
+Ladakh,Urban,16,"pan, tobacco & intoxicants",4.41,4U,106
+Lakshadweep,Urban,16,"pan, tobacco & intoxicants",1.01,4U,106
+Puducherry,Urban,16,"pan, tobacco & intoxicants",3.31,4U,106
+All-India,Urban,16,"pan, tobacco & intoxicants",2.37,4U,106
+Chandigarh,Urban,17,fuel and light,4.16,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,17,fuel and light,4.58,4U,106
+Jammu & Kashmir,Urban,17,fuel and light,6.80,4U,106
+Ladakh,Urban,17,fuel and light,5.72,4U,106
+Lakshadweep,Urban,17,fuel and light,6.14,4U,106
+Puducherry,Urban,17,fuel and light,5.37,4U,106
+All-India,Urban,17,fuel and light,5.59,4U,106
+Chandigarh,Urban,18,toilet articles,3.20,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,18,toilet articles,3.10,4U,106
+Jammu & Kashmir,Urban,18,toilet articles,2.81,4U,106
+Ladakh,Urban,18,toilet articles,2.19,4U,106
+Lakshadweep,Urban,18,toilet articles,2.17,4U,106
+Puducherry,Urban,18,toilet articles,2.87,4U,106
+All-India,Urban,18,toilet articles,3.04,4U,106
+Chandigarh,Urban,19,other household consumables,1.78,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,19,other household consumables,2.18,4U,106
+Jammu & Kashmir,Urban,19,other household consumables,2.02,4U,106
+Ladakh,Urban,19,other household consumables,1.96,4U,106
+Lakshadweep,Urban,19,other household consumables,1.42,4U,106
+Puducherry,Urban,19,other household consumables,2.71,4U,106
+All-India,Urban,19,other household consumables,2.11,4U,106
+Chandigarh,Urban,20,education,4.41,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,20,education,4.73,4U,106
+Jammu & Kashmir,Urban,20,education,5.89,4U,106
+Ladakh,Urban,20,education,3.14,4U,106
+Lakshadweep,Urban,20,education,0.71,4U,106
+Puducherry,Urban,20,education,4.80,4U,106
+All-India,Urban,20,education,5.97,4U,106
+Chandigarh,Urban,21,medical (hospitalization),0.32,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,21,medical (hospitalization),0.69,4U,106
+Jammu & Kashmir,Urban,21,medical (hospitalization),1.20,4U,106
+Ladakh,Urban,21,medical (hospitalization),0.60,4U,106
+Lakshadweep,Urban,21,medical (hospitalization),4.70,4U,106
+Puducherry,Urban,21,medical (hospitalization),0.64,4U,106
+All-India,Urban,21,medical (hospitalization),1.96,4U,106
+Chandigarh,Urban,22,medical (non- hospitalization),4.08,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,22,medical (non- hospitalization),2.18,4U,106
+Jammu & Kashmir,Urban,22,medical (non- hospitalization),4.76,4U,106
+Ladakh,Urban,22,medical (non- hospitalization),3.98,4U,106
+Lakshadweep,Urban,22,medical (non- hospitalization),3.93,4U,106
+Puducherry,Urban,22,medical (non- hospitalization),4.45,4U,106
+All-India,Urban,22,medical (non- hospitalization),3.89,4U,106
+Chandigarh,Urban,23,conveyance,9.22,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,23,conveyance,5.12,4U,106
+Jammu & Kashmir,Urban,23,conveyance,8.79,4U,106
+Ladakh,Urban,23,conveyance,6.48,4U,106
+Lakshadweep,Urban,23,conveyance,5.88,4U,106
+Puducherry,Urban,23,conveyance,11.09,4U,106
+All-India,Urban,23,conveyance,8.46,4U,106
+Chandigarh,Urban,24,consumer services excluding conveyance&,9.48,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,24,consumer services excluding conveyance&,4.50,4U,106
+Jammu & Kashmir,Urban,24,consumer services excluding conveyance&,5.33,4U,106
+Ladakh,Urban,24,consumer services excluding conveyance&,5.14,4U,106
+Lakshadweep,Urban,24,consumer services excluding conveyance&,3.62,4U,106
+Puducherry,Urban,24,consumer services excluding conveyance&,6.07,4U,106
+All-India,Urban,24,consumer services excluding conveyance&,5.72,4U,106
+Chandigarh,Urban,25,entertainment,1.44,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,25,entertainment,1.05,4U,106
+Jammu & Kashmir,Urban,25,entertainment,1.38,4U,106
+Ladakh,Urban,25,entertainment,1.11,4U,106
+Lakshadweep,Urban,25,entertainment,0.78,4U,106
+Puducherry,Urban,25,entertainment,1.66,4U,106
+All-India,Urban,25,entertainment,1.77,4U,106
+Chandigarh,Urban,26,rent,6.84,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,26,rent,8.36,4U,106
+Jammu & Kashmir,Urban,26,rent,2.05,4U,106
+Ladakh,Urban,26,rent,1.41,4U,106
+Lakshadweep,Urban,26,rent,4.18,4U,106
+Puducherry,Urban,26,rent,7.12,4U,106
+All-India,Urban,26,rent,6.58,4U,106
+Chandigarh,Urban,27,other taxes & cesses,0.07,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,27,other taxes & cesses,0.32,4U,106
+Jammu & Kashmir,Urban,27,other taxes & cesses,0.08,4U,106
+Ladakh,Urban,27,other taxes & cesses,0.01,4U,106
+Lakshadweep,Urban,27,other taxes & cesses,0.08,4U,106
+Puducherry,Urban,27,other taxes & cesses,0.50,4U,106
+All-India,Urban,27,other taxes & cesses,0.33,4U,106
+Chandigarh,Urban,28,clothing & bedding$,6.76,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,28,clothing & bedding$,5.84,4U,106
+Jammu & Kashmir,Urban,28,clothing & bedding$,5.68,4U,106
+Ladakh,Urban,28,clothing & bedding$,4.65,4U,106
+Lakshadweep,Urban,28,clothing & bedding$,4.01,4U,106
+Puducherry,Urban,28,clothing & bedding$,4.03,4U,106
+All-India,Urban,28,clothing & bedding$,4.80,4U,106
+Chandigarh,Urban,29,footwear,1.51,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,29,footwear,0.80,4U,106
+Jammu & Kashmir,Urban,29,footwear,1.13,4U,106
+Ladakh,Urban,29,footwear,1.00,4U,106
+Lakshadweep,Urban,29,footwear,0.63,4U,106
+Puducherry,Urban,29,footwear,0.72,4U,106
+All-India,Urban,29,footwear,0.86,4U,106
+Chandigarh,Urban,30,durable goods,6.52,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,30,durable goods,6.27,4U,106
+Jammu & Kashmir,Urban,30,durable goods,7.27,4U,106
+Ladakh,Urban,30,durable goods,5.57,4U,106
+Lakshadweep,Urban,30,durable goods,6.63,4U,106
+Puducherry,Urban,30,durable goods,5.65,4U,106
+All-India,Urban,30,durable goods,6.87,4U,106
+Chandigarh,Urban,31,non-food: total (16-30),62.75,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,31,non-food: total (16-30),53.34,4U,106
+Jammu & Kashmir,Urban,31,non-food: total (16-30),57.49,4U,106
+Ladakh,Urban,31,non-food: total (16-30),47.37,4U,106
+Lakshadweep,Urban,31,non-food: total (16-30),45.90,4U,106
+Puducherry,Urban,31,non-food: total (16-30),60.99,4U,106
+All-India,Urban,31,non-food: total (16-30),60.32,4U,106
+Chandigarh,Urban,32,total expenditure (15+31),100.00,4U,106
+Dadra & Nagar Haveli and Daman & Diu,Urban,32,total expenditure (15+31),100.00,4U,106
+Jammu & Kashmir,Urban,32,total expenditure (15+31),100.00,4U,106
+Ladakh,Urban,32,total expenditure (15+31),100.00,4U,106
+Lakshadweep,Urban,32,total expenditure (15+31),100.00,4U,106
+Puducherry,Urban,32,total expenditure (15+31),100.00,4U,106
+All-India,Urban,32,total expenditure (15+31),100.00,4U,106

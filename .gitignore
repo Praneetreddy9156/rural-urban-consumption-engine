@@ -1,0 +1,18 @@
+# secrets
+.env
+# python
+.venv/
+__pycache__/
+*.pyc
+# dashboard dependencies and build output
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+# large original downloads: re-download with the command in README.md;
+# the SHA-256 checksum lives in data/raw/extracted/_manifest.json
+data/raw/*.pdf
+data/raw/*.zip
+# editor / OS noise
+.vscode/
+.DS_Store
+Thumbs.db

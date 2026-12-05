@@ -1,0 +1,38 @@
+state_code,state_name,area_type,region,is_major_state,report_order
+AP,Andhra Pradesh,State,South,True,1
+AR,Arunachal Pradesh,State,North-East,False,2
+AS,Assam,State,North-East,True,3
+BR,Bihar,State,East,True,4
+CG,Chhattisgarh,State,Central,True,5
+DL,Delhi,UT,North,False,6
+GA,Goa,State,West,False,7
+GJ,Gujarat,State,West,True,8
+HR,Haryana,State,North,True,9
+HP,Himachal Pradesh,State,North,False,10
+JH,Jharkhand,State,East,True,11
+KA,Karnataka,State,South,True,12
+KL,Kerala,State,South,True,13
+MP,Madhya Pradesh,State,Central,True,14
+MH,Maharashtra,State,West,True,15
+MN,Manipur,State,North-East,False,16
+ML,Meghalaya,State,North-East,False,17
+MZ,Mizoram,State,North-East,False,18
+NL,Nagaland,State,North-East,False,19
+OD,Odisha,State,East,True,20
+PB,Punjab,State,North,True,21
+RJ,Rajasthan,State,North,True,22
+SK,Sikkim,State,North-East,False,23
+TN,Tamil Nadu,State,South,True,24
+TS,Telangana,State,South,True,25
+TR,Tripura,State,North-East,False,26
+UP,Uttar Pradesh,State,Central,True,27
+UK,Uttarakhand,State,North,False,28
+WB,West Bengal,State,East,True,29
+AN,Andaman & Nicobar Islands,UT,East,False,30
+CH,Chandigarh,UT,North,False,31
+DH,Dadra & Nagar Haveli and Daman & Diu,UT,West,False,32
+JK,Jammu & Kashmir,UT,North,False,33
+LA,Ladakh,UT,North,False,34
+LD,Lakshadweep,UT,South,False,35
+PY,Puducherry,UT,South,False,36
+IN,All-India,All-India,All-India,False,37

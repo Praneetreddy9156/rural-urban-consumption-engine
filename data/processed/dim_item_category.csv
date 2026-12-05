@@ -1,0 +1,33 @@
+item_no,item_category,item_level,item_group,display_group,is_fmcg_basket,is_discretionary,item_category_printed,footnote
+1,Cereals,Item,Food,Cereals & staples,False,False,cereal,
+2,Cereal substitutes,Item,Food,Cereals & staples,False,False,cereal substitutes,
+3,Gram,Item,Food,Cereals & staples,False,False,gram,
+4,Pulses & pulse products,Item,Food,Cereals & staples,False,False,pulses and pulse products*,excludes gram
+5,Sugar,Item,Food,Cereals & staples,False,False,sugar,
+6,Salt,Item,Food,Cereals & staples,False,False,salt,
+7,Milk & milk products,Item,Food,Dairy,False,False,milk and milk products,
+8,Vegetables,Item,Food,Fruits & vegetables,False,False,vegetables,
+9,Fruits (fresh),Item,Food,Fruits & vegetables,False,False,fruits (fresh),
+10,Fruits (dry),Item,Food,Fruits & vegetables,False,False,fruits (dry),
+11,"Egg, fish & meat",Item,Food,"Egg, fish & meat",False,False,"egg, fish & meat",
+12,Edible oil,Item,Food,Packaged food & beverages,True,False,edible oil,
+13,Spices,Item,Food,Packaged food & beverages,True,False,spices,
+14,Beverages & processed food,Item,Food,Packaged food & beverages,True,False,"beverages, processed food#, etc.",includes purchased cooked meals
+15,Food total,Subtotal,Food,Food total,False,False,food: total (1-14),items 1-14
+16,"Pan, tobacco & intoxicants",Item,Non-food,Tobacco & intoxicants,False,False,"pan, tobacco & intoxicants",
+17,Fuel & light,Item,Non-food,Fuel & light,False,False,fuel and light,
+18,Toilet articles,Item,Non-food,Personal & home care,True,False,toilet articles,
+19,Other household consumables,Item,Non-food,Personal & home care,True,False,other household consumables,
+20,Education,Item,Non-food,Health & education,False,False,education,
+21,Medical (hospitalisation),Item,Non-food,Health & education,False,False,medical (hospitalization),
+22,Medical (non-hospitalisation),Item,Non-food,Health & education,False,False,medical (non- hospitalization),
+23,Conveyance,Item,Non-food,Transport & services,False,True,conveyance,
+24,Consumer services (excl. conveyance),Item,Non-food,Transport & services,False,True,consumer services excluding conveyance&,includes tailoring charges
+25,Entertainment,Item,Non-food,Transport & services,False,True,entertainment,
+26,Rent,Item,Non-food,Rent & taxes,False,False,rent,
+27,Other taxes & cesses,Item,Non-food,Rent & taxes,False,False,other taxes & cesses,
+28,Clothing & bedding,Item,Non-food,Clothing & footwear,False,False,clothing & bedding$,excludes tailoring charges
+29,Footwear,Item,Non-food,Clothing & footwear,False,False,footwear,
+30,Durable goods,Item,Non-food,Durable goods,False,True,durable goods,
+31,Non-food total,Subtotal,Non-food,Non-food total,False,False,non-food: total (16-30),items 16-30
+32,Total expenditure,Total,All,Total,False,False,total expenditure (15+31),items 15 + 31

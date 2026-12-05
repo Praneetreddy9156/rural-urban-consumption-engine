@@ -1,0 +1,75 @@
+state_ut,sector,fsu_allotted,fsu_surveyed,sample_households,source_statement,source_page
+Andhra Pradesh,Rural,361,360,6306,T1.1,30
+Andhra Pradesh,Urban,240,239,4159,T1.1,30
+Arunachal Pradesh,Rural,160,160,2653,T1.1,30
+Arunachal Pradesh,Urban,80,79,1420,T1.1,30
+Assam,Rural,341,337,6053,T1.1,30
+Assam,Urban,140,140,2519,T1.1,30
+Bihar,Rural,762,759,13656,T1.1,30
+Bihar,Urban,200,200,3599,T1.1,30
+Chhattisgarh,Rural,160,160,2856,T1.1,30
+Chhattisgarh,Urban,120,120,2112,T1.1,30
+Delhi,Rural,20,20,310,T1.1,30
+Delhi,Urban,200,198,3049,T1.1,30
+Goa,Rural,20,20,360,T1.1,30
+Goa,Urban,20,20,360,T1.1,30
+Gujarat,Rural,320,320,5699,T1.1,30
+Gujarat,Urban,320,319,5572,T1.1,30
+Haryana,Rural,160,155,2785,T1.1,30
+Haryana,Urban,140,139,2478,T1.1,30
+Himachal Pradesh,Rural,82,80,1355,T1.1,30
+Himachal Pradesh,Urban,60,60,1051,T1.1,30
+Jharkhand,Rural,221,219,3866,T1.1,30
+Jharkhand,Urban,140,140,2465,T1.1,30
+Karnataka,Rural,381,380,6728,T1.1,30
+Karnataka,Urban,340,340,5805,T1.1,30
+Kerala,Rural,220,218,3883,T1.1,30
+Kerala,Urban,200,200,3517,T1.1,30
+Madhya Pradesh,Rural,482,472,8426,T1.1,30
+Madhya Pradesh,Urban,320,319,5679,T1.1,30
+Maharashtra,Rural,660,659,11629,T1.1,30
+Maharashtra,Urban,660,652,11117,T1.1,30
+Manipur,Rural,180,91,1637,T1.1,30
+Manipur,Urban,160,145,2607,T1.1,30
+Meghalaya,Rural,120,120,2154,T1.1,30
+Meghalaya,Urban,60,59,1062,T1.1,30
+Mizoram,Rural,80,80,1440,T1.1,30
+Mizoram,Urban,120,120,2160,T1.1,30
+Nagaland,Rural,120,109,1962,T1.1,30
+Nagaland,Urban,60,60,1080,T1.1,30
+Odisha,Rural,381,379,6768,T1.1,30
+Odisha,Urban,140,140,2445,T1.1,30
+Punjab,Rural,180,178,3161,T1.1,30
+Punjab,Urban,160,160,2810,T1.1,30
+Rajasthan,Rural,501,500,8765,T1.1,30
+Rajasthan,Urban,260,259,4378,T1.1,30
+Sikkim,Rural,80,80,1439,T1.1,30
+Sikkim,Urban,40,40,719,T1.1,30
+Tamil Nadu,Rural,420,419,7484,T1.1,30
+Tamil Nadu,Urban,400,397,7008,T1.1,30
+Telangana,Rural,200,199,3571,T1.1,30
+Telangana,Urban,180,179,3215,T1.1,30
+Tripura,Rural,180,180,3240,T1.1,30
+Tripura,Urban,100,100,1800,T1.1,30
+Uttar Pradesh,Rural,1108,1100,19663,T1.1,30
+Uttar Pradesh,Urban,600,600,10644,T1.1,30
+Uttarakhand,Rural,100,100,1693,T1.1,30
+Uttarakhand,Urban,60,60,1056,T1.1,30
+West Bengal,Rural,600,597,10706,T1.1,30
+West Bengal,Urban,420,419,7414,T1.1,30
+Andaman & Nicobar Islands,Rural,40,38,641,T1.1,30
+Andaman & Nicobar Islands,Urban,20,20,359,T1.1,30
+Chandigarh,Rural,20,20,359,T1.1,30
+Chandigarh,Urban,20,20,359,T1.1,30
+Dadra & Nagar Haveli and Daman & Diu,Rural,20,20,354,T1.1,30
+Dadra & Nagar Haveli and Daman & Diu,Urban,20,20,344,T1.1,30
+Jammu & Kashmir,Rural,100,99,1782,T1.1,30
+Jammu & Kashmir,Urban,100,100,1800,T1.1,30
+Ladakh,Rural,20,20,360,T1.1,30
+Ladakh,Urban,20,20,360,T1.1,30
+Lakshadweep,Rural,14,14,249,T1.1,30
+Lakshadweep,Urban,20,20,356,T1.1,30
+Puducherry,Rural,20,20,359,T1.1,30
+Puducherry,Urban,40,40,718,T1.1,30
+All - India*,Rural,8836,8684,154357,T1.1,30
+All - India*,Urban,6180,6143,107596,T1.1,30

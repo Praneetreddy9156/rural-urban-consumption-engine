@@ -1,0 +1,17 @@
+run_id,check_area,check_name,table_name,before_value,after_value,status,action
+20261205T181154,Completeness,Blank item values ('-' = no sample reported),raw.hces_item_value,23.0,23.0,FLAGGED,Kept as NULL with is_no_sample = TRUE. Never imputed; counted as 0 only inside sums.
+20261205T181154,Completeness,Missing values in all other fields,raw.*,0.0,0.0,PASS,None expected; the pipeline stops if any appear.
+20261205T181154,Uniqueness,Duplicate keys across the seven raw tables,raw.*,0.0,0.0,PASS,Primary keys in PostgreSQL reject duplicates on load.
+20261205T181154,Consistency,Distinct State/UT spellings across source tables,raw.*,40.0,37.0,FIXED,"Every spelling mapped to one ISO 3166-2:IN code via analytics.dim_state_alias (Andaman & Nicobar is printed 3 ways, All-India 2 ways)."
+20261205T181154,Consistency,Item labels carrying footnote symbols or broken spacing,raw.hces_item_value,5.0,0.0,FIXED,Clean labels in analytics.dim_item_category; footnotes moved to their own column.
+20261205T181154,Accuracy,Subtotals that disagree with their items beyond rounding,raw.hces_item_value,1.0,0.0,FIXED,Item values are authoritative: the subtotal is recomputed from its items. IN Rural item 15: 1938.50 -> 1938.40. Afterwards food + non-food = total within Rs 0.01.
+20261205T181154,Accuracy,Largest gap between published % share and rupees / total (points),raw.hces_item_share,0.0118,0.0118,FLAGGED,"KPIs compute shares from rupee values, so every share adds up exactly; published shares are kept beside them for reference."
+20261205T181154,Consistency,Unit check: Statement 3 total (Rs per 30 days) vs Statement 1 MPCE (Rs per month),raw.hces_item_value,0.48,0.48,PASS,Same unit (rupees per person per month); differences are only Statement 1's rounding to whole rupees.
+20261205T181154,Consistency,Unit check: shares are percentages 0-100 that sum to 100 (worst gap),raw.hces_item_share,0.05,0.05,PASS,"Stored as NUMERIC(5,2) percentages, never fractions."
+20261205T181154,Consistency,"Statement 2 'all' class vs Statement 1 MPCE (max gap, Rs)",raw.hces_mpce_fractile,0.0,0.0,PASS,"Two tables, one number: they must agree exactly."
+20261205T181154,Consistency,"Table 3.2 2023-24 MPCE vs Statement 1 (max gap, Rs)",raw.hces_mpce_trend_major_states,0.0,0.0,PASS,The year-on-year table must repeat Statement 1 exactly.
+20261205T181154,Accuracy,"Our gap formula vs MoSPI's printed urban-rural difference % (max gap, points)",raw.hces_mpce_trend_major_states,0.49,0.49,PASS,Gap index = Urban / Rural MPCE; MoSPI prints (Urban - Rural) / Rural as a whole-number %. Matches all 38 printed values within rounding.
+20261205T181154,Validity,Rows where MPCE does not rise from poorest to richest class,raw.hces_mpce_fractile,0.0,0.0,PASS,Ordering is required by definition.
+20261205T181154,Reliability,State/UT estimates with RSE above 10% (low precision),raw.hces_mpce_rse_ci,5.0,5.0,FLAGGED,"Marked reliability = 'Low' and shown with a warning in the dashboard: TS Urban (16.87%), CH Urban (11.52%), DH Rural (13.42%), LA Urban (10.56%), LD Urban (11.50%)"
+20261205T181154,Reliability,MPCE outliers (robust z-score above 3.5 within sector),raw.hces_mpce_state_sector,2.0,2.0,FLAGGED,"Kept: they are real small, rich areas, not errors. Scores use percentile ranks so they cannot stretch the scale. SK Urban (z=3.8), CH Urban (z=3.5)"
+20261205T181154,Reliability,"Item-share outliers (beyond 3 x IQR, per item and sector)",analytics.fct_item_spend,12.0,12.0,FLAGGED,Informational only: diets and costs differ by region (e.g. fish in coastal and island areas).

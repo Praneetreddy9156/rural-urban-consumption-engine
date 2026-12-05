@@ -1,0 +1,252 @@
+
+=== Step 1/6: Extract MoSPI tables from the PDF ===
+Read mospi_hces_2023_24_final_report_nss592.pdf (225 pages). Writing to E:\projects\01-rural-urban-consumption-engine\data\raw\extracted:
+  hces_s1_mpce_state_sector.csv         74 rows
+  hces_s2_mpce_fractile.csv            962 rows
+  hces_s3_item_value.csv              2368 rows
+  hces_s4_item_share.csv              2368 rows
+  hces_t11_sample_size.csv              74 rows
+  hces_c1_mpce_rse_ci.csv               74 rows
+  hces_t32_mpce_trend_major_states.csv    19 rows
+  _manifest.json (source, checksum, pages used)
+--- done in 29.1s
+
+=== Step 2/6: Inspect and reconcile the extracted files ===
+
+hces_s1_mpce_state_sector.csv  ->  74 rows x 6 columns
+                              dtype  blank
+state_ut                     string      0
+sector                       string      0
+avg_mpce_rs                   int64      0
+avg_mpce_with_imputation_rs   int64      0
+source_statement             string      0
+source_page                   int64      0
+
+hces_s2_mpce_fractile.csv  ->  962 rows x 6 columns
+                   dtype  blank
+state_ut          string      0
+sector            string      0
+fractile_class    string      0
+avg_mpce_rs        int64      0
+source_statement  string      0
+source_page        int64      0
+
+hces_s3_item_value.csv  ->  2368 rows x 7 columns
+                    dtype  blank
+state_ut           string      0
+sector             string      0
+item_no             int64      0
+item_category      string      0
+value_rs_30d      float64     23
+source_statement   string      0
+source_page         int64      0
+
+hces_s4_item_share.csv  ->  2368 rows x 7 columns
+                    dtype  blank
+state_ut           string      0
+sector             string      0
+item_no             int64      0
+item_category      string      0
+share_pct         float64     23
+source_statement   string      0
+source_page         int64      0
+
+hces_t11_sample_size.csv  ->  74 rows x 7 columns
+                    dtype  blank
+state_ut           string      0
+sector             string      0
+fsu_allotted        int64      0
+fsu_surveyed        int64      0
+sample_households   int64      0
+source_statement   string      0
+source_page         int64      0
+
+hces_c1_mpce_rse_ci.csv  ->  74 rows x 7 columns
+                    dtype  blank
+state_ut           string      0
+sector             string      0
+rse_pct           float64      0
+ci95_lower_rs       int64      0
+ci95_upper_rs       int64      0
+source_statement   string      0
+source_page         int64      0
+
+hces_t32_mpce_trend_major_states.csv  ->  19 rows x 9 columns
+                               dtype  blank
+state_ut                      string      0
+rural_2022_23_rs               int64      0
+urban_2022_23_rs               int64      0
+urban_rural_diff_2022_23_pct   int64      0
+rural_2023_24_rs               int64      0
+urban_2023_24_rs               int64      0
+urban_rural_diff_2023_24_pct   int64      0
+source_statement              string      0
+source_page                    int64      0
+
+Blank cells ('-' in the report = no sample): 23 in S3 (same cells in S4)
+item_no  item_category     
+2        cereal substitutes    23
+
+Same area, different spelling (vs Statement 1):
+  S3/S4  ['A & N Island']  vs S1 ['Andaman & N. Island']
+  T1.1   ['All - India*', 'Andaman & Nicobar Islands']  vs S1 ['All-India', 'Andaman & N. Island']
+  C1     ['Andaman & Nicobar Islands']  vs S1 ['Andaman & N. Island']
+
+================================================================================
+PASS   hces_s1_mpce_state_sector.csv: no BOM
+PASS   hces_s1_mpce_state_sector.csv: valid UTF-8
+PASS   hces_s1_mpce_state_sector.csv: columns as expected
+PASS   hces_s1_mpce_state_sector.csv: row count
+PASS   hces_s1_mpce_state_sector.csv: 37 States/UTs incl. All-India
+PASS   hces_s1_mpce_state_sector.csv: sectors are Rural/Urban
+PASS   hces_s1_mpce_state_sector.csv: one row per state_ut x sector
+PASS   hces_s2_mpce_fractile.csv: no BOM
+PASS   hces_s2_mpce_fractile.csv: valid UTF-8
+PASS   hces_s2_mpce_fractile.csv: columns as expected
+PASS   hces_s2_mpce_fractile.csv: row count
+PASS   hces_s2_mpce_fractile.csv: 37 States/UTs incl. All-India
+PASS   hces_s2_mpce_fractile.csv: sectors are Rural/Urban
+PASS   hces_s2_mpce_fractile.csv: one row per state_ut x sector x fractile_class
+PASS   hces_s3_item_value.csv: no BOM
+PASS   hces_s3_item_value.csv: valid UTF-8
+PASS   hces_s3_item_value.csv: columns as expected
+PASS   hces_s3_item_value.csv: row count
+PASS   hces_s3_item_value.csv: 37 States/UTs incl. All-India
+PASS   hces_s3_item_value.csv: sectors are Rural/Urban
+PASS   hces_s3_item_value.csv: one row per state_ut x sector x item_no
+PASS   hces_s4_item_share.csv: no BOM
+PASS   hces_s4_item_share.csv: valid UTF-8
+PASS   hces_s4_item_share.csv: columns as expected
+PASS   hces_s4_item_share.csv: row count
+PASS   hces_s4_item_share.csv: 37 States/UTs incl. All-India
+PASS   hces_s4_item_share.csv: sectors are Rural/Urban
+PASS   hces_s4_item_share.csv: one row per state_ut x sector x item_no
+PASS   hces_t11_sample_size.csv: no BOM
+PASS   hces_t11_sample_size.csv: valid UTF-8
+PASS   hces_t11_sample_size.csv: columns as expected
+PASS   hces_t11_sample_size.csv: row count
+PASS   hces_t11_sample_size.csv: 37 States/UTs incl. All-India
+PASS   hces_t11_sample_size.csv: sectors are Rural/Urban
+PASS   hces_t11_sample_size.csv: one row per state_ut x sector
+PASS   hces_c1_mpce_rse_ci.csv: no BOM
+PASS   hces_c1_mpce_rse_ci.csv: valid UTF-8
+PASS   hces_c1_mpce_rse_ci.csv: columns as expected
+PASS   hces_c1_mpce_rse_ci.csv: row count
+PASS   hces_c1_mpce_rse_ci.csv: 37 States/UTs incl. All-India
+PASS   hces_c1_mpce_rse_ci.csv: sectors are Rural/Urban
+PASS   hces_c1_mpce_rse_ci.csv: one row per state_ut x sector
+PASS   hces_t32_mpce_trend_major_states.csv: no BOM
+PASS   hces_t32_mpce_trend_major_states.csv: valid UTF-8
+PASS   hces_t32_mpce_trend_major_states.csv: columns as expected
+PASS   hces_t32_mpce_trend_major_states.csv: row count
+PASS   hces_t32_mpce_trend_major_states.csv: one row per state_ut
+WAIVED S3: items 1-14 add up to the food total (item 15)
+         worst gap 0.1 (allowed 0.075); rows over: ('All-India', 'Rural')=-0.1
+PASS   S3: items 16-30 add up to the non-food total (item 31)
+         worst gap 0.03 (allowed 0.08)
+WAIVED S3: food + non-food = total expenditure (item 32)
+         worst gap 0.1 (allowed 0.015); rows over: ('All-India', 'Rural')=+0.1
+PASS   S3 total rounds to the Statement 1 MPCE (whole rupees)
+         worst gap 0.48 (allowed 0.505)
+PASS   S2 'all' class equals the Statement 1 MPCE
+         worst gap 0 (allowed 0)
+PASS   S2: MPCE rises from the poorest to the richest class
+         worst gap 0 (allowed 0)
+PASS   S4: the 29 item shares add up to 100%
+         worst gap 0.05 (allowed 0.145)
+WAIVED S4 shares match S3 rupees / total (worst item per row)
+         worst gap 0.0118 (allowed 0.01); rows over: ('All-India', 'Rural')=+0.0118
+PASS   T1.1: villages/blocks surveyed never exceed those allotted
+PASS   C1: each 95% interval is centred on the Statement 1 MPCE
+PASS   C1: interval half-width = 1.96 x RSE x MPCE (relative gap)
+PASS   T3.2: 2023-24 MPCE equals Statement 1 (rural and urban)
+PASS   T3.2: (urban - rural) / rural reproduces the printed 2022_23 difference %
+PASS   T3.2: (urban - rural) / rural reproduces the printed 2023_24 difference %
+================================================================================
+Documented source issue ('All-India', 'Rural'): Statement 3R prints the food total as Rs 1938.50, but items 1-14 sum to Rs 1938.40, and only 1938.40 + 2183.38 matches the printed total of Rs 4121.78. Statement 4R's non-food share is off by ~0.01 points. A Rs 0.10 inconsistency in the report's All-India rural column.
+
+58 passed, 3 waived, 0 failed
+--- done in 1.8s
+
+=== Step 3/6: Profile, clean and load PostgreSQL ===
+Rebuilding schemas from sql/01_schema_ddl.sql
+Loading raw tables (as extracted)
+  raw.hces_mpce_state_sector        74 rows
+  raw.hces_mpce_fractile           962 rows
+  raw.hces_item_value             2368 rows
+  raw.hces_item_share             2368 rows
+  raw.hces_sample_size              74 rows
+  raw.hces_mpce_rse_ci              74 rows
+  raw.hces_mpce_trend_major_states    19 rows
+
+Profiling and cleaning (status, check: before -> after)
+  [FLAGGED] Blank item values ('-' = no sample reported): 23 -> 23
+  [PASS   ] Missing values in all other fields: 0 -> 0
+  [PASS   ] Duplicate keys across the seven raw tables: 0 -> 0
+  [FIXED  ] Distinct State/UT spellings across source tables: 40 -> 37
+  [FIXED  ] Item labels carrying footnote symbols or broken spacing: 5 -> 0
+  [FIXED  ] Subtotals that disagree with their items beyond rounding: 1 -> 0
+  [FLAGGED] Largest gap between published % share and rupees / total (points): 0.0118 -> 0.0118
+  [PASS   ] Unit check: Statement 3 total (Rs per 30 days) vs Statement 1 MPCE (Rs per month): 0.48 -> 0.48
+  [PASS   ] Unit check: shares are percentages 0-100 that sum to 100 (worst gap): 0.05 -> 0.05
+  [PASS   ] Statement 2 'all' class vs Statement 1 MPCE (max gap, Rs): 0.0 -> 0.0
+  [PASS   ] Table 3.2 2023-24 MPCE vs Statement 1 (max gap, Rs): 0.0 -> 0.0
+  [PASS   ] Our gap formula vs MoSPI's printed urban-rural difference % (max gap, points): 0.49 -> 0.49
+  [PASS   ] Rows where MPCE does not rise from poorest to richest class: 0 -> 0
+  [FLAGGED] State/UT estimates with RSE above 10% (low precision): 5 -> 5
+  [FLAGGED] MPCE outliers (robust z-score above 3.5 within sector): 2 -> 2
+  [FLAGGED] Item-share outliers (beyond 3 x IQR, per item and sector): 12 -> 12
+
+Loading analytics tables (CHECK constraints validate every row)
+  analytics.dim_state               37 rows  -> data/processed/dim_state.csv
+  analytics.dim_state_alias         40 rows  -> data/processed/dim_state_alias.csv
+  analytics.dim_item_category       32 rows  -> data/processed/dim_item_category.csv
+  analytics.fct_mpce                74 rows  -> data/processed/fct_mpce.csv
+  analytics.fct_item_spend        2368 rows  -> data/processed/fct_item_spend.csv
+  analytics.fct_mpce_fractile      962 rows  -> data/processed/fct_mpce_fractile.csv
+  analytics.fct_mpce_trend          38 rows  -> data/processed/fct_mpce_trend.csv
+
+Verified row counts in PostgreSQL: {'fct_mpce': 74, 'fct_item_spend': 2368, 'fct_mpce_fractile': 962, 'fct_mpce_trend': 38, 'dq_audit_log': 16}
+Audit log run 20261205T181154: {'PASS': 8, 'FLAGGED': 5, 'FIXED': 3}
+--- done in 5.4s
+
+=== Step 4/6: Create analytics views ===
+Created analytics views from sql/02_analytics_queries.sql
+--- done in 1.1s
+
+=== Step 5/6: Compute KPIs and market tiers ===
+Weight sensitivity of the state headroom ranking (Spearman rho vs equal weights):
+  weights (0.5, 0.25, 0.25): rho = 0.977, 8/9 Tier-1 States/UTs unchanged
+  weights (0.25, 0.5, 0.25): rho = 0.983, 9/9 Tier-1 States/UTs unchanged
+  weights (0.25, 0.25, 0.5): rho = 0.968, 7/9 Tier-1 States/UTs unchanged
+
+Segmentation candidates (same 6 standardised features):
+        model  n_segments  silhouette  min_segment_size  is_chosen
+       kmeans           2      0.3168                17      False
+       kmeans           3      0.2951                 8      False
+       kmeans           4      0.2557                 6      False
+       kmeans           5      0.2598                 4      False
+       kmeans           6      0.2719                 4      False
+quartile_rule           4      0.1022                 9       True
+Agreement between quartile tiers and K-means k=4 (adjusted Rand index): 0.30
+Decision: K-means found no strong natural groups (best silhouette 0.32 at k=2, below 0.5); the transparent quartile rule is easier to explain and re-run.
+
+Written to analytics.state_market_segments:
+ tier        segment_name  states  avg_headroom  avg_rural_mpce  avg_urban_mpce                            members
+    1       Premium-ready       9          77.9          6502.0          8980.0 KL, DL, CH, PY, TS, TN, AN, MH, UK
+    2 Aspirational growth       9          60.2          5468.0          7868.0 KA, HP, MZ, GA, RJ, AP, PB, HR, MP
+    3       Value-to-mass       9          39.1          5601.0          8164.0 AR, SK, TR, NL, MN, LD, GJ, ML, JK
+    4    Essentials-first       9          22.7          3659.0          5951.0 OD, UP, CG, DH, JH, LA, AS, WB, BR
+--- done in 6.4s
+
+=== Step 6/6: Export dashboard JSON ===
+Writing validated JSON to E:\projects\01-rural-urban-consumption-engine\dashboard\public\data:
+  overview.json       1.4 KB
+  states.json        36.2 KB
+  categories.json    32.4 KB
+  segments.json       2.8 KB
+  governance.json    14.9 KB
+  meta.json           0.5 KB
+--- done in 5.3s
+
+Pipeline finished in 49.1s

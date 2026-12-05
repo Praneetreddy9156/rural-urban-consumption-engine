@@ -1,0 +1,75 @@
+state_ut,sector,rse_pct,ci95_lower_rs,ci95_upper_rs,source_statement,source_page
+Andhra Pradesh,Rural,1.47,5174,5480,C1,169
+Andhra Pradesh,Urban,3.20,6732,7632,C1,169
+Arunachal Pradesh,Rural,3.37,5600,6390,C1,169
+Arunachal Pradesh,Urban,4.82,8902,10762,C1,169
+Assam,Rural,1.79,3660,3926,C1,169
+Assam,Urban,7.20,5835,7753,C1,169
+Bihar,Rural,1.09,3592,3748,C1,169
+Bihar,Urban,3.85,4697,5463,C1,169
+Chhattisgarh,Rural,2.40,2610,2868,C1,169
+Chhattisgarh,Urban,4.50,4493,5361,C1,169
+Delhi,Rural,8.57,6156,8644,C1,169
+Delhi,Urban,3.93,7876,9192,C1,169
+Goa,Rural,6.70,6991,9105,C1,169
+Goa,Urban,9.69,7879,11573,C1,169
+Gujarat,Rural,2.39,3923,4309,C1,169
+Gujarat,Urban,2.61,6809,7541,C1,169
+Haryana,Rural,2.08,5158,5596,C1,169
+Haryana,Urban,7.93,7116,9738,C1,169
+Himachal Pradesh,Rural,5.19,5233,6417,C1,169
+Himachal Pradesh,Urban,8.07,7764,10682,C1,169
+Jharkhand,Rural,2.36,2810,3082,C1,169
+Jharkhand,Urban,5.58,4803,5983,C1,169
+Karnataka,Rural,3.76,4542,5264,C1,169
+Karnataka,Urban,4.20,7411,8741,C1,169
+Kerala,Rural,2.72,6258,6964,C1,169
+Kerala,Urban,3.81,7202,8364,C1,169
+Madhya Pradesh,Rural,1.42,3345,3537,C1,169
+Madhya Pradesh,Urban,3.91,5114,5962,C1,169
+Maharashtra,Rural,2.26,3961,4329,C1,169
+Maharashtra,Urban,2.75,6966,7760,C1,169
+Manipur,Rural,3.47,4223,4839,C1,169
+Manipur,Urban,2.76,5623,6267,C1,169
+Meghalaya,Rural,3.10,3618,4086,C1,169
+Meghalaya,Urban,5.22,7038,8640,C1,169
+Mizoram,Rural,4.25,5466,6460,C1,169
+Mizoram,Urban,2.25,8325,9093,C1,169
+Nagaland,Rural,2.94,4858,5452,C1,169
+Nagaland,Urban,3.77,7430,8614,C1,169
+Odisha,Rural,1.93,3230,3484,C1,169
+Odisha,Urban,6.93,5034,6616,C1,169
+Punjab,Rural,2.48,5534,6100,C1,169
+Punjab,Urban,3.83,6806,7912,C1,169
+Rajasthan,Rural,1.44,4383,4637,C1,169
+Rajasthan,Urban,4.90,5943,7205,C1,169
+Sikkim,Rural,3.72,8693,10061,C1,169
+Sikkim,Urban,6.20,12235,15619,C1,169
+Tamil Nadu,Rural,3.28,5334,6068,C1,169
+Tamil Nadu,Urban,3.62,7586,8744,C1,169
+Telangana,Rural,2.07,5215,5655,C1,169
+Telangana,Urban,16.87,6010,11946,C1,169
+Tripura,Rural,2.13,5998,6520,C1,169
+Tripura,Urban,3.63,7462,8606,C1,169
+Uttar Pradesh,Rural,0.88,3421,3541,C1,169
+Uttar Pradesh,Urban,4.69,4899,5891,C1,169
+Uttarakhand,Rural,4.32,4580,5426,C1,169
+Uttarakhand,Urban,5.50,6679,8293,C1,169
+West Bengal,Rural,1.21,3534,3706,C1,169
+West Bengal,Urban,2.93,5444,6106,C1,169
+Andaman & Nicobar Islands,Rural,7.22,6672,8870,C1,169
+Andaman & Nicobar Islands,Urban,8.26,8762,12144,C1,169
+Chandigarh,Rural,5.01,7987,9727,C1,169
+Chandigarh,Urban,11.52,10394,16456,C1,169
+Dadra & Nagar Haveli and Daman & Diu,Rural,13.42,3177,5445,C1,169
+Dadra & Nagar Haveli and Daman & Diu,Urban,7.68,5808,7866,C1,169
+Jammu & Kashmir,Rural,3.69,4429,5119,C1,169
+Jammu & Kashmir,Urban,4.38,5783,6871,C1,169
+Ladakh,Rural,8.65,4160,5860,C1,169
+Ladakh,Urban,10.56,5974,9092,C1,169
+Lakshadweep,Rural,5.85,5622,7078,C1,169
+Lakshadweep,Urban,11.50,4940,7814,C1,169
+Puducherry,Rural,5.77,6739,8457,C1,169
+Puducherry,Urban,5.28,7743,9531,C1,169
+All-India,Rural,0.53,4079,4165,C1,169
+All-India,Urban,1.59,6778,7214,C1,169

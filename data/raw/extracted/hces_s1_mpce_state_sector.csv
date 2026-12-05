@@ -1,0 +1,75 @@
+state_ut,sector,avg_mpce_rs,avg_mpce_with_imputation_rs,source_statement,source_page
+Andhra Pradesh,Rural,5327,5539,1,80
+Andhra Pradesh,Urban,7182,7341,1,80
+Arunachal Pradesh,Rural,5995,6107,1,80
+Arunachal Pradesh,Urban,9832,9877,1,80
+Assam,Rural,3793,3961,1,80
+Assam,Urban,6794,6913,1,80
+Bihar,Rural,3670,3788,1,80
+Bihar,Urban,5080,5165,1,80
+Chhattisgarh,Rural,2739,2927,1,80
+Chhattisgarh,Urban,4927,5114,1,80
+Delhi,Rural,7400,7415,1,80
+Delhi,Urban,8534,8548,1,80
+Goa,Rural,8048,8178,1,80
+Goa,Urban,9726,9782,1,80
+Gujarat,Rural,4116,4190,1,80
+Gujarat,Urban,7175,7198,1,80
+Haryana,Rural,5377,5449,1,80
+Haryana,Urban,8427,8462,1,80
+Himachal Pradesh,Rural,5825,5833,1,80
+Himachal Pradesh,Urban,9223,9230,1,80
+Jharkhand,Rural,2946,3056,1,80
+Jharkhand,Urban,5393,5455,1,80
+Karnataka,Rural,4903,5068,1,80
+Karnataka,Urban,8076,8169,1,80
+Kerala,Rural,6611,6673,1,80
+Kerala,Urban,7783,7834,1,80
+Madhya Pradesh,Rural,3441,3522,1,80
+Madhya Pradesh,Urban,5538,5589,1,80
+Maharashtra,Rural,4145,4249,1,80
+Maharashtra,Urban,7363,7415,1,80
+Manipur,Rural,4531,4592,1,80
+Manipur,Urban,5945,6005,1,80
+Meghalaya,Rural,3852,3900,1,80
+Meghalaya,Urban,7839,7857,1,80
+Mizoram,Rural,5963,5963,1,80
+Mizoram,Urban,8709,8709,1,80
+Nagaland,Rural,5155,5282,1,80
+Nagaland,Urban,8022,8136,1,80
+Odisha,Rural,3357,3509,1,80
+Odisha,Urban,5825,5925,1,80
+Punjab,Rural,5817,5874,1,80
+Punjab,Urban,7359,7383,1,80
+Rajasthan,Rural,4510,4626,1,80
+Rajasthan,Urban,6574,6640,1,80
+Sikkim,Rural,9377,9474,1,80
+Sikkim,Urban,13927,13965,1,80
+Tamil Nadu,Rural,5701,5872,1,80
+Tamil Nadu,Urban,8165,8325,1,80
+Telangana,Rural,5435,5675,1,80
+Telangana,Urban,8978,9131,1,80
+Tripura,Rural,6259,6368,1,80
+Tripura,Urban,8034,8118,1,80
+Uttar Pradesh,Rural,3481,3578,1,80
+Uttar Pradesh,Urban,5395,5474,1,80
+Uttarakhand,Rural,5003,5123,1,80
+Uttarakhand,Urban,7486,7547,1,80
+West Bengal,Rural,3620,3815,1,80
+West Bengal,Urban,5775,5903,1,80
+Andaman & N. Island,Rural,7771,7805,1,80
+Andaman & N. Island,Urban,10453,10461,1,80
+Chandigarh,Rural,8857,8857,1,80
+Chandigarh,Urban,13425,13425,1,80
+Dadra & Nagar Haveli and Daman & Diu,Rural,4311,4450,1,80
+Dadra & Nagar Haveli and Daman & Diu,Urban,6837,6876,1,80
+Jammu & Kashmir,Rural,4774,4896,1,80
+Jammu & Kashmir,Urban,6327,6375,1,80
+Ladakh,Rural,5010,5063,1,80
+Ladakh,Urban,7533,7561,1,80
+Lakshadweep,Rural,6350,6489,1,80
+Lakshadweep,Urban,6377,6477,1,80
+Puducherry,Rural,7598,7609,1,80
+Puducherry,Urban,8637,8639,1,80
+All-India,Rural,4122,4247,1,80
+All-India,Urban,6996,7078,1,80

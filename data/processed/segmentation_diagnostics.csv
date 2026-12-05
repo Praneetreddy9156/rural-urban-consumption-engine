@@ -1,0 +1,7 @@
+model,n_segments,silhouette,inertia,min_segment_size,is_chosen,note
+kmeans,2,0.3168,133.1442,17,False,
+kmeans,3,0.2951,106.1005,8,False,
+kmeans,4,0.2557,88.1179,6,False,
+kmeans,5,0.2598,72.1831,4,False,
+kmeans,6,0.2719,62.3995,4,False,
+quartile_rule,4,0.1022,,9,True,"K-means found no strong natural groups (best silhouette 0.32 at k=2, below 0.5); the transparent quartile rule is easier to explain and re-run."

@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* Design tokens. Chart colours were checked with the dataviz palette validator:
+   rural/urban/accent pass every categorical check (all pairs, light surface),
+   the tier ramp passes the ordinal checks. */
+@theme {
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+
+  --color-canvas: #f8fafc;
+  --color-card: #ffffff;
+  --color-ink: #0f172a;      /* primary text */
+  --color-ink-2: #475569;    /* secondary text, 7.6:1 on white */
+  --color-ink-3: #64748b;    /* captions, axis text, 4.8:1 on white */
+  --color-line: #e2e8f0;     /* hairline borders */
+  --color-grid: #eef2f6;     /* chart gridlines */
+
+  --color-rural: #0d9488;
+  --color-rural-soft: #99f6e4;
+  --color-urban: #4f46e5;
+  --color-urban-soft: #c7d2fe;
+  --color-accent: #d97706;
+
+  --color-tier-1: #78350f;
+  --color-tier-2: #b45309;
+  --color-tier-3: #d97706;
+  --color-tier-4: #f59e0b;
+
+  --color-good: #0f7a2b;
+  --color-good-bg: #e7f6ec;
+  --color-warn: #8a5300;
+  --color-warn-bg: #fff4dc;
+  --color-bad: #b42324;
+  --color-bad-bg: #fde8e8;
+}
+
+html {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Recharts focus outline on SVG wrapper is noisy; keyboard focus is shown on controls. */
+.recharts-wrapper:focus,
+.recharts-surface:focus {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

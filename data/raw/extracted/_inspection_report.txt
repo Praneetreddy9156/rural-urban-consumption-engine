@@ -1,0 +1,154 @@
+
+hces_s1_mpce_state_sector.csv  ->  74 rows x 6 columns
+                              dtype  blank
+state_ut                     string      0
+sector                       string      0
+avg_mpce_rs                   int64      0
+avg_mpce_with_imputation_rs   int64      0
+source_statement             string      0
+source_page                   int64      0
+
+hces_s2_mpce_fractile.csv  ->  962 rows x 6 columns
+                   dtype  blank
+state_ut          string      0
+sector            string      0
+fractile_class    string      0
+avg_mpce_rs        int64      0
+source_statement  string      0
+source_page        int64      0
+
+hces_s3_item_value.csv  ->  2368 rows x 7 columns
+                    dtype  blank
+state_ut           string      0
+sector             string      0
+item_no             int64      0
+item_category      string      0
+value_rs_30d      float64     23
+source_statement   string      0
+source_page         int64      0
+
+hces_s4_item_share.csv  ->  2368 rows x 7 columns
+                    dtype  blank
+state_ut           string      0
+sector             string      0
+item_no             int64      0
+item_category      string      0
+share_pct         float64     23
+source_statement   string      0
+source_page         int64      0
+
+hces_t11_sample_size.csv  ->  74 rows x 7 columns
+                    dtype  blank
+state_ut           string      0
+sector             string      0
+fsu_allotted        int64      0
+fsu_surveyed        int64      0
+sample_households   int64      0
+source_statement   string      0
+source_page         int64      0
+
+hces_c1_mpce_rse_ci.csv  ->  74 rows x 7 columns
+                    dtype  blank
+state_ut           string      0
+sector             string      0
+rse_pct           float64      0
+ci95_lower_rs       int64      0
+ci95_upper_rs       int64      0
+source_statement   string      0
+source_page         int64      0
+
+hces_t32_mpce_trend_major_states.csv  ->  19 rows x 9 columns
+                               dtype  blank
+state_ut                      string      0
+rural_2022_23_rs               int64      0
+urban_2022_23_rs               int64      0
+urban_rural_diff_2022_23_pct   int64      0
+rural_2023_24_rs               int64      0
+urban_2023_24_rs               int64      0
+urban_rural_diff_2023_24_pct   int64      0
+source_statement              string      0
+source_page                    int64      0
+
+Blank cells ('-' in the report = no sample): 23 in S3 (same cells in S4)
+item_no  item_category     
+2        cereal substitutes    23
+
+Same area, different spelling (vs Statement 1):
+  S3/S4  ['A & N Island']  vs S1 ['Andaman & N. Island']
+  T1.1   ['All - India*', 'Andaman & Nicobar Islands']  vs S1 ['All-India', 'Andaman & N. Island']
+  C1     ['Andaman & Nicobar Islands']  vs S1 ['Andaman & N. Island']
+
+================================================================================
+PASS   hces_s1_mpce_state_sector.csv: no BOM
+PASS   hces_s1_mpce_state_sector.csv: valid UTF-8
+PASS   hces_s1_mpce_state_sector.csv: columns as expected
+PASS   hces_s1_mpce_state_sector.csv: row count
+PASS   hces_s1_mpce_state_sector.csv: 37 States/UTs incl. All-India
+PASS   hces_s1_mpce_state_sector.csv: sectors are Rural/Urban
+PASS   hces_s1_mpce_state_sector.csv: one row per state_ut x sector
+PASS   hces_s2_mpce_fractile.csv: no BOM
+PASS   hces_s2_mpce_fractile.csv: valid UTF-8
+PASS   hces_s2_mpce_fractile.csv: columns as expected
+PASS   hces_s2_mpce_fractile.csv: row count
+PASS   hces_s2_mpce_fractile.csv: 37 States/UTs incl. All-India
+PASS   hces_s2_mpce_fractile.csv: sectors are Rural/Urban
+PASS   hces_s2_mpce_fractile.csv: one row per state_ut x sector x fractile_class
+PASS   hces_s3_item_value.csv: no BOM
+PASS   hces_s3_item_value.csv: valid UTF-8
+PASS   hces_s3_item_value.csv: columns as expected
+PASS   hces_s3_item_value.csv: row count
+PASS   hces_s3_item_value.csv: 37 States/UTs incl. All-India
+PASS   hces_s3_item_value.csv: sectors are Rural/Urban
+PASS   hces_s3_item_value.csv: one row per state_ut x sector x item_no
+PASS   hces_s4_item_share.csv: no BOM
+PASS   hces_s4_item_share.csv: valid UTF-8
+PASS   hces_s4_item_share.csv: columns as expected
+PASS   hces_s4_item_share.csv: row count
+PASS   hces_s4_item_share.csv: 37 States/UTs incl. All-India
+PASS   hces_s4_item_share.csv: sectors are Rural/Urban
+PASS   hces_s4_item_share.csv: one row per state_ut x sector x item_no
+PASS   hces_t11_sample_size.csv: no BOM
+PASS   hces_t11_sample_size.csv: valid UTF-8
+PASS   hces_t11_sample_size.csv: columns as expected
+PASS   hces_t11_sample_size.csv: row count
+PASS   hces_t11_sample_size.csv: 37 States/UTs incl. All-India
+PASS   hces_t11_sample_size.csv: sectors are Rural/Urban
+PASS   hces_t11_sample_size.csv: one row per state_ut x sector
+PASS   hces_c1_mpce_rse_ci.csv: no BOM
+PASS   hces_c1_mpce_rse_ci.csv: valid UTF-8
+PASS   hces_c1_mpce_rse_ci.csv: columns as expected
+PASS   hces_c1_mpce_rse_ci.csv: row count
+PASS   hces_c1_mpce_rse_ci.csv: 37 States/UTs incl. All-India
+PASS   hces_c1_mpce_rse_ci.csv: sectors are Rural/Urban
+PASS   hces_c1_mpce_rse_ci.csv: one row per state_ut x sector
+PASS   hces_t32_mpce_trend_major_states.csv: no BOM
+PASS   hces_t32_mpce_trend_major_states.csv: valid UTF-8
+PASS   hces_t32_mpce_trend_major_states.csv: columns as expected
+PASS   hces_t32_mpce_trend_major_states.csv: row count
+PASS   hces_t32_mpce_trend_major_states.csv: one row per state_ut
+WAIVED S3: items 1-14 add up to the food total (item 15)
+         worst gap 0.1 (allowed 0.075); rows over: ('All-India', 'Rural')=-0.1
+PASS   S3: items 16-30 add up to the non-food total (item 31)
+         worst gap 0.03 (allowed 0.08)
+WAIVED S3: food + non-food = total expenditure (item 32)
+         worst gap 0.1 (allowed 0.015); rows over: ('All-India', 'Rural')=+0.1
+PASS   S3 total rounds to the Statement 1 MPCE (whole rupees)
+         worst gap 0.48 (allowed 0.505)
+PASS   S2 'all' class equals the Statement 1 MPCE
+         worst gap 0 (allowed 0)
+PASS   S2: MPCE rises from the poorest to the richest class
+         worst gap 0 (allowed 0)
+PASS   S4: the 29 item shares add up to 100%
+         worst gap 0.05 (allowed 0.145)
+WAIVED S4 shares match S3 rupees / total (worst item per row)
+         worst gap 0.0118 (allowed 0.01); rows over: ('All-India', 'Rural')=+0.0118
+PASS   T1.1: villages/blocks surveyed never exceed those allotted
+PASS   C1: each 95% interval is centred on the Statement 1 MPCE
+PASS   C1: interval half-width = 1.96 x RSE x MPCE (relative gap)
+PASS   T3.2: 2023-24 MPCE equals Statement 1 (rural and urban)
+PASS   T3.2: (urban - rural) / rural reproduces the printed 2022_23 difference %
+PASS   T3.2: (urban - rural) / rural reproduces the printed 2023_24 difference %
+================================================================================
+Documented source issue ('All-India', 'Rural'): Statement 3R prints the food total as Rs 1938.50, but items 1-14 sum to Rs 1938.40, and only 1938.40 + 2183.38 matches the printed total of Rs 4121.78. Statement 4R's non-food share is off by ~0.01 points. A Rs 0.10 inconsistency in the report's All-India rural column.
+
+58 passed, 3 waived, 0 failed
