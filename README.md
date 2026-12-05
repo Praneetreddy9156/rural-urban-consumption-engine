@@ -4,7 +4,7 @@ Which Indian States/UTs have household wallets with room for non-essential spend
 
 This project answers that from **MoSPI's Household Consumption Expenditure Survey 2023-24** (NSS Report No. 592, 2,61,953 households). The pipeline runs PDF → PostgreSQL → KPIs and market tiers → an executive dashboard. Every number traces back to a page of the official report.
 
-> **Live dashboard:** _add the `.vercel.app` URL after deployment_ · **Executive brief:** [docs/EXECUTIVE_BRIEF.md](docs/EXECUTIVE_BRIEF.md)
+> **Live dashboard:** [rural-urban-consumption-engine.vercel.app](https://rural-urban-consumption-engine.vercel.app) · **Executive brief:** [docs/EXECUTIVE_BRIEF.md](docs/EXECUTIVE_BRIEF.md)
 
 ![Executive overview](docs/images/dashboard-overview.png)
 
