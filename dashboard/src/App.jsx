@@ -73,11 +73,12 @@ export default function App() {
           <button
             type="button"
             onClick={() => setGovOpen(true)}
+            title={`${checks.waived} checks fail only on a documented ₹0.10 typo in MoSPI's own table. Click for every check.`}
             className="inline-flex items-center gap-2 rounded-full border border-line bg-canvas px-3 py-1.5 text-xs font-medium text-ink-2 hover:bg-card focus-visible:outline-2 focus-visible:outline-urban"
           >
             <ShieldCheck size={15} className="text-good" aria-hidden="true" />
-            {checks.passed} checks passed · {checks.failed} failed
-            <span className="text-ink-3">· data quality</span>
+            {checks.passed} passed · {checks.waived} waived · {checks.failed} failed
+            <span className="text-ink-3">· data checks</span>
           </button>
         </div>
         <nav aria-label="Dashboard sections" className="mx-auto max-w-[1400px] px-3 sm:px-6">
