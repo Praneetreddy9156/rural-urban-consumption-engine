@@ -54,7 +54,7 @@ FLOAT is binary floating point: 0.1 + 0.2 ≠ 0.3, and sums drift. My reconcilia
 MoSPI publishes relative standard errors; I carry them through to the dashboard. Five estimates have RSE above 10%, led by Telangana urban (16.9%, so its 95% interval spans ₹6,010–₹11,946). They carry a "Low precision" badge, and my brief recommends primary research before acting on them. For rural spending power, I only call a state above or below India when its 95% interval excludes the national figure.
 
 **10. "Why a static JSON dashboard instead of connecting to the database?"**
-- **Practical:** the data changes once a year, so a live connection adds cost, cold starts and credentials for no benefit. The export script validates every file (counts, totals, no NaN) before writing, and Vercel serves it from a CDN.
+- **Practical:** the data changes only when MoSPI publishes a new survey, so a live connection adds cost, cold starts and credentials for no benefit. The export script validates every file (counts, totals, no NaN) before writing, and Vercel serves it from a CDN.
 - **Secure:** the public site holds no database credentials and makes no database calls.
 
 ---

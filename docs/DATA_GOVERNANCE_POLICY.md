@@ -65,7 +65,7 @@ A number reaches the dashboard only after passing five gates. Any failure stops 
 
 | Trigger | Action | Owner |
 |---|---|---|
-| MoSPI publishes the next HCES report (surveys run annually: 2022-23, 2023-24) | Download the new PDF, update `PDF_PATH`/`SOURCE_URL`, run `run_pipeline.py`, review every FAIL and FLAGGED row, bump `MODEL_VERSION`, redeploy | Analyst |
+| MoSPI publishes the next HCES report (not a yearly survey: after 2011-12, results came out for 2022-23 and 2023-24) | Download the new PDF, update `PDF_PATH`/`SOURCE_URL`, run `run_pipeline.py`, review every FAIL and FLAGGED row, bump `MODEL_VERSION`, redeploy | Analyst |
 | MoSPI revises the current PDF (checksum changes) | Re-run; the extractor finds tables by title, and reconciliation shows whether any number moved | Analyst |
 | A check fails | Pipeline stops. Investigate, then either fix the extraction or add a documented entry to the source-issue register | Analyst, reviewed by data steward |
 | Quarterly | Re-run end to end on a clean database to prove reproducibility | Analyst |
